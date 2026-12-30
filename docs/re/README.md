@@ -20,3 +20,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [text.md](text.md) | Shift-JIS encoding, all 36 control codes, compiled script bytecode & string pools, EXE/overlay pointer tables & ranges | verified |
 | [graphics.md](graphics.md) | exhaustive graphics-text survey across 1,402 decoded images + OCR + contact sheets | verified (154 MDEC `.DIV` & `.MAG` to confirm in Phase 2/5 tour) |
 | [fmv.md](fmv.md) | `PANDORA.STR`, `MOVSMP.STR`, `RISUTORA.STR` streams, burnt-in JP, `patchaudit.py` carry note | verified |
+| [save_layout.md](../../tools/debug/save_layout.md) | PS1 `.mcd` container, `PandoraBox950Sys` payload, variable schema (`0x8006C238`), inventory & character offsets | verified |

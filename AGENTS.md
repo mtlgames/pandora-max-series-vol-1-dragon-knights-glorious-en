@@ -8,12 +8,14 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 tools/build.py` -> `build/dkg_en.bin` + `.cue` (checks the dump against `rom.sha1` first; `--identity` = no patches, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/dkg_en.cue --out work/qa/smoke --frames 900 --smoke`
+- States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/dkg_en.cue --warp tools/debug/warp.lua --out work/states --debugger --jobs 4 --sav-cases "work/saves/test_*.mcd" --sav-route "1700 -;8 down;40 -;8 circle;240 -;8 circle;360 -;8 up;30 -;8 circle;120 -;8 circle;300 -" --sav-flag 0x800863D0=0x01`
+- StrView:  `python -X utf8 tools/debug/strview.py --rom build/dkg_en.cue --script 01_00.DAT --start 20 --count 8 --out work/qa/strview`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (phase 9 adds it; never publish without the user)
 
 ## Paths
 - Original disc: `rom/Pandora Max Series Vol. 1 - Dragon Knights Glorious (Japan).bin/.cue` (SLPS-02391; gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`). Unpacked, never edited: `work/disc/tree/` + `layout.xml` (`tools/build.py` makes it).
 - Emulator: this repo's own PCSX-Redux QA fork qa-3 in `tools/pcsx/`, BIOS `tools/bios/scph5500.bin`; mkpsxiso 2.30, armips 0.11.0, xdelta3 3.1.0 beside it (gitignored; URLs in each `SOURCE.txt`).
-- Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
+- Savestates: `work/states/`. Saves: `work/saves/` (`tools/debug/save.py`, `save_layout.md`). Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/`. Tables: `tbl/`. Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and their licences: `docs/fonts.md`.
 
 ## Rulings

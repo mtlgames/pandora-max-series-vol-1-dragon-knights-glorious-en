@@ -4,3 +4,5 @@ One line each: reference file it belongs in, then the fact. A retro greps this a
 
 - `setup.md`: the mkpsxiso 2.30 Windows zip unpacks with the exes directly in `tools/mkpsxiso/mkpsxiso-2.30-win64/`, no `bin/`.
 - `setup.md`: `emu.py --selfcheck` can sit for minutes with no shots when other projects hold all 8 emulator slots; its log says `waiting for a free emulator slot`. Run it in the background and read the log before suspecting the emulator.
+- `emulator-qa.md`: in PCSX-Redux `L.on_exec`, assigning `PCSX.getRegisters().pc = ...` on a `jal` instruction does not redirect the call; hook the return site and override `$v0` instead.
+- `emulator-qa.md`: `sheet.py` does not accept `--glob`; pass explicit PNG file paths when filenames are not `f<frame>.png`.
