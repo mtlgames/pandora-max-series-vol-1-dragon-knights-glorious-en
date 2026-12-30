@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build: ready to verify and mark passed (already tested in `tests/test_build.py`). Last build: `build/dkg_en.bin` unpatched, equal to the dump (2026-12-31).
+- **Phase:** 4. Extract. The disc rebuild is verified and ready for text extraction.
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build
     already byte-identical (`tools/build.py --identity`, `tests/test_build.py`).
@@ -22,9 +22,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
       no inner checksum, PS1 directory XOR checksum). Generated game-written `work/saves/base.mcd` and 3 edited saves
       (`test_ch1_max.mcd`, `test_ch2.mcd`, `test_ch3.mcd`), all 3 proven to cold-boot load into gameplay (`0x800863D0=0x01`)
       via `scene_states.py regen --sav-cases`.
-- **Next:** phase 3 (Identity build): verify `tools/build.py --identity` and `tests/test_build.py` and flip phase 3 in
-  `docs/status.json`; then phase 4 (Extract all 123 scripts, `TITLE.TXT`, `SLPS_023.91`, and 6 text-bearing overlays with
-  byte-exact roundtrip tests).
+  - phase 3: `python -X utf8 tools/build.py --identity` passed on 2026-12-31. The unpatched rebuild
+    `build/identity.bin` matches the original 196,349,664-byte dump (SHA-1 `9542d352a8b8bcc746e9d25afac61fa9ce6adc3e`).
+- **Next:** extract all 123 scripts, `TITLE.TXT`, `SLPS_023.91`, and 6 text-bearing overlays. Test byte-exact
+  roundtrips and check the original text ranges for gaps.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works); Redump hash check
   (.bin: 196349664 bytes, CRC-32 75871740, MD5 3fca8d945da7e1455f55699a2704026c).
