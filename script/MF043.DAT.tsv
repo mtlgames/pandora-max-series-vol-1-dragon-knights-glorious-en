@@ -1,7 +1,7 @@
 id	kind	refs	dup	jp	en	bytes
-MF043.DAT_003640	render	0006F8		崖上マクロエ{keep:01}ラー		19
-MF043.DAT_0036B7	render	001734		画像選択エ{keep:01}ラー{pause}		19
-MF043.DAT_0036CE	render	001834		画像選択エ{keep:01}ラー{pause}		19
+MF043.DAT_003640	render	0006F8		崖上マクロエ{keep:01}ラー	Clifftop macro error	19
+MF043.DAT_0036B7	render	001734		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF043.DAT_0036CE	render	001834		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF043.DAT_0036E5	render	002477		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF043.DAT_0036FF	render	0024AB		する	Yes	4
 MF043.DAT_003707	render	0024BB		しない	No	6

@@ -10,12 +10,12 @@ SHIKEN00.DAT_0033A2	render	00030B		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_0033AD	render	00031D		第１０問	Question 10	8
 SHIKEN00.DAT_0033B9	render	000328		　ドラ{keep:01}ゴンナイツの{nl}ほ{keep:01}とんどの隊員が引退{keep:01}後、{nl}隠居生活を送るのはど{keep:01}こ？{nl}	Where do most members of the Dragon Knights live after they retire?	84
 SHIKEN00.DAT_003411	render	000345		アルル住宅街	Arles Residential District	12
-SHIKEN00.DAT_003421	render	000355		カ{keep:01}ノン園御屋敷街		19
-SHIKEN00.DAT_003438	render	000365		{keep:01}ザー{keep:01}レン住宅街		20
-SHIKEN00.DAT_003450	render	000375		サラ{keep:01}シュ{keep:01}タン城		20
+SHIKEN00.DAT_003421	render	000355		カ{keep:01}ノン園御屋敷街	Canon Garden Estates	19
+SHIKEN00.DAT_003438	render	000365		{keep:01}ザー{keep:01}レン住宅街	Zahlen Residential District	20
+SHIKEN00.DAT_003450	render	000375		サラ{keep:01}シュ{keep:01}タン城	Sarashtan Castle	20
 SHIKEN00.DAT_003468	render	000417		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003473	render	000429		第１０問	Question 10	8
-SHIKEN00.DAT_00347F	render	000434		　ドラ{keep:01}ゴンナイツが生まれる{keep:01}前、{nl}カグ{keep:01}ランテスを敵国から守るために{nl}何が存在してい{keep:01}た？{nl}	Before the Dragon Knights were born, what existed to protect Kaglantes from enemy nations?	98
+SHIKEN00.DAT_00347F	render	000434		　ドラ{keep:01}ゴンナイツが生まれる{keep:01}前、{nl}カグ{keep:01}ランテスを敵国から守るために{nl}何が存在してい{keep:01}た？{nl}	Before the Dragon Knights were founded, which force defended Kaglantes from enemy nations?	98
 SHIKEN00.DAT_0034E5	render	000451		王国護衛団	Royal Guard	10
 SHIKEN00.DAT_0034F3	render	000461		カグ{keep:01}ランテス最強軍	Kaglantes Supreme Army	21
 SHIKEN00.DAT_00350C	render	000471		サラ{keep:01}シュ{keep:01}タン兵団	Sarashtan Legion	22
@@ -29,7 +29,7 @@ SHIKEN00.DAT_00359D	render	00057D		アルガルト国との戦争	War with Algar
 SHIKEN00.DAT_0035B5	render	00058D		ドラ{keep:01}ゴン	Dragons	11
 SHIKEN00.DAT_0035C4	render	00062F		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_0035CF	render	000641		第１０問	Question 10	8
-SHIKEN00.DAT_0035DB	render	00064C		　王国護衛団が壊滅した後に{nl}誕生したの{keep:01}は？{nl}	What was born after the Royal Guard was destroyed?	47
+SHIKEN00.DAT_0035DB	render	00064C		　王国護衛団が壊滅した後に{nl}誕生したの{keep:01}は？{nl}	Which organization was formed after the Royal Guard was destroyed?	47
 SHIKEN00.DAT_00360E	render	000669		カグ{keep:01}ランテス最強軍	Kaglantes Supreme Army	21
 SHIKEN00.DAT_003627	render	000679		サラ{keep:01}シュ{keep:01}タン兵団	Sarashtan Legion	22
 SHIKEN00.DAT_003641	render	000689		ドラ{keep:01}ゴンナイツ	A Dragon Knight	17
@@ -46,7 +46,7 @@ SHIKEN00.DAT_003727	render	000859		第１０問	Question 10	8
 SHIKEN00.DAT_003733	render	000864		　ホルスは我々に戦う勇気と{nl}もう一{keep:01}つ、何を教えてくれ{keep:01}た？{nl}	Horus taught us the courage to fight, and what else?	64
 SHIKEN00.DAT_003777	render	000881		敵をも思いやる優しい心	A kind heart that cares even for foes	22
 SHIKEN00.DAT_003791	render	000891		何事をも受け止める優しさ	The kindness to accept all things	24
-SHIKEN00.DAT_0037AD	render	0008A1		戦う誇り	The pride to fight	8
+SHIKEN00.DAT_0037AD	render	0008A1		戦う誇り	Pride in fighting	8
 SHIKEN00.DAT_0037B9	render	0008B1		降伏する勇気	The courage to surrender	12
 SHIKEN00.DAT_0037C9	render	000953		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_0037D4	render	000965		第１０問	Question 10	8
@@ -57,14 +57,14 @@ SHIKEN00.DAT_00383C	render	0009AD		３人の隊長	The 3 captains	10
 SHIKEN00.DAT_00384A	render	0009BD		ドラ{keep:01}ゴン	Dragons	11
 SHIKEN00.DAT_003859	render	000A5F		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003864	render	000A71		第１０問	Question 10	8
-SHIKEN00.DAT_003870	render	000A7C		　ドラ{keep:01}ゴンが唯一反応するのは{nl}{keep:01}どんなと{keep:01}き？{nl}	What is the only thing that dragons show a response to?	53
-SHIKEN00.DAT_0038A9	render	000A99		防衛のとき	Attacks for defense	10
-SHIKEN00.DAT_0038B7	render	000AA9		報復攻撃のとき	Attacks for retaliation	14
-SHIKEN00.DAT_0038C9	render	000AB9		侵略のとき	Attacks for invasion	10
-SHIKEN00.DAT_0038D7	render	000AC9		隊員の命令したとき	Orders from a member	18
+SHIKEN00.DAT_003870	render	000A7C		　ドラ{keep:01}ゴンが唯一反応するのは{nl}{keep:01}どんなと{keep:01}き？{nl}	Under what circumstances alone will dragons respond?	53
+SHIKEN00.DAT_0038A9	render	000A99		防衛のとき	Only in defense	10
+SHIKEN00.DAT_0038B7	render	000AA9		報復攻撃のとき	Only when striking back	14
+SHIKEN00.DAT_0038C9	render	000AB9		侵略のとき	Only during an invasion	10
+SHIKEN00.DAT_0038D7	render	000AC9		隊員の命令したとき	Only when a member gives an order	18
 SHIKEN00.DAT_0038ED	render	000B6B		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_0038F8	render	000B7D		第１０問	Question 10	8
-SHIKEN00.DAT_003904	render	000B88		　ドラ{keep:01}ゴンナイツの部隊で{nl}いち{keep:01}ばん引退が早いの{keep:01}は？{nl}	Which corps of the Dragon Knights retires the earliest?	61
+SHIKEN00.DAT_003904	render	000B88		　ドラ{keep:01}ゴンナイツの部隊で{nl}いち{keep:01}ばん引退が早いの{keep:01}は？{nl}	In which corps do Dragon Knights retire the earliest?	61
 SHIKEN00.DAT_003945	render	000BA5		地竜隊	Earth Dragon Corps	6
 SHIKEN00.DAT_00394F	render	000BB5		空竜隊	Sky Dragon Corps	6
 SHIKEN00.DAT_003959	render	000BC5		海竜隊	Sea Dragon Corps	6
@@ -85,7 +85,7 @@ SHIKEN00.DAT_003ACE	render	000DDD		ホルス・サラ{keep:01}シュ{keep:01}タ
 SHIKEN00.DAT_003AEC	render	000DED		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
 SHIKEN00.DAT_003B06	render	000E8F		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003B11	render	000EA1		第１０問	Question 10	8
-SHIKEN00.DAT_003B1D	render	000EAC		　ドラ{keep:01}ゴンに乗らずとも{nl}それぞれが兵士百人に匹敵するほどの{nl}実戦能力を持つ隊{keep:01}は？{nl}	Even without riding a dragon, each member of which corps has combat ability to match 100 soldiers?	88
+SHIKEN00.DAT_003B1D	render	000EAC		　ドラ{keep:01}ゴンに乗らずとも{nl}それぞれが兵士百人に匹敵するほどの{nl}実戦能力を持つ隊{keep:01}は？{nl}	In which corps is every member a match for 100 soldiers even without a dragon?	88
 SHIKEN00.DAT_003B79	render	000EC9		陸竜隊	Land Dragon Corps	6
 SHIKEN00.DAT_003B83	render	000ED9		地竜隊	Earth Dragon Corps	6
 SHIKEN00.DAT_003B8D	render	000EE9		海竜隊	Sea Dragon Corps	6
@@ -110,7 +110,7 @@ SHIKEN00.DAT_003C7A	render	0011D0		　地竜隊隊{keep:01}員、{nl}グ{keep:01
 SHIKEN00.DAT_003CD4	render	0011ED		{pair}『{indent}男は{keep:01}しゃべるより動{keep:01}け』{dedent}	'A man should act, not talk'	36
 SHIKEN00.DAT_003CFC	render	0011FD		{pair}『{indent}物事は結果がすべて{keep:01}だ』{dedent}	'Results are everything'	33
 SHIKEN00.DAT_003D21	render	00120D		{pair}『{indent}すべての人を愛そ{keep:01}う』{dedent}	'Love all people'	31
-SHIKEN00.DAT_003D44	render	00121D		{pair}『{indent}他人に優しく自分に厳し{keep:01}く』{dedent}	'Be kind to others, strict to yourself'	37
+SHIKEN00.DAT_003D44	render	00121D		{pair}『{indent}他人に優しく自分に厳し{keep:01}く』{dedent}	'Be kind to others, hard on yourself'	37
 SHIKEN00.DAT_003D6D	render	0012BF		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003D78	render	0012D1		第１０問	Question 10	8
 SHIKEN00.DAT_003D84	render	0012DC		　{keep:01}ルー{keep:01}ベンガルツの{nl}自慢の金髪は毎日何時間かけて{nl}手入れを施{keep:01}す？{nl}	How many hours every day are spent grooming the golden hair Rubengartz is so proud of?	75

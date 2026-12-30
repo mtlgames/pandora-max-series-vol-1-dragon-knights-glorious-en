@@ -1,7 +1,7 @@
 id	kind	refs	dup	jp	en	bytes
 SHIKEN02.DAT_0031E0	render	0001FF		第{zero:01}問	Question [zer01]	7
 SHIKEN02.DAT_0031EB	render	000211		第１０問	Question 10	8
-SHIKEN02.DAT_0031F7	render	00021C		　ホルス・サラ{keep:01}シュ{keep:01}タンは{nl}第何王{keep:01}子？{nl}	Horus Sarashtan was a prince. Which one, by number?	47
+SHIKEN02.DAT_0031F7	render	00021C		　ホルス・サラ{keep:01}シュ{keep:01}タンは{nl}第何王{keep:01}子？{nl}	What was Horus Sarashtan's birth order among the princes?	47
 SHIKEN02.DAT_00322A	render	000239		１	1	2
 SHIKEN02.DAT_003230	render	000249		３	3	2
 SHIKEN02.DAT_003236	render	000259		５	5	2
@@ -11,7 +11,7 @@ SHIKEN02.DAT_00324D	render	00031D		第１０問	Question 10	8
 SHIKEN02.DAT_003259	render	000328		　ホルスが{keep:01}持っていたとされる{nl}特殊能力{keep:01}は？{nl}	What special ability is Horus said to have had?	50
 SHIKEN02.DAT_00328F	render	000345		ドラ{keep:01}ゴンと会話ができること	Talking with dragons	29
 SHIKEN02.DAT_0032B0	render	000355		魔法	Magic	4
-SHIKEN02.DAT_0032B8	render	000365		人の心がよめること	Reading people's hearts	18
+SHIKEN02.DAT_0032B8	render	000365		人の心がよめること	Reading people's minds	18
 SHIKEN02.DAT_0032CE	render	000375		テレ{keep:01}ポート	Teleportation	13
 SHIKEN02.DAT_0032DF	render	000417		第{zero:01}問	Question [zer01]	7
 SHIKEN02.DAT_0032EA	render	000429		第１０問	Question 10	8
@@ -29,7 +29,7 @@ SHIKEN02.DAT_003400	render	00057D		自然	Nature	4
 SHIKEN02.DAT_003408	render	00058D		カグ{keep:01}ランテス	Kaglantes	15
 SHIKEN02.DAT_00341B	render	00062F		第{zero:01}問	Question [zer01]	7
 SHIKEN02.DAT_003426	render	000641		第１０問	Question 10	8
-SHIKEN02.DAT_003432	render	00064C		　カグ{keep:01}ランテスは{nl}代表的な何国家として栄えてい{keep:01}る？{nl}	What kind of nation does Kaglantes prosper as a leading example of?	58
+SHIKEN02.DAT_003432	render	00064C		　カグ{keep:01}ランテスは{nl}代表的な何国家として栄えてい{keep:01}る？{nl}	Kaglantes has flourished as a model of what kind of nation?	58
 SHIKEN02.DAT_003470	render	000669		軍事主義	Militarist	8
 SHIKEN02.DAT_00347C	render	000679		平和主義	Pacifist	8
 SHIKEN02.DAT_003488	render	000689		社会主義	Socialist	8
@@ -38,12 +38,12 @@ SHIKEN02.DAT_00349E	render	00073B		第{zero:01}問	Question [zer01]	7
 SHIKEN02.DAT_0034A9	render	00074D		第１０問	Question 10	8
 SHIKEN02.DAT_0034B5	render	000758		　ホルスの特殊能力を{nl}受け継ぐものは今まで何{keep:01}人？{nl}	How many people have inherited Horus's special ability so far?	53
 SHIKEN02.DAT_0034EE	render	000775		１人もいない	No one	12
-SHIKEN02.DAT_0034FE	render	000785		２人	2 instructors	4
+SHIKEN02.DAT_0034FE	render	000785		２人	2	4
 SHIKEN02.DAT_003506	render	000795		３人	3 people	4
 SHIKEN02.DAT_00350E	render	0007A5		５人	5 people	4
 SHIKEN02.DAT_003516	render	000847		第{zero:01}問	Question [zer01]	7
 SHIKEN02.DAT_003521	render	000859		第１０問	Question 10	8
-SHIKEN02.DAT_00352D	render	000864		　ドラ{keep:01}ゴンナイツの{nl}一員になることは{nl}どこに生まれた男子なら一度は描く{keep:01}夢？{nl}	To become one of the Dragon Knights is a dream had at least once by every boy born where?	82
+SHIKEN02.DAT_00352D	render	000864		　ドラ{keep:01}ゴンナイツの{nl}一員になることは{nl}どこに生まれた男子なら一度は描く{keep:01}夢？{nl}	In which country does every boy dream of becoming a Dragon Knight at some point?	82
 SHIKEN02.DAT_003583	render	000881		アルガルト	Algart	10
 SHIKEN02.DAT_003591	render	000891		オリビア	Olivia	8
 SHIKEN02.DAT_00359D	render	0008A1		カグ{keep:01}ランテス	Kaglantes	15
@@ -65,7 +65,7 @@ SHIKEN02.DAT_0036DC	render	000AC9		ウ{keep:01}イングドラ{keep:01}ゴン{ke
 SHIKEN02.DAT_0036FF	render	000B6B		第{zero:01}問	Question [zer01]	7
 SHIKEN02.DAT_00370A	render	000B7D		第１０問	Question 10	8
 SHIKEN02.DAT_003716	render	000B88		　プロメテウスの自慢は{keep:01}何？{nl}	What is Prometheus's pride?	31
-SHIKEN02.DAT_003739	render	000BA5		音速を超えるほどの速度	Speed faster than sound	22
+SHIKEN02.DAT_003739	render	000BA5		音速を超えるほどの速度	Supersonic speed	22
 SHIKEN02.DAT_003753	render	000BB5		均整のとれたからだ	A well-proportioned body	18
 SHIKEN02.DAT_003769	render	000BC5		長くて鋭い爪	Long, sharp claws	12
 SHIKEN02.DAT_003779	render	000BD5		敵を震え上がらせる鳴き声	A cry that makes its enemies tremble	24

@@ -93,6 +93,9 @@ def captions():
     caption("02", "Ymoji22", ["Death"], THIN, WHITE, (24, 24, 24), 1)
     caption("02", "Ymoji23", ["Coming January 20, 2000"], BRUSH, WHITE, (66, 66, 66), 1)
     caption("02", "Ymoji24", ["Planned price 1,980 yen"], BRUSH, WHITE, (16, 16, 16), 1)
+    with Image.open(OUT / "sisya" / png(path_of("02", "Ymoji24"))) as price:
+        for copy in ("DATA.GRP/RUB02.PCK/Ymoji24.div", "GRAPH.GRP/YMOJI24.DIV"):  # the Rubbish Blazon trailer's
+            save(copy, price)
 
 
 def logo():

@@ -224,7 +224,9 @@ def compose(row, en, group, limit):
             out += name_mark(piece[2:-1]) + "{nl}"
             used += 1
         elif piece.strip():
-            joined = piece if out.endswith("{pause}") else piece.lstrip()
+            if piece[0] == " " and not (pages or used or opened):
+                out += " "  # the string goes on after a name or item the game has just drawn
+            joined =piece if out.endswith("{pause}") else piece.lstrip()
             for i, line in enumerate(lines := wrap(joined.rstrip() if not joined.endswith(" ") else joined, text_px)):
                 if (w := measure(line)) > text_px:
                     problems.append(f"word wider than the box ({w}px)")

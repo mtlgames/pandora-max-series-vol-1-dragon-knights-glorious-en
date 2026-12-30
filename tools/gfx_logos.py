@@ -201,7 +201,6 @@ def bam():
         return green or blue
 
     mask = lettering_mask(im, [(8, 0, 142, 72), (110, 0, 200, 58), (200, 15, 300, 66)], text, 4)
-    px = im.load()
     front = Image.new("L", im.size)
     pen = ImageDraw.Draw(front)
     pen.polygon([(223, 55), (228, 56), (236, 61), (246, 60), (258, 55), (268, 50), (267, 60), (262, 66), (270, 76),
@@ -214,7 +213,6 @@ def bam():
     for letter, cx, cy, w, h, angle in (("B", 58, 36, 58, 62, 14), ("A", 122, 32, 60, 62, 6),
                                         ("M", 194, 32, 74, 60, -3), ("!", 262, 36, 34, 62, -9)):
         stamp(im, letter, cx, cy, w, h, angle, (74, 173, 57), (8, 33, 123), 6, cover=front)
-    assert px
     return im
 
 

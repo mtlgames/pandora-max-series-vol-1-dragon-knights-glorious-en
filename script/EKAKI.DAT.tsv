@@ -1,27 +1,27 @@
 id	kind	refs	dup	jp	en	bytes
-EKAKI.DAT_00C5D0	render	002723		いい		4
-EKAKI.DAT_00C5D8	render	002733		やだ		4
-EKAKI.DAT_00C5EF	render	009B49		{clear}{xy16:00000000}背景選択		16
-EKAKI.DAT_00C603	render	009B74		{clear}{xy16:00000000}{color:06}上下{color:7F}　背景変更		28
-EKAKI.DAT_00C623	render	009BA0		{clear}{xy16:00000000}{color:04}○{color:7F}　決定		22
-EKAKI.DAT_00C63D	render	009BCC		{clear}{xy16:00000000}{color:01}×{color:7F}　{keep:02}キャンセル		31
-EKAKI.DAT_00C66F	render	009C0C		{clear}{xy16:00000000}自分選択		16
-EKAKI.DAT_00C683	render	009C37		{clear}{xy16:00000000}{color:06}上下{color:7F}　{keep:01}ポーズ		29
-EKAKI.DAT_00C6A4	render	009C63		{clear}{xy16:00000000}{color:06}左右{color:7F}　位置		24
-EKAKI.DAT_00C6C0	render	009C8F		{clear}{xy16:00000000}{color:04}○{color:7F}　決定		22
-EKAKI.DAT_00C6DA	render	009CBB		{clear}{xy16:00000000}{color:01}×{color:7F}　{keep:02}キャンセル		31
-EKAKI.DAT_00C6FD	render	009CE7		{clear}{xy16:00000000}{color:05}□{color:7F}　{keep:01}ダッ{keep:01}シュ		32
-EKAKI.DAT_00C721	render	009D1A		{clear}{xy16:00000000}{color:05}□{color:7F}　{keep:01}ダッ{keep:01}シュ		32
-EKAKI.DAT_00C754	render	009D5A		{clear}{xy16:00000000}相手選択		16
-EKAKI.DAT_00C768	render	009D85		{clear}{xy16:00000000}{color:06}上下{color:7F}　{keep:01}ポーズ		29
-EKAKI.DAT_00C789	render	009DB1		{clear}{xy16:00000000}{color:06}左右{color:7F}　位置		24
-EKAKI.DAT_00C7A5	render	009DDD		{clear}{xy16:00000000}{color:04}○{color:7F}　決定		22
-EKAKI.DAT_00C7BF	render	009E09		{clear}{xy16:00000000}{color:01}×{color:7F}　{keep:02}キャンセル		31
-EKAKI.DAT_00C7E2	render	009E35		{clear}{xy16:00000000}{color:05}□{color:7F}　{keep:01}ダッ{keep:01}シュ		32
-EKAKI.DAT_00C806	render	009E61		{clear}{xy16:00000000}{color:03}Ｒ１{color:7F}　位置前後		28
-EKAKI.DAT_00C826	render	009E94		{clear}{xy16:00000000}{color:03}Ｒ１{color:7F}　位置前後		28
-EKAKI.DAT_00C8B5	render	00AB25		画像選択エ{keep:01}ラー{pause}		19
-EKAKI.DAT_00C8CC	render	00AC25		画像選択エ{keep:01}ラー{pause}		19
+EKAKI.DAT_00C5D0	render	002723		いい	Sure	4
+EKAKI.DAT_00C5D8	render	002733		やだ	No way	4
+EKAKI.DAT_00C5EF	render	009B49		{clear}{xy16:00000000}背景選択	Choose a Background	16
+EKAKI.DAT_00C603	render	009B74		{clear}{xy16:00000000}{color:06}上下{color:7F}　背景変更	[c6]Up/Down[/c] Change background	28
+EKAKI.DAT_00C623	render	009BA0		{clear}{xy16:00000000}{color:04}○{color:7F}　決定	[c4]○[/c] Confirm	22
+EKAKI.DAT_00C63D	render	009BCC		{clear}{xy16:00000000}{color:01}×{color:7F}　{keep:02}キャンセル	[c1]×[/c] Cancel	31
+EKAKI.DAT_00C66F	render	009C0C		{clear}{xy16:00000000}自分選択	Your Pose	16
+EKAKI.DAT_00C683	render	009C37		{clear}{xy16:00000000}{color:06}上下{color:7F}　{keep:01}ポーズ	[c6]Up/Down[/c] Pose	29
+EKAKI.DAT_00C6A4	render	009C63		{clear}{xy16:00000000}{color:06}左右{color:7F}　位置	[c6]Left/Right[/c] Position	24
+EKAKI.DAT_00C6C0	render	009C8F		{clear}{xy16:00000000}{color:04}○{color:7F}　決定	[c4]○[/c] Confirm	22
+EKAKI.DAT_00C6DA	render	009CBB		{clear}{xy16:00000000}{color:01}×{color:7F}　{keep:02}キャンセル	[c1]×[/c] Cancel	31
+EKAKI.DAT_00C6FD	render	009CE7		{clear}{xy16:00000000}{color:05}□{color:7F}　{keep:01}ダッ{keep:01}シュ	[c5]□[/c] Move faster	32
+EKAKI.DAT_00C721	render	009D1A		{clear}{xy16:00000000}{color:05}□{color:7F}　{keep:01}ダッ{keep:01}シュ	[c5]□[/c] Move faster	32
+EKAKI.DAT_00C754	render	009D5A		{clear}{xy16:00000000}相手選択	Your Partner's Pose	16
+EKAKI.DAT_00C768	render	009D85		{clear}{xy16:00000000}{color:06}上下{color:7F}　{keep:01}ポーズ	[c6]Up/Down[/c] Pose	29
+EKAKI.DAT_00C789	render	009DB1		{clear}{xy16:00000000}{color:06}左右{color:7F}　位置	[c6]Left/Right[/c] Position	24
+EKAKI.DAT_00C7A5	render	009DDD		{clear}{xy16:00000000}{color:04}○{color:7F}　決定	[c4]○[/c] Confirm	22
+EKAKI.DAT_00C7BF	render	009E09		{clear}{xy16:00000000}{color:01}×{color:7F}　{keep:02}キャンセル	[c1]×[/c] Cancel	31
+EKAKI.DAT_00C7E2	render	009E35		{clear}{xy16:00000000}{color:05}□{color:7F}　{keep:01}ダッ{keep:01}シュ	[c5]□[/c] Move faster	32
+EKAKI.DAT_00C806	render	009E61		{clear}{xy16:00000000}{color:03}Ｒ１{color:7F}　位置前後	[c3]R1[/c] Front/Back	28
+EKAKI.DAT_00C826	render	009E94		{clear}{xy16:00000000}{color:03}Ｒ１{color:7F}　位置前後	[c3]R1[/c] Front/Back	28
+EKAKI.DAT_00C8B5	render	00AB25		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+EKAKI.DAT_00C8CC	render	00AC25		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 EKAKI.DAT_00C8E3	render	00B868		{keep:01}セーブします{keep:01}か？	Save your game?	22
 EKAKI.DAT_00C8FD	render	00B89C		する	Yes	4
 EKAKI.DAT_00C905	render	00B8AC		しない	No	6

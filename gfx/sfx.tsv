@@ -1,6 +1,6 @@
 image	jp	en	rects	font	size	fill	line	align	note
-GRAPH.GRP/KE003_0.DIV	んもももも	Nmomomo	all						frog croak balloon
-GRAPH.GRP/KE004_0.DIV	んもももも	Nmomomo	all						same, frog sweating
+GRAPH.GRP/KE003_0.DIV	んもももも	Mmrph	all						frog croak balloon
+GRAPH.GRP/KE004_0.DIV	んもももも	Mmrph	all						same, frog sweating
 GRAPH.GRP/KK001_0.DIV	すく	Hop|Up!	all						two halves that move apart, one word each
 GRAPH.GRP/KK005_0.DIV	ざぱ	Splash!	all						splash art kept
 GRAPH.GRP/KK006_0.DIV	みずたまり	A puddle	all						bubble
@@ -15,10 +15,10 @@ GRAPH.GRP/KK025_0.DIV	ぽちゃ	Plop!	all						water art kept
 GRAPH.GRP/KK026_0.DIV	はぁ	Haah	all						sigh bubble
 GRAPH.GRP/KK030_0.DIV	ぜんぶ	All of it	all						bubble
 GRAPH.GRP/KK031_0.DIV	くわ	Gwah!	all						-
-GRAPH.GRP/KK033_0.DIV	んも	Nmo	all						frog bubble
+GRAPH.GRP/KK033_0.DIV	んも	Mrph	all						frog bubble
 GRAPH.GRP/KK034_0.DIV	よろ	Wob|ble	all						two small groups as in the original
 GRAPH.GRP/KK035_0.DIV	おしまい	The End	all						-
-GRAPH.GRP/KK036_0.DIV	んもももも	Nmomomo	all						balloon alone
+GRAPH.GRP/KK036_0.DIV	んもももも	Mmrph	all						balloon alone
 GRAPH.GRP/KK053_0.DIV	がらがらがっしゃーん！！	Clatter|Ker-crash!!	all						burst rebuilt behind the letters
 GRAPH.GRP/KK054_0.DIV	ピンポ～ン	Ding-dong!	all						strokes redrawn
 GRAPH.GRP/KK056_0.DIV	がばっ	Jolt!	all						-

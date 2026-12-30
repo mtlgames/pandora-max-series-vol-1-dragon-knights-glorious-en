@@ -78,7 +78,7 @@ SHIKEN01.DAT_003A3B	render	000CDA		研修生全員	Every trainee	10
 SHIKEN01.DAT_003A49	render	000CEA		隊長のみ	Only the captains	8
 SHIKEN01.DAT_003A55	render	000D8C		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_003A60	render	000D9E		第１０問	Question 10	8
-SHIKEN01.DAT_003A6C	render	000DA9		　ドラ{keep:01}ゴンナイツを目指す者の{nl}半数以上はどの部隊に憧れて{keep:01}やってく{keep:01}る？{nl}	More than half of those who aim for the Dragon Knights come because they admire which corps?	79
+SHIKEN01.DAT_003A6C	render	000DA9		　ドラ{keep:01}ゴンナイツを目指す者の{nl}半数以上はどの部隊に憧れて{keep:01}やってく{keep:01}る？{nl}	Which corps inspires at least half of all aspiring Dragon Knights to apply?	79
 SHIKEN01.DAT_003ABF	render	000DC6		風竜隊	Wind Dragon Corps	6
 SHIKEN01.DAT_003AC9	render	000DD6		海竜隊	Sea Dragon Corps	6
 SHIKEN01.DAT_003AD3	render	000DE6		地竜隊	Earth Dragon Corps	6
@@ -101,8 +101,8 @@ SHIKEN01.DAT_003C50	render	0010B0		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_003C5B	render	0010C2		第１０問	Question 10	8
 SHIKEN01.DAT_003C67	render	0010CD		　{pair}『{indent}太陽の大虐{keep:01}殺』{dedent}という{nl}事件で何人の教官が犠牲に{keep:01}なっ{keep:01}た？{nl}	How many instructors fell victim to the incident called the 'Massacre of the Sun'?	75
 SHIKEN01.DAT_003CB6	render	0010EA		１人も犠牲に{keep:01}なっていない	Not a single one	27
-SHIKEN01.DAT_003CD5	render	0010FA		２人	2 instructors	4
-SHIKEN01.DAT_003CDD	render	00110A		７人	7 instructors	4
+SHIKEN01.DAT_003CD5	render	0010FA		２人	2	4
+SHIKEN01.DAT_003CDD	render	00110A		７人	7	4
 SHIKEN01.DAT_003CE5	render	00111A		１０人	10 instructors	6
 SHIKEN01.DAT_003CEF	render	0011BC		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_003CFA	render	0011CE		第１０問	Question 10	8
@@ -113,7 +113,7 @@ SHIKEN01.DAT_003D35	render	001216		１１名	11 people	6
 SHIKEN01.DAT_003D3F	render	001226		２２名	22 people	6
 SHIKEN01.DAT_003D49	render	0012C8		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_003D54	render	0012DA		第１０問	Question 10	8
-SHIKEN01.DAT_003D60	render	0012E5		　ドラ{keep:01}ゴンナイツの{nl}隊員の間で絶対的な規則に{keep:01}よって{nl}守られているもの{keep:01}は？{nl}	Among the members of the Dragon Knights, what is protected by absolute rules?	83
+SHIKEN01.DAT_003D60	render	0012E5		　ドラ{keep:01}ゴンナイツの{nl}隊員の間で絶対的な規則に{keep:01}よって{nl}守られているもの{keep:01}は？{nl}	What must all Dragon Knights uphold without exception?	83
 SHIKEN01.DAT_003DB7	render	001302		ドラ{keep:01}ゴンと正しく付き合うこと	Getting along with dragons properly	31
 SHIKEN01.DAT_003DDA	render	001312		連帯感	Solidarity	6
 SHIKEN01.DAT_003DE4	render	001322		誇りと威厳を{keep:01}持った行動	Acting with pride and dignity	25

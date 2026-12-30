@@ -22,7 +22,7 @@ SHIKEN04.DAT_0034B1	render	00048A		カ{keep:01}ノン園御屋敷街で隠居生
 SHIKEN04.DAT_0034D2	render	00049A		ドラ{keep:01}ゴンナイツ研修生の{nl}教官を務める	Serve as instructors for[n]Dragon Knights trainees	39
 SHIKEN04.DAT_0034FD	render	00053C		第{zero:01}問	Question [zer01]	7
 SHIKEN04.DAT_003508	render	00054E		第１０問	Question 10	8
-SHIKEN04.DAT_003514	render	000559		　{keep:02}フェン{keep:01}シングを操る隊長{keep:01}は？{nl}	Which captain uses fencing?	39
+SHIKEN04.DAT_003514	render	000559		　{keep:02}フェン{keep:01}シングを操る隊長{keep:01}は？{nl}	Which captain is a fencer?	39
 SHIKEN04.DAT_00353F	render	000576		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
 SHIKEN04.DAT_003559	render	000586		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ	Rubengartz Hathaway	40
 SHIKEN04.DAT_003585	render	000596		マ{keep:01}ディ{keep:01}カン・クロウ	Madigan Crow	24
@@ -43,7 +43,7 @@ SHIKEN04.DAT_0036E7	render	0007AE		グ{keep:01}リッ{keep:01}ケン・{keep:01}
 SHIKEN04.DAT_003711	render	0007BE		ホルス・サラ{keep:01}シュ{keep:01}タン	Horus Sarashtan	26
 SHIKEN04.DAT_00372F	render	000860		第{zero:01}問	Question [zer01]	7
 SHIKEN04.DAT_00373A	render	000872		第１０問	Question 10	8
-SHIKEN04.DAT_003746	render	00087D		　地竜隊の駆るドラ{keep:01}ゴンで{nl}{keep:01}ファイ{keep:01}ヤーブレスやアイスブレスなど{nl}攻撃的な息を吐くの{keep:01}は？{nl}	Which dragon ridden by the Earth Dragon Corps breathes offensive breath such as fire breath and ice breath?	98
+SHIKEN04.DAT_003746	render	00087D		　地竜隊の駆るドラ{keep:01}ゴンで{nl}{keep:01}ファイ{keep:01}ヤーブレスやアイスブレスなど{nl}攻撃的な息を吐くの{keep:01}は？{nl}	Which dragon in the Earth Dragon Corps uses breath attacks such as fire and ice?	98
 SHIKEN04.DAT_0037AC	render	00089A		マ{keep:01}ウントドラ{keep:01}ゴン	Mount Dragon	22
 SHIKEN04.DAT_0037C6	render	0008AA		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー	Dragon Fairy	27
 SHIKEN04.DAT_0037E5	render	0008BA		ドラ{keep:01}ゴンサウルス	Dragonsaurus	19

@@ -1,142 +1,142 @@
 id	kind	refs	dup	jp	en	bytes
 SAKABA.DAT_006BA2	render	000467		{keep:01}ポー{keep:01}チェ：{nl}{pair}「{indent}		24
-SAKABA.DAT_006BC5	render	0004C9		{color:07}{keep:03}でーーー{keep:01}す」{dedent}		23
-SAKABA.DAT_006BE0	render	0004D6		お待ちどおさ{keep:01}ま、{color:06}		22
-SAKABA.DAT_006BFA	render	000506		{color:07}で{keep:01}す」{dedent}		14
-SAKABA.DAT_006C13	render	000543		{color:07}あがりまし{keep:05}たーーーっ」{dedent}		30
-SAKABA.DAT_006C3C	render	000580		{color:07}お願いし{keep:03}まーーー{keep:01}す」{dedent}		31
-SAKABA.DAT_006C5F	render	00058D		は{keep:01}い、{color:06}		12
-SAKABA.DAT_006C6F	render	0005BD		{color:07}で{keep:01}す」{dedent}		14
+SAKABA.DAT_006BC5	render	0004C9		{color:07}{keep:03}でーーー{keep:01}す」{dedent}	, readyyy!	23
+SAKABA.DAT_006BE0	render	0004D6		お待ちどおさ{keep:01}ま、{color:06}	Here you are,	22
+SAKABA.DAT_006BFA	render	000506		{color:07}で{keep:01}す」{dedent}	!	14
+SAKABA.DAT_006C13	render	000543		{color:07}あがりまし{keep:05}たーーーっ」{dedent}	, order uuup!	30
+SAKABA.DAT_006C3C	render	000580		{color:07}お願いし{keep:03}まーーー{keep:01}す」{dedent}	, pleeease!	31
+SAKABA.DAT_006C5F	render	00058D		は{keep:01}い、{color:06}	Okay,	12
+SAKABA.DAT_006C6F	render	0005BD		{color:07}で{keep:01}す」{dedent}	!	14
 SAKABA.DAT_006C81	render	0005D1		{pair}「{indent}		6
-SAKABA.DAT_006C92	render	000633		{color:07}あ{keep:01}がった{keep:01}よ」{dedent}		23
-SAKABA.DAT_006CAD	render	000640		ほ{keep:01}い、{color:06}		12
+SAKABA.DAT_006C92	render	000633		{color:07}あ{keep:01}がった{keep:01}よ」{dedent}	, order up.	23
+SAKABA.DAT_006CAD	render	000640		ほ{keep:01}い、{color:06}	Here ya go,	12
 SAKABA.DAT_006CBD	render	000670		{color:07}」{dedent}		7
-SAKABA.DAT_006CCF	render	0006AD		{color:07}お待ちど{keep:01}う」{dedent}		20
-SAKABA.DAT_006CEE	render	0006EA		{color:07}お待{keep:02}ちっ」{dedent}		18
-SAKABA.DAT_006D0B	render	000727		{color:07}だ{keep:01}よ」{dedent}		14
-SAKABA.DAT_006D23	render	0007F0		{pair}「{indent}腹{keep:01}減って{keep:01}たんだ{keep:01}よ」{dedent}{wait}		37
-SAKABA.DAT_006D4C	render	0007FD		{pair}「{indent}このノドごしがた{keep:01}まんない{keep:02}ねー」{dedent}{wait}		46
-SAKABA.DAT_006D7E	render	00080A		{pair}「{indent}{keep:01}おっ　いい{keep:01}ね、いい{keep:01}ね」{dedent}{wait}		41
-SAKABA.DAT_006DAB	render	000817		{pair}「{indent}うまそ{keep:01}～」{dedent}{wait}		23
-SAKABA.DAT_006DC6	render	000824		{pair}「{indent}ありがと{keep:02}さん」{dedent}{wait}		27
-SAKABA.DAT_006DE5	render	000831		{pair}「{indent}うま{keep:01}いん{keep:01}だ、これ{keep:01}が」{dedent}{wait}		39
-SAKABA.DAT_006E10	render	00083E		{pair}「{indent}{keep:02}うん、{keep:02}うん」{dedent}{wait}		28
-SAKABA.DAT_006E30	render	00084B		{pair}「{indent}よだれで{keep:01}ちゃうね{keep:01}～」{dedent}{wait}		36
-SAKABA.DAT_006E58	render	000858		{pair}「{indent}来{keep:01}た、来{keep:02}た！」{dedent}{wait}		30
-SAKABA.DAT_006E7A	render	000865		{pair}「{indent}ごくろう{keep:02}さん」{dedent}{wait}		27
-SAKABA.DAT_006E99	render	000872		{pair}「{indent}{keep:03}キューっとくる{keep:02}ねぇ」{dedent}{wait}		36
-SAKABA.DAT_006EC1	render	0008EF		{pair}「{indent}お腹ペコペコ{keep:02}よー」{dedent}{wait}		31
-SAKABA.DAT_006EE4	render	0008FC		{pair}「{indent}{keep:01}ちょう{keep:01}ど、ノド乾いて{keep:01}たん{keep:02}だぁ」{dedent}{wait}		52
-SAKABA.DAT_006F1C	render	000909		{pair}「{indent}いや{keep:02}～ん、おいし{keep:01}そー{keep:03}じゃん」{dedent}{wait}		47
-SAKABA.DAT_006F4F	render	000916		{pair}「{indent}{keep:01}サン{keep:03}キュー」{dedent}{wait}		28
-SAKABA.DAT_006F6F	render	000923		{pair}「{indent}こ{keep:01}れ、おいしいの{keep:01}よ」{dedent}{wait}		36
-SAKABA.DAT_006F97	render	000930		{pair}「{indent}おいしそうかも{keep:01}～」{dedent}{wait}		31
-SAKABA.DAT_006FBA	render	00093D		{pair}「{indent}そうそ{keep:01}う、これこ{keep:02}れ！」{dedent}{wait}		38
-SAKABA.DAT_006FE4	render	00094A		{pair}「{indent}う{keep:02}～ん、いい香{keep:01}り」{dedent}{wait}		34
-SAKABA.DAT_00700A	render	000957		{pair}「{indent}いただき{keep:01}まー{keep:02}す！」{dedent}{wait}		34
-SAKABA.DAT_007030	render	000964		{pair}「{indent}{keep:01}待ってたよ{keep:01}～」{dedent}{wait}		30
-SAKABA.DAT_007052	render	000971		{pair}「{indent}う{keep:02}わぁ、き{keep:01}れー{keep:01}い」{dedent}{wait}		37
-SAKABA.DAT_007081	render	000A0D		{pair}「{indent}オレの{keep:01}じゃない{keep:01}ぞ」{dedent}{wait}		34
-SAKABA.DAT_0070A7	render	000A1A		{pair}「{indent}は{keep:02}あ？」{dedent}{wait}		21
-SAKABA.DAT_0070C0	render	000A27		{pair}「{indent}{keep:01}頼んでない{keep:01}ぞ、こ{keep:01}れ」{dedent}{wait}		39
-SAKABA.DAT_0070EB	render	000A34		{pair}「{indent}注文違{keep:01}うん{keep:01}じゃない{keep:02}か？」{dedent}{wait}		43
-SAKABA.DAT_00711A	render	000A41		{pair}「{indent}オ{keep:01}レ、{keep:01}こんなの{keep:01}頼ん{keep:02}だ？」{dedent}{wait}		46
-SAKABA.DAT_00714C	render	000A4E		{pair}「{keep:02}{indent}ん？　間違い{keep:01}じゃない{keep:02}の？」{dedent}{wait}		45
-SAKABA.DAT_00717D	render	000A5B		{pair}「{indent}違う{keep:01}よ、こ{keep:01}れ」{dedent}{wait}		30
-SAKABA.DAT_00719F	render	000A68		{pair}「{indent}{keep:01}何、こ{keep:01}れ？　{keep:01}サービ{keep:02}ス？」{dedent}{wait}		46
-SAKABA.DAT_0071D1	render	000A75		{pair}「{indent}ここ{keep:01}じゃない{keep:01}よ」{dedent}{wait}		32
-SAKABA.DAT_0071F5	render	000AC5		{pair}「{indent}私の{keep:01}じゃないわ{keep:01}よ」{dedent}{wait}		34
-SAKABA.DAT_00721B	render	000AD2		{pair}「{indent}{keep:03}エッ？」{dedent}{wait}		21
-SAKABA.DAT_007234	render	000ADF		{pair}「{indent}{keep:01}頼んでないわ{keep:01}よ、{keep:01}私」{dedent}{wait}		39
-SAKABA.DAT_00725F	render	000AEC		{pair}「{indent}違います{keep:01}よ、こ{keep:01}れ」{dedent}{wait}		34
-SAKABA.DAT_007285	render	000AF9		{pair}「{indent}こ{keep:01}れって…{keep:02}何？」{dedent}{wait}		32
-SAKABA.DAT_0072A9	render	000B06		{pair}「{indent}ええと…{keep:01}こんなの注文したかし{keep:02}ら？」{dedent}{wait}		50
-SAKABA.DAT_0072DF	render	000B13		{pair}「{indent}何かの間違い{keep:01}じゃな{keep:02}い？」{dedent}{wait}		40
-SAKABA.DAT_00730B	render	000B20		{pair}「{indent}{keep:01}頼んでな{keep:01}いんだけど{keep:02}…？」{dedent}{wait}		43
-SAKABA.DAT_00733A	render	000B2D		{pair}「{indent}他の人の{keep:01}じゃない{keep:02}の？」{dedent}{wait}		38
-SAKABA.DAT_007364	render	0010CA		{keep:01}ワッカ{keep:01}ワッカ熱燗		22
-SAKABA.DAT_00737E	render	001110		ピ{keep:01}ノッ{keep:01}チン{keep:01}ソーダ		25
-SAKABA.DAT_00739B	render	001156		ムリ{keep:01}トール５年もの		21
-SAKABA.DAT_0073B4	render	00119C		ブフ{keep:01}ランペ生酒		17
-SAKABA.DAT_0073C9	render	0011E2		ガガリコ酒		10
-SAKABA.DAT_0073D7	render	001228		ライルメイズ{keep:01}ソーダ		21
-SAKABA.DAT_0073F0	render	00126E		パ{keep:01}ペンチリク{keep:01}エーレ酒		26
-SAKABA.DAT_00740E	render	0012B4		ドラ{keep:01}ゴンキ{keep:01}ラー酒		22
-SAKABA.DAT_007428	render	0012FA		自家醸造ハルキリアス		20
-SAKABA.DAT_007440	render	001340		地酒ドラ{keep:01}ゴン’Ｓブ{keep:01}ラッド		30
-SAKABA.DAT_007462	render	001386		豪酒ヘ{keep:01}ブンｏｒヘル		21
-SAKABA.DAT_00747B	render	0013CC		蒸留酒ナイトメア		16
-SAKABA.DAT_00748F	render	001412		純米酒デイド{keep:01}リーム		21
-SAKABA.DAT_0074A8	render	001458		苺酒”白い季節の贈り物”		24
-SAKABA.DAT_0074C4	render	00149E		甘水”せつないささやき”		24
-SAKABA.DAT_0074E0	render	0014E4		果実酒”甘い唇”		16
-SAKABA.DAT_0074F4	render	00152A		桃酒”週末の約束”		18
-SAKABA.DAT_00750A	render	001570		{keep:01}ポッタリ{keep:02}キュール		22
-SAKABA.DAT_007524	render	0015B6		サタ{keep:01}ディ酒		13
-SAKABA.DAT_007535	render	0015FC		ポ{keep:01}レッカ水割り		17
-SAKABA.DAT_00754A	render	001642		ロゼ{pair}『{indent}セテ・デ・{keep:01}ペー{keep:01}ル』{dedent}		36
-SAKABA.DAT_007572	render	001688		{keep:01}インブルグラのダブル		23
-SAKABA.DAT_00758D	render	0016CE		{keep:01}アーシア水割り		17
-SAKABA.DAT_0075A2	render	001714		マイ{keep:01}ゾンの赤		15
-SAKABA.DAT_0075B5	render	00175A		コモモカクテル		14
-SAKABA.DAT_0075C7	render	0017A0		ワル{keep:01}カンサ{keep:01}ワー		20
-SAKABA.DAT_0075DF	render	0017E6		{keep:02}トーン{keep:01}ビール		18
-SAKABA.DAT_0075F5	render	00182C		大吟醸・憂鳳凰		14
-SAKABA.DAT_007607	render	001872		古酒ブ{keep:01}ループラム		19
-SAKABA.DAT_00761E	render	0018B8		アリ{keep:01}カントの肝酢漬け		23
-SAKABA.DAT_007639	render	0018FE		オル{keep:01}ディのフ{keep:01}ロースト		26
-SAKABA.DAT_007657	render	001944		{keep:01}ノッチサラダ		15
-SAKABA.DAT_00766A	render	00198A		{keep:01}クァバ{keep:01}クァバ		18
-SAKABA.DAT_007680	render	0019D0		焼きマ{keep:01}ナッ{keep:01}ツェ		20
-SAKABA.DAT_007698	render	001A16		さやピ{keep:01}ノッチ		15
-SAKABA.DAT_0076AB	render	001A5C		寒ビラノスの刺し身		18
-SAKABA.DAT_0076C1	render	001AA2		パタバタの串焼き		16
-SAKABA.DAT_0076D5	render	001AE8		サ{keep:02}ワーン生肝		15
-SAKABA.DAT_0076E8	render	001B2E		ラ{keep:02}ムーンの燻製		17
-SAKABA.DAT_0076FD	render	001B74		あつあつ{keep:01}キュスト		19
-SAKABA.DAT_007714	render	001BBA		辛々パ{keep:01}ペット		15
-SAKABA.DAT_007727	render	001C00		{keep:01}ランパリラ厚焼き		19
-SAKABA.DAT_00773E	render	001C46		ゼムラネの盛り合わせ		20
-SAKABA.DAT_007756	render	001C8C		スライムゼ{keep:01}リーサラダ		23
-SAKABA.DAT_007771	render	001CD2		キ{keep:01}ラーラ{keep:01}ビットの姿焼き		28
-SAKABA.DAT_007791	render	001D18		スライムの塩辛		14
-SAKABA.DAT_0077A3	render	001D5E		コリコ{keep:01}リンの軟骨揚げ		23
-SAKABA.DAT_0077BE	render	001DA4		キ{keep:01}ラー{keep:02}フィッ{keep:01}シュの塩焼き		33
-SAKABA.DAT_0077E3	render	001DEA		ク{keep:01}ラー{keep:01}ケンの沖造り		24
-SAKABA.DAT_0077FF	render	001E30		{keep:01}ドンパル煮		13
-SAKABA.DAT_007810	render	001E76		プチク{keep:01}ラー{keep:01}ケンの一夜干し		30
-SAKABA.DAT_007832	render	001EBD		マ{keep:01}ルー{keep:01}ニャと{keep:01}サンゾのマ{keep:01}ター炒め		42
-SAKABA.DAT_007860	render	001F03		ダムダムの磯焼き		16
-SAKABA.DAT_007874	render	001F49		マカルトサラダ		14
-SAKABA.DAT_007886	render	001F8F		{keep:01}ペッ{keep:01}チャ蒸し		18
-SAKABA.DAT_00789C	render	001FD5		バ{keep:01}リー{keep:02}フィッ{keep:01}シュスライス		33
-SAKABA.DAT_0078C1	render	00201B		メ{keep:01}ヘングライス		17
-SAKABA.DAT_0078D6	render	002061		スコイタのマリネ		16
-SAKABA.DAT_0078EA	render	0020A7		ニ{keep:01}エッ{keep:01}ツェサラダ		22
-SAKABA.DAT_007904	render	0020ED		イ{keep:01}コン{keep:01}スープ		18
-SAKABA.DAT_00791A	render	002133		ド{keep:01}ルーナフ{keep:01}ルーツ		22
-SAKABA.DAT_007934	render	002179		ゆで{keep:01}ノップル		15
-SAKABA.DAT_007947	render	0021BF		ゲ{keep:01}ロンボカ{keep:01}レー		20
-SAKABA.DAT_00795F	render	002205		ピ{keep:01}ノッチフライ		17
-SAKABA.DAT_007974	render	00224B		生{keep:01}ペッタ		11
-SAKABA.DAT_007983	render	002291		ムリ{keep:01}トーレ１０年もの		23
-SAKABA.DAT_00799E	render	0022D7		ム{keep:01}ニョマ{keep:03}ニャーン酒		24
-SAKABA.DAT_0079BA	render	00231D		{keep:01}ラーマの{keep:01}ザー{keep:01}ムッ{keep:01}シュ割り		36
-SAKABA.DAT_0079E2	render	002363		果実酒”ビビの泪”		18
-SAKABA.DAT_0079F8	render	0023A9		銘酒{keep:01}レッドバイ{keep:01}パー		24
-SAKABA.DAT_007A14	render	0023EF		麦酒”桜色の思い出”		20
-SAKABA.DAT_007A2C	render	002435		孟酒		4
-SAKABA.DAT_007A34	render	00247B		{keep:01}チークス酒		13
-SAKABA.DAT_007A45	render	0024C1		ダル{keep:01}ファイの{keep:01}ロック		24
-SAKABA.DAT_007A61	render	002507		{keep:01}ウェスツ{keep:01}ビール		20
-SAKABA.DAT_007A79	render	00254D		ナ{keep:01}トゥラ酒		13
-SAKABA.DAT_007A8A	render	002593		ポ{keep:01}トンのガマナ和え		21
-SAKABA.DAT_007AA3	render	0025D9		レリオ煮込み		12
-SAKABA.DAT_007AB3	render	00261F		ゴレリ{keep:01}オンナイツ		19
-SAKABA.DAT_007ACA	render	002665		デクス{keep:01}マッ{keep:01}キーナ		22
-SAKABA.DAT_007AE4	render	0026AB		フロ{keep:01}メンスの卵		17
-SAKABA.DAT_007AF9	render	0026F1		マ{keep:01}ナン{keep:01}タン盛り合わせ		26
-SAKABA.DAT_007B17	render	002737		{keep:01}フーカス{keep:01}プーカス		22
+SAKABA.DAT_006CCF	render	0006AD		{color:07}お待ちど{keep:01}う」{dedent}	, all yours.	20
+SAKABA.DAT_006CEE	render	0006EA		{color:07}お待{keep:02}ちっ」{dedent}	, ready!	18
+SAKABA.DAT_006D0B	render	000727		{color:07}だ{keep:01}よ」{dedent}	, right here.	14
+SAKABA.DAT_006D23	render	0007F0		{pair}「{indent}腹{keep:01}減って{keep:01}たんだ{keep:01}よ」{dedent}{wait}	Man, I was starving!	37
+SAKABA.DAT_006D4C	render	0007FD		{pair}「{indent}このノドごしがた{keep:01}まんない{keep:02}ねー」{dedent}{wait}	Ahh, it goes down so smooth!	46
+SAKABA.DAT_006D7E	render	00080A		{pair}「{indent}{keep:01}おっ　いい{keep:01}ね、いい{keep:01}ね」{dedent}{wait}	Ooh, nice, nice!	41
+SAKABA.DAT_006DAB	render	000817		{pair}「{indent}うまそ{keep:01}～」{dedent}{wait}	Looks gooood!	23
+SAKABA.DAT_006DC6	render	000824		{pair}「{indent}ありがと{keep:02}さん」{dedent}{wait}	Thanks a bunch.	27
+SAKABA.DAT_006DE5	render	000831		{pair}「{indent}うま{keep:01}いん{keep:01}だ、これ{keep:01}が」{dedent}{wait}	This stuff's really good, y'know.	39
+SAKABA.DAT_006E10	render	00083E		{pair}「{indent}{keep:02}うん、{keep:02}うん」{dedent}{wait}	Yep, yep.	28
+SAKABA.DAT_006E30	render	00084B		{pair}「{indent}よだれで{keep:01}ちゃうね{keep:01}～」{dedent}{wait}	My mouth's waterin' already!	36
+SAKABA.DAT_006E58	render	000858		{pair}「{indent}来{keep:01}た、来{keep:02}た！」{dedent}{wait}	It's here, it's here!	30
+SAKABA.DAT_006E7A	render	000865		{pair}「{indent}ごくろう{keep:02}さん」{dedent}{wait}	Good work, kid.	27
+SAKABA.DAT_006E99	render	000872		{pair}「{indent}{keep:03}キューっとくる{keep:02}ねぇ」{dedent}{wait}	Whoo, that hits the spot!	36
+SAKABA.DAT_006EC1	render	0008EF		{pair}「{indent}お腹ペコペコ{keep:02}よー」{dedent}{wait}	I'm absolutely famished!	31
+SAKABA.DAT_006EE4	render	0008FC		{pair}「{indent}{keep:01}ちょう{keep:01}ど、ノド乾いて{keep:01}たん{keep:02}だぁ」{dedent}{wait}	Perfect, I was getting thirsty!	52
+SAKABA.DAT_006F1C	render	000909		{pair}「{indent}いや{keep:02}～ん、おいし{keep:01}そー{keep:03}じゃん」{dedent}{wait}	Ooh, doesn't that look yummy!	47
+SAKABA.DAT_006F4F	render	000916		{pair}「{indent}{keep:01}サン{keep:03}キュー」{dedent}{wait}	Thank youuu!	28
+SAKABA.DAT_006F6F	render	000923		{pair}「{indent}こ{keep:01}れ、おいしいの{keep:01}よ」{dedent}{wait}	This one's delicious, you know.	36
+SAKABA.DAT_006F97	render	000930		{pair}「{indent}おいしそうかも{keep:01}～」{dedent}{wait}	Hmm, this might be tasty!	31
+SAKABA.DAT_006FBA	render	00093D		{pair}「{indent}そうそ{keep:01}う、これこ{keep:02}れ！」{dedent}{wait}	Yes, yes, this is it!	38
+SAKABA.DAT_006FE4	render	00094A		{pair}「{indent}う{keep:02}～ん、いい香{keep:01}り」{dedent}{wait}	Mmm, it smells wonderful.	34
+SAKABA.DAT_00700A	render	000957		{pair}「{indent}いただき{keep:01}まー{keep:02}す！」{dedent}{wait}	Time to dig in!	34
+SAKABA.DAT_007030	render	000964		{pair}「{indent}{keep:01}待ってたよ{keep:01}～」{dedent}{wait}	I've been waiting for this!	30
+SAKABA.DAT_007052	render	000971		{pair}「{indent}う{keep:02}わぁ、き{keep:01}れー{keep:01}い」{dedent}{wait}	Wow, it's so pretty!	37
+SAKABA.DAT_007081	render	000A0D		{pair}「{indent}オレの{keep:01}じゃない{keep:01}ぞ」{dedent}{wait}	That ain't mine.	34
+SAKABA.DAT_0070A7	render	000A1A		{pair}「{indent}は{keep:02}あ？」{dedent}{wait}	Huh?	21
+SAKABA.DAT_0070C0	render	000A27		{pair}「{indent}{keep:01}頼んでない{keep:01}ぞ、こ{keep:01}れ」{dedent}{wait}	Hey, I didn't order this.	39
+SAKABA.DAT_0070EB	render	000A34		{pair}「{indent}注文違{keep:01}うん{keep:01}じゃない{keep:02}か？」{dedent}{wait}	Didn't you get the order wrong?	43
+SAKABA.DAT_00711A	render	000A41		{pair}「{indent}オ{keep:01}レ、{keep:01}こんなの{keep:01}頼ん{keep:02}だ？」{dedent}{wait}	Did I order something like this?	46
+SAKABA.DAT_00714C	render	000A4E		{pair}「{keep:02}{indent}ん？　間違い{keep:01}じゃない{keep:02}の？」{dedent}{wait}	Hm? Isn't this a mistake?	45
+SAKABA.DAT_00717D	render	000A5B		{pair}「{indent}違う{keep:01}よ、こ{keep:01}れ」{dedent}{wait}	Nope, not this.	30
+SAKABA.DAT_00719F	render	000A68		{pair}「{indent}{keep:01}何、こ{keep:01}れ？　{keep:01}サービ{keep:02}ス？」{dedent}{wait}	What's this? On the house?	46
+SAKABA.DAT_0071D1	render	000A75		{pair}「{indent}ここ{keep:01}じゃない{keep:01}よ」{dedent}{wait}	Wrong table, pal.	32
+SAKABA.DAT_0071F5	render	000AC5		{pair}「{indent}私の{keep:01}じゃないわ{keep:01}よ」{dedent}{wait}	That isn't mine, dear.	34
+SAKABA.DAT_00721B	render	000AD2		{pair}「{indent}{keep:03}エッ？」{dedent}{wait}	What?	21
+SAKABA.DAT_007234	render	000ADF		{pair}「{indent}{keep:01}頼んでないわ{keep:01}よ、{keep:01}私」{dedent}{wait}	I never ordered that.	39
+SAKABA.DAT_00725F	render	000AEC		{pair}「{indent}違います{keep:01}よ、こ{keep:01}れ」{dedent}{wait}	Excuse me, this isn't right.	34
+SAKABA.DAT_007285	render	000AF9		{pair}「{indent}こ{keep:01}れって…{keep:02}何？」{dedent}{wait}	What... is this?	32
+SAKABA.DAT_0072A9	render	000B06		{pair}「{indent}ええと…{keep:01}こんなの注文したかし{keep:02}ら？」{dedent}{wait}	Um... did I order something like this?	50
+SAKABA.DAT_0072DF	render	000B13		{pair}「{indent}何かの間違い{keep:01}じゃな{keep:02}い？」{dedent}{wait}	Isn't there some mistake?	40
+SAKABA.DAT_00730B	render	000B20		{pair}「{indent}{keep:01}頼んでな{keep:01}いんだけど{keep:02}…？」{dedent}{wait}	I didn't order this, though...?	43
+SAKABA.DAT_00733A	render	000B2D		{pair}「{indent}他の人の{keep:01}じゃない{keep:02}の？」{dedent}{wait}	Isn't this somebody else's?	38
+SAKABA.DAT_007364	render	0010CA		{keep:01}ワッカ{keep:01}ワッカ熱燗	Hot Wakka-Wakka	22
+SAKABA.DAT_00737E	render	001110		ピ{keep:01}ノッ{keep:01}チン{keep:01}ソーダ	Pinotchin Soda	25
+SAKABA.DAT_00739B	render	001156		ムリ{keep:01}トール５年もの	5-Year-Old Muritole	21
+SAKABA.DAT_0073B4	render	00119C		ブフ{keep:01}ランペ生酒	Unpasteurized Bouflampe Sake	17
+SAKABA.DAT_0073C9	render	0011E2		ガガリコ酒	Gagarico Liquor	10
+SAKABA.DAT_0073D7	render	001228		ライルメイズ{keep:01}ソーダ	Ryle Maize Soda	21
+SAKABA.DAT_0073F0	render	00126E		パ{keep:01}ペンチリク{keep:01}エーレ酒	Papenchiriquere Liquor	26
+SAKABA.DAT_00740E	render	0012B4		ドラ{keep:01}ゴンキ{keep:01}ラー酒	Dragon Killer Liquor	22
+SAKABA.DAT_007428	render	0012FA		自家醸造ハルキリアス	House-Brewed Harkilias	20
+SAKABA.DAT_007440	render	001340		地酒ドラ{keep:01}ゴン’Ｓブ{keep:01}ラッド	Dragon's Blood Local Brew	30
+SAKABA.DAT_007462	render	001386		豪酒ヘ{keep:01}ブンｏｒヘル	Heaven or Hell Hard Liquor	21
+SAKABA.DAT_00747B	render	0013CC		蒸留酒ナイトメア	Nightmare Spirits	16
+SAKABA.DAT_00748F	render	001412		純米酒デイド{keep:01}リーム	Daydream Rice Wine	21
+SAKABA.DAT_0074A8	render	001458		苺酒”白い季節の贈り物”	White Season's Gift Strawberry Wine	24
+SAKABA.DAT_0074C4	render	00149E		甘水”せつないささやき”	Wistful Whisper Sweet Water	24
+SAKABA.DAT_0074E0	render	0014E4		果実酒”甘い唇”	Sweet Lips Fruit Wine	16
+SAKABA.DAT_0074F4	render	00152A		桃酒”週末の約束”	Weekend Promise Peach Wine	18
+SAKABA.DAT_00750A	render	001570		{keep:01}ポッタリ{keep:02}キュール	Pottaliqueur	22
+SAKABA.DAT_007524	render	0015B6		サタ{keep:01}ディ酒	Saturday Liquor	13
+SAKABA.DAT_007535	render	0015FC		ポ{keep:01}レッカ水割り	Polecca and Water	17
+SAKABA.DAT_00754A	render	001642		ロゼ{pair}『{indent}セテ・デ・{keep:01}ペー{keep:01}ル』{dedent}	'Sete de Pere' Rose	36
+SAKABA.DAT_007572	render	001688		{keep:01}インブルグラのダブル	Double Inburgla	23
+SAKABA.DAT_00758D	render	0016CE		{keep:01}アーシア水割り	Arsia and Water	17
+SAKABA.DAT_0075A2	render	001714		マイ{keep:01}ゾンの赤	Maison Red	15
+SAKABA.DAT_0075B5	render	00175A		コモモカクテル	Comomo Cocktail	14
+SAKABA.DAT_0075C7	render	0017A0		ワル{keep:01}カンサ{keep:01}ワー	Walkan Sour	20
+SAKABA.DAT_0075DF	render	0017E6		{keep:02}トーン{keep:01}ビール	Tone Beer	18
+SAKABA.DAT_0075F5	render	00182C		大吟醸・憂鳳凰	Sad Phoenix Premium Sake	14
+SAKABA.DAT_007607	render	001872		古酒ブ{keep:01}ループラム	Vintage Blue Plum	19
+SAKABA.DAT_00761E	render	0018B8		アリ{keep:01}カントの肝酢漬け	Pickled Alicante Liver	23
+SAKABA.DAT_007639	render	0018FE		オル{keep:01}ディのフ{keep:01}ロースト	Ordi Froast	26
+SAKABA.DAT_007657	render	001944		{keep:01}ノッチサラダ	Notch Salad	15
+SAKABA.DAT_00766A	render	00198A		{keep:01}クァバ{keep:01}クァバ	Quava Quava	18
+SAKABA.DAT_007680	render	0019D0		焼きマ{keep:01}ナッ{keep:01}ツェ	Grilled Manazze	20
+SAKABA.DAT_007698	render	001A16		さやピ{keep:01}ノッチ	Pinotch in the Pod	15
+SAKABA.DAT_0076AB	render	001A5C		寒ビラノスの刺し身	Winter Billanos Sashimi	18
+SAKABA.DAT_0076C1	render	001AA2		パタバタの串焼き	Patabata Skewers	16
+SAKABA.DAT_0076D5	render	001AE8		サ{keep:02}ワーン生肝	Raw Sawarn Liver	15
+SAKABA.DAT_0076E8	render	001B2E		ラ{keep:02}ムーンの燻製	Smoked Ramoon	17
+SAKABA.DAT_0076FD	render	001B74		あつあつ{keep:01}キュスト	Piping-Hot Quist	19
+SAKABA.DAT_007714	render	001BBA		辛々パ{keep:01}ペット	Extra-Spicy Papet	15
+SAKABA.DAT_007727	render	001C00		{keep:01}ランパリラ厚焼き	Thick-Cut Grilled Ramparilla	19
+SAKABA.DAT_00773E	render	001C46		ゼムラネの盛り合わせ	Zemrane Platter	20
+SAKABA.DAT_007756	render	001C8C		スライムゼ{keep:01}リーサラダ	Slime Jelly Salad	23
+SAKABA.DAT_007771	render	001CD2		キ{keep:01}ラーラ{keep:01}ビットの姿焼き	Whole Roast Killer Rabbit	28
+SAKABA.DAT_007791	render	001D18		スライムの塩辛	Salted Slime Guts	14
+SAKABA.DAT_0077A3	render	001D5E		コリコ{keep:01}リンの軟骨揚げ	Fried Crunchlin Gristle	23
+SAKABA.DAT_0077BE	render	001DA4		キ{keep:01}ラー{keep:02}フィッ{keep:01}シュの塩焼き	Salt-Grilled Killer Fish	33
+SAKABA.DAT_0077E3	render	001DEA		ク{keep:01}ラー{keep:01}ケンの沖造り	Boat-Fresh Kraken Sashimi	24
+SAKABA.DAT_0077FF	render	001E30		{keep:01}ドンパル煮	Simmered Donpar	13
+SAKABA.DAT_007810	render	001E76		プチク{keep:01}ラー{keep:01}ケンの一夜干し	Overnight-Dried Baby Kraken	30
+SAKABA.DAT_007832	render	001EBD		マ{keep:01}ルー{keep:01}ニャと{keep:01}サンゾのマ{keep:01}ター炒め	Mutter-Fried Marunya & Sanzo	42
+SAKABA.DAT_007860	render	001F03		ダムダムの磯焼き	Shore-Grilled Dumdum	16
+SAKABA.DAT_007874	render	001F49		マカルトサラダ	Makart Salad	14
+SAKABA.DAT_007886	render	001F8F		{keep:01}ペッ{keep:01}チャ蒸し	Steamed Petcha	18
+SAKABA.DAT_00789C	render	001FD5		バ{keep:01}リー{keep:02}フィッ{keep:01}シュスライス	Sliced Barry Fish	33
+SAKABA.DAT_0078C1	render	00201B		メ{keep:01}ヘングライス	Meheng Rice	17
+SAKABA.DAT_0078D6	render	002061		スコイタのマリネ	Marinated Skoita	16
+SAKABA.DAT_0078EA	render	0020A7		ニ{keep:01}エッ{keep:01}ツェサラダ	Nietze Salad	22
+SAKABA.DAT_007904	render	0020ED		イ{keep:01}コン{keep:01}スープ	Icon Soup	18
+SAKABA.DAT_00791A	render	002133		ド{keep:01}ルーナフ{keep:01}ルーツ	Druna Fruit	22
+SAKABA.DAT_007934	render	002179		ゆで{keep:01}ノップル	Boiled Nopple	15
+SAKABA.DAT_007947	render	0021BF		ゲ{keep:01}ロンボカ{keep:01}レー	Gerombo Curry	20
+SAKABA.DAT_00795F	render	002205		ピ{keep:01}ノッチフライ	Fried Pinotch	17
+SAKABA.DAT_007974	render	00224B		生{keep:01}ペッタ	Raw Petta	11
+SAKABA.DAT_007983	render	002291		ムリ{keep:01}トーレ１０年もの	10-Year-Old Muritole	23
+SAKABA.DAT_00799E	render	0022D7		ム{keep:01}ニョマ{keep:03}ニャーン酒	Munyomanyaan Liquor	24
+SAKABA.DAT_0079BA	render	00231D		{keep:01}ラーマの{keep:01}ザー{keep:01}ムッ{keep:01}シュ割り	Rama with Zarmush	36
+SAKABA.DAT_0079E2	render	002363		果実酒”ビビの泪”	Vivi's Tears Fruit Wine	18
+SAKABA.DAT_0079F8	render	0023A9		銘酒{keep:01}レッドバイ{keep:01}パー	Red Viper Fine Liquor	24
+SAKABA.DAT_007A14	render	0023EF		麦酒”桜色の思い出”	Cherry-Pink Memories Ale	20
+SAKABA.DAT_007A2C	render	002435		孟酒	Meng Liquor	4
+SAKABA.DAT_007A34	render	00247B		{keep:01}チークス酒	Cheeks Liquor	13
+SAKABA.DAT_007A45	render	0024C1		ダル{keep:01}ファイの{keep:01}ロック	Dalphai on the Rocks	24
+SAKABA.DAT_007A61	render	002507		{keep:01}ウェスツ{keep:01}ビール	Westz Beer	20
+SAKABA.DAT_007A79	render	00254D		ナ{keep:01}トゥラ酒	Natura Liquor	13
+SAKABA.DAT_007A8A	render	002593		ポ{keep:01}トンのガマナ和え	Poton in Gamana Sauce	21
+SAKABA.DAT_007AA3	render	0025D9		レリオ煮込み	Stewed Lelio	12
+SAKABA.DAT_007AB3	render	00261F		ゴレリ{keep:01}オンナイツ	Gorelion Knights	19
+SAKABA.DAT_007ACA	render	002665		デクス{keep:01}マッ{keep:01}キーナ	Dex Machina	22
+SAKABA.DAT_007AE4	render	0026AB		フロ{keep:01}メンスの卵	Flomence Egg	17
+SAKABA.DAT_007AF9	render	0026F1		マ{keep:01}ナン{keep:01}タン盛り合わせ	Manantan Platter	26
+SAKABA.DAT_007B17	render	002737		{keep:01}フーカス{keep:01}プーカス	Hocus Pocus	22
 SAKABA.DAT_007B31	render	00277D		{keep:01}ザッパの腸詰め	Zappa Sausage	17
 SAKABA.DAT_007B46	render	0027C3		{keep:01}トーヤの裏ごし	Strained Toya	17
 SAKABA.DAT_007B5B	render	002809		ドラ{keep:01}ゴン{keep:02}フィッ{keep:01}シュの角煮	Braised Dragonfish	33

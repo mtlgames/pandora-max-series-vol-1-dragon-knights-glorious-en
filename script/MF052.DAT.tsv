@@ -1,7 +1,7 @@
 id	kind	refs	dup	jp	en	bytes
-MF052.DAT_002BEC	render	000133		さ{keep:01}あ、もう後には戻れないぞ{wait}		31
-MF052.DAT_002C6F	render	000EC8		画像選択エ{keep:01}ラー{pause}		19
-MF052.DAT_002C86	render	000FC8		画像選択エ{keep:01}ラー{pause}		19
+MF052.DAT_002BEC	render	000133		さ{keep:01}あ、もう後には戻れないぞ{wait}	All right, there's no turning back now.	31
+MF052.DAT_002C6F	render	000EC8		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF052.DAT_002C86	render	000FC8		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF052.DAT_002C9D	render	001C0B		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF052.DAT_002CB7	render	001C3F		する	Yes	4
 MF052.DAT_002CBF	render	001C4F		しない	No	6

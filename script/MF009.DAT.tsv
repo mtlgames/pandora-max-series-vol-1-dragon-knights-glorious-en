@@ -1,8 +1,8 @@
 id	kind	refs	dup	jp	en	bytes
-MF009.DAT_002BA8	render	0002A3		{keep:01}タートス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}腰抜けどもに{keep:01}は、{speed:04}{tick}{speed:7F}逃げるのは{nl}{keep:01}ちょうどいいようだ{keep:01}な。{speed:05}{tick}{speed:7F}{nl}よ{keep:01}し、{speed:04}{tick}{speed:7F}合格{keep:01}だ。{speed:05}{tick}{speed:7F}宿舎へ帰る{keep:01}ぞ」{dedent}{wait}		163
-MF009.DAT_002C4F	render	0002B7		{keep:01}タートス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}それま{keep:01}で！　{speed:04}{tick}{speed:7F}残念{keep:01}だった{keep:01}な。{speed:05}{tick}{speed:7F}{nl}これ{keep:01}で、{speed:03}{tick}{speed:7F}お前たちは不合格{keep:01}だ。{page}宿舎に帰り荷物をまと{keep:01}め、{speed:04}{tick}{speed:7F}{nl}速やかに出て行くこ{keep:01}と。{speed:05}{tick}{speed:7F}以{keep:01}上！{wait}		207
-MF009.DAT_002D82	render	000F03		画像選択エ{keep:01}ラー{pause}		19
-MF009.DAT_002D99	render	001003		画像選択エ{keep:01}ラー{pause}		19
+MF009.DAT_002BA8	render	0002A3		{keep:01}タートス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}腰抜けどもに{keep:01}は、{speed:04}{tick}{speed:7F}逃げるのは{nl}{keep:01}ちょうどいいようだ{keep:01}な。{speed:05}{tick}{speed:7F}{nl}よ{keep:01}し、{speed:04}{tick}{speed:7F}合格{keep:01}だ。{speed:05}{tick}{speed:7F}宿舎へ帰る{keep:01}ぞ」{dedent}{wait}	Running away seems to be just the thing for gutless wonders like you. All right, you pass. We're returning to the dormitory.	163
+MF009.DAT_002C4F	render	0002B7		{keep:01}タートス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}それま{keep:01}で！　{speed:04}{tick}{speed:7F}残念{keep:01}だった{keep:01}な。{speed:05}{tick}{speed:7F}{nl}これ{keep:01}で、{speed:03}{tick}{speed:7F}お前たちは不合格{keep:01}だ。{page}宿舎に帰り荷物をまと{keep:01}め、{speed:04}{tick}{speed:7F}{nl}速やかに出て行くこ{keep:01}と。{speed:05}{tick}{speed:7F}以{keep:01}上！{wait}	That's enough! Too bad. You have failed.[page]Return to the dormitory, pack your things and clear out at once. That is all!	207
+MF009.DAT_002D82	render	000F03		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF009.DAT_002D99	render	001003		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF009.DAT_002DB0	render	001C46		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF009.DAT_002DCA	render	001C7A		する	Yes	4
 MF009.DAT_002DD2	render	001C8A		しない	No	6

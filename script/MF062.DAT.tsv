@@ -1,7 +1,7 @@
 id	kind	refs	dup	jp	en	bytes
-MF062.DAT_0034B0	render	0002D4		{color:06}{pair}「{indent}ミミの{keep:01}実」{dedent}{color:7F}を手に入れた		39
-MF062.DAT_003541	render	001325		画像選択エ{keep:01}ラー{pause}		19
-MF062.DAT_003558	render	001425		画像選択エ{keep:01}ラー{pause}		19
+MF062.DAT_0034B0	render	0002D4		{color:06}{pair}「{indent}ミミの{keep:01}実」{dedent}{color:7F}を手に入れた	Got [c6]"Ear Fruit"[/c]!	39
+MF062.DAT_003541	render	001325		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF062.DAT_003558	render	001425		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF062.DAT_00356F	render	002068		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF062.DAT_003589	render	00209C		する	Yes	4
 MF062.DAT_003591	render	0020AC		しない	No	6

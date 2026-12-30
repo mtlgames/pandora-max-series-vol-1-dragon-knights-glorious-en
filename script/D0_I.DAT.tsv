@@ -1,27 +1,27 @@
 id	kind	refs	dup	jp	en	bytes
-D0_I.DAT_002398	render	0000C2		ここは出口{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}で{keep:01}も、{speed:04}{tick}{speed:7F}まだ		48
-D0_I.DAT_0023CC	render	000106		剣		2
-D0_I.DAT_0023D2	render	000118		鎧		2
-D0_I.DAT_0023D8	render	00012A		金貨		4
-D0_I.DAT_0023E0	render	000135		を取り返していな{keep:01}い。{page}{keep:01}が、{speed:04}{tick}{speed:7F}探索を続けるのは危険がともな{keep:01}う。{speed:05}{tick}{speed:7F}{nl}どうす{keep:01}る？{wait}		100
-D0_I.DAT_002448	render	000166		{keep:01}もっと探索を続ける		21
-D0_I.DAT_002461	render	000176		探索はやめて外に出る		20
-D0_I.DAT_002479	render	00019E		もち{keep:02}ろん、{speed:03}{tick}{speed:7F}ここでやめられるわけがな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}僕はまだ目的を果たしていな{keep:01}いん{keep:01}だ。{wait}		104
-D0_I.DAT_0024E5	render	000240		{keep:01}やっぱ{keep:01}り、{speed:03}{tick}{speed:7F}これ以上の探索は危険だ{keep:01}な。{speed:05}{tick}{speed:7F}{nl}僕{keep:01}は、{speed:03}{tick}{speed:7F}考え抜いた{keep:01}末、{speed:04}{tick}{speed:7F}洞窟の探索を諦める{nl}ことにし{keep:01}た。{page}		142
-D0_I.DAT_002577	render	000284		剣		2
-D0_I.DAT_00257D	render	000296		鎧		2
-D0_I.DAT_002583	render	0002A8		金貨		4
-D0_I.DAT_00258B	render	0002B3		を取り返すことはできな{keep:01}かったけ{keep:01}ど、{speed:04}{tick}{speed:7F}{nl}命を落とさな{keep:01}かっただけで充分{keep:01}だ。{wait}		90
-D0_I.DAT_0025E9	render	0003A6		あ{keep:01}あ、{speed:04}{tick}{speed:7F}外の空気は新鮮で気持ちい{keep:01}い。{speed:05}{tick}{speed:7F}{nl}{spacing:00}目的は達せられな{keep:01}かったけれ{keep:01}ど、{speed:04}{tick}{speed:7F}得たものは{spacing:01}{nl}大きい気がす{keep:01}る。{page}で{keep:01}も、{speed:04}{tick}{speed:7F}僕にもう少しだけ力があれ{keep:01}ば。{speed:05}{tick}{speed:7F}{nl}そうすれ{keep:01}ば、{speed:03}{tick}{speed:7F}{keep:01}こんなことにはならな{keep:01}かった{nl}の{keep:01}に。{wait}{spacing:00}…{keep:01}なぁ{keep:01}に、{speed:04}{tick}{speed:7F}いつまでもくよくよしていても仕方{nl}ない{keep:01}さ。{pause}ドラ{keep:01}ゴンナイツに{keep:01}なって{keep:01}もっと{keep:01}もっと強く{nl}{keep:01}なっ{keep:01}て、{speed:04}{tick}{speed:7F}そしてもう一度ここに{keep:01}やってく{keep:01}る。{page}そのときは{speed:02}{tick}{speed:7F}{keep:01}モンス{keep:01}ターのほうが恐れをなして{spacing:01}{nl}逃げ出す{keep:01}さ。{wait}		531
-D0_I.DAT_002800	render	0003CB		今の悔しさを忘れず{keep:01}に、{speed:03}{tick}{speed:7F}{keep:01}がんば{keep:01}るん{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}心機一{keep:01}転、{speed:04}{tick}{speed:7F}ハルキリアスをめざそ{keep:01}う。{speed:05}{tick}{speed:7F}{nl}{keep:01}待ってろ{keep:01}よ、{speed:04}{tick}{speed:7F}ドラ{keep:01}ゴンナイ{keep:01}ツ！{wait}		174
-D0_I.DAT_0028B2	render	000465		ここは出口{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}{keep:01}グーリコも助けだしたことだ{keep:01}し、{speed:04}{tick}{speed:7F}そろそろ{nl}ハルキリアスに向かおうか{keep:01}な？{wait}		114
-D0_I.DAT_002928	render	0004BB		{keep:01}もっと探索を続ける		21
-D0_I.DAT_002941	render	0004CB		探索はやめて外に出る		20
-D0_I.DAT_002959	render	0004F3		{keep:01}せっかくだか{keep:01}ら、{speed:03}{tick}{speed:7F}もう少し探索しよ{keep:01}う。{speed:05}{tick}{speed:7F}{nl}まだまだ何かが見つかるかもしれな{keep:01}い。{wait}		104
-D0_I.DAT_0029C5	render	000595		もう目的は果たしたし{speed:02}{tick}{speed:7F}洞窟の探索も十分{nl}した{keep:01}な。{speed:05}{tick}{speed:7F}それに{speed:03}{tick}{speed:7F}僕の夢はサハ{keep:01}ギンの洞窟の{nl}探検{keep:01}じゃな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}ドラ{keep:01}ゴンナイツの一員になること{keep:01}さ。{wait}		180
-D0_I.DAT_002A7D	render	000662		{keep:02}ふぅ、{speed:04}{tick}{speed:7F}外の空気は新鮮で気持ちいい{keep:01}や。{page}さあ行く{keep:01}か、{speed:04}{tick}{speed:7F}ハルキリアス{keep:01}へ。{speed:05}{tick}{speed:7F}{nl}めざすはドラ{keep:01}ゴンナイツ{keep:01}だ！{wait}		138
-D0_I.DAT_002B6B	render	00134F		画像選択エ{keep:01}ラー{pause}		19
-D0_I.DAT_002B82	render	00144F		画像選択エ{keep:01}ラー{pause}		19
+D0_I.DAT_002398	render	0000C2		ここは出口{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}で{keep:01}も、{speed:04}{tick}{speed:7F}まだ	This was the way out. But there was something I still hadn't gotten back:[n]	48
+D0_I.DAT_0023CC	render	000106		剣	my sword	2
+D0_I.DAT_0023D2	render	000118		鎧	my armor	2
+D0_I.DAT_0023D8	render	00012A		金貨	my gold coins	4
+D0_I.DAT_0023E0	render	000135		を取り返していな{keep:01}い。{page}{keep:01}が、{speed:04}{tick}{speed:7F}探索を続けるのは危険がともな{keep:01}う。{speed:05}{tick}{speed:7F}{nl}どうす{keep:01}る？{wait}	.[page]Then again, it would be dangerous to go on exploring. What should I do?	100
+D0_I.DAT_002448	render	000166		{keep:01}もっと探索を続ける	Keep exploring	21
+D0_I.DAT_002461	render	000176		探索はやめて外に出る	Stop exploring and leave	20
+D0_I.DAT_002479	render	00019E		もち{keep:02}ろん、{speed:03}{tick}{speed:7F}ここでやめられるわけがな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}僕はまだ目的を果たしていな{keep:01}いん{keep:01}だ。{wait}	Of course I couldn't quit here. I still hadn't done what I came to do.	104
+D0_I.DAT_0024E5	render	000240		{keep:01}やっぱ{keep:01}り、{speed:03}{tick}{speed:7F}これ以上の探索は危険だ{keep:01}な。{speed:05}{tick}{speed:7F}{nl}僕{keep:01}は、{speed:03}{tick}{speed:7F}考え抜いた{keep:01}末、{speed:04}{tick}{speed:7F}洞窟の探索を諦める{nl}ことにし{keep:01}た。{page}	It really was too dangerous to explore any further. After thinking long and hard, I decided to give up on the cave.	142
+D0_I.DAT_002577	render	000284		剣	My sword...	2
+D0_I.DAT_00257D	render	000296		鎧	My armor...	2
+D0_I.DAT_002583	render	0002A8		金貨	My gold coins...	4
+D0_I.DAT_00258B	render	0002B3		を取り返すことはできな{keep:01}かったけ{keep:01}ど、{speed:04}{tick}{speed:7F}{nl}命を落とさな{keep:01}かっただけで充分{keep:01}だ。{wait}	[n]I hadn't managed to get back what was mine, but just escaping with my life was good enough.	90
+D0_I.DAT_0025E9	render	0003A6		あ{keep:01}あ、{speed:04}{tick}{speed:7F}外の空気は新鮮で気持ちい{keep:01}い。{speed:05}{tick}{speed:7F}{nl}{spacing:00}目的は達せられな{keep:01}かったけれ{keep:01}ど、{speed:04}{tick}{speed:7F}得たものは{spacing:01}{nl}大きい気がす{keep:01}る。{page}で{keep:01}も、{speed:04}{tick}{speed:7F}僕にもう少しだけ力があれ{keep:01}ば。{speed:05}{tick}{speed:7F}{nl}そうすれ{keep:01}ば、{speed:03}{tick}{speed:7F}{keep:01}こんなことにはならな{keep:01}かった{nl}の{keep:01}に。{wait}{spacing:00}…{keep:01}なぁ{keep:01}に、{speed:04}{tick}{speed:7F}いつまでもくよくよしていても仕方{nl}ない{keep:01}さ。{pause}ドラ{keep:01}ゴンナイツに{keep:01}なって{keep:01}もっと{keep:01}もっと強く{nl}{keep:01}なっ{keep:01}て、{speed:04}{tick}{speed:7F}そしてもう一度ここに{keep:01}やってく{keep:01}る。{page}そのときは{speed:02}{tick}{speed:7F}{keep:01}モンス{keep:01}ターのほうが恐れをなして{spacing:01}{nl}逃げ出す{keep:01}さ。{wait}	Ah, the outside air was so fresh and pleasant. I hadn't achieved my goal, but I felt like I had gained a lot.[page]Still, if only I'd been a little bit stronger. Then it wouldn't have turned out like this.[wait]...Oh, well. It was no use moping forever.[pause] I'd join the Dragon Knights, get much, much stronger, and then come back here again.[page]Next time, the monsters would be the ones running scared.	531
+D0_I.DAT_002800	render	0003CB		今の悔しさを忘れず{keep:01}に、{speed:03}{tick}{speed:7F}{keep:01}がんば{keep:01}るん{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}心機一{keep:01}転、{speed:04}{tick}{speed:7F}ハルキリアスをめざそ{keep:01}う。{speed:05}{tick}{speed:7F}{nl}{keep:01}待ってろ{keep:01}よ、{speed:04}{tick}{speed:7F}ドラ{keep:01}ゴンナイ{keep:01}ツ！{wait}	I'd remember how frustrated I felt now, and do my best. It was time to start fresh and head for Harkilias. Just you wait, Dragon Knights!	174
+D0_I.DAT_0028B2	render	000465		ここは出口{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}{keep:01}グーリコも助けだしたことだ{keep:01}し、{speed:04}{tick}{speed:7F}そろそろ{nl}ハルキリアスに向かおうか{keep:01}な？{wait}	This was the way out. I'd rescued Gooriko, so maybe it was about time to head for Harkilias?	114
+D0_I.DAT_002928	render	0004BB		{keep:01}もっと探索を続ける	Keep exploring	21
+D0_I.DAT_002941	render	0004CB		探索はやめて外に出る	Stop exploring and leave	20
+D0_I.DAT_002959	render	0004F3		{keep:01}せっかくだか{keep:01}ら、{speed:03}{tick}{speed:7F}もう少し探索しよ{keep:01}う。{speed:05}{tick}{speed:7F}{nl}まだまだ何かが見つかるかもしれな{keep:01}い。{wait}	As long as I was here, I decided to explore a bit more. There might still be things to find.	104
+D0_I.DAT_0029C5	render	000595		もう目的は果たしたし{speed:02}{tick}{speed:7F}洞窟の探索も十分{nl}した{keep:01}な。{speed:05}{tick}{speed:7F}それに{speed:03}{tick}{speed:7F}僕の夢はサハ{keep:01}ギンの洞窟の{nl}探検{keep:01}じゃな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}ドラ{keep:01}ゴンナイツの一員になること{keep:01}さ。{wait}	I'd done what I came to do, and I'd explored the cave plenty. Besides, my dream wasn't to explore the Sahagin Cave. It was to become one of the Dragon Knights.	180
+D0_I.DAT_002A7D	render	000662		{keep:02}ふぅ、{speed:04}{tick}{speed:7F}外の空気は新鮮で気持ちいい{keep:01}や。{page}さあ行く{keep:01}か、{speed:04}{tick}{speed:7F}ハルキリアス{keep:01}へ。{speed:05}{tick}{speed:7F}{nl}めざすはドラ{keep:01}ゴンナイツ{keep:01}だ！{wait}	Phew! It felt great to breathe fresh air again.[page]All right, off to Harkilias! Dragon Knights, here I come!	138
+D0_I.DAT_002B6B	render	00134F		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+D0_I.DAT_002B82	render	00144F		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 D0_I.DAT_002B99	render	002092		{keep:01}セーブします{keep:01}か？	Save your game?	22
 D0_I.DAT_002BB3	render	0020C6		する	Yes	4
 D0_I.DAT_002BBB	render	0020D6		しない	No	6

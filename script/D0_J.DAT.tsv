@@ -1,19 +1,19 @@
 id	kind	refs	dup	jp	en	bytes
-D0_J.DAT_002BDC	render	000975		Ｊ地点分岐{nl}デ{keep:01}バッグ選択表示{wait}		33
-D0_J.DAT_002C01	render	000987		Ｊ地点Ａ		8
-D0_J.DAT_002C0D	render	000997		Ｊ地点Ｂ		8
-D0_J.DAT_002C19	render	0009A7		Ｊ地点Ｃ		8
-D0_J.DAT_002C25	render	0009B7		テスト{pair}（無限{keep:01}ルー{keep:01}プ）		28
-D0_J.DAT_002C45	render	000ADD		そこに{keep:01}は、{speed:03}{tick}{speed:7F}宝箱が置かれてい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}だれかが隠し{keep:01}て、{speed:03}{tick}{speed:7F}{nl}そのままに{keep:01}なっていたのだろう{keep:01}か。{wait}		123
-D0_J.DAT_002CC4	render	000B0F		今は宝箱は取れま{keep:02}せん、ゴ{keep:01}メンネ{pause}		38
-D0_J.DAT_002CEE	render	000C39		そこに{keep:01}は、{speed:03}{tick}{speed:7F}宝箱が置かれてい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}だれかが隠し{keep:01}て、{speed:03}{tick}{speed:7F}{nl}そのままに{keep:01}なっていたのだろう{keep:01}か。{wait}		123
-D0_J.DAT_002D6D	render	000C6B		今は宝箱は取れま{keep:02}せん、ゴ{keep:01}メンネ{pause}		38
-D0_J.DAT_002D97	render	000D95		そこに{keep:01}は、{speed:03}{tick}{speed:7F}宝箱が置かれてい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}だれかが隠し{keep:01}て、{speed:03}{tick}{speed:7F}{nl}そのままに{keep:01}なっていたのだろう{keep:01}か。{wait}		123
-D0_J.DAT_002E16	render	000DC7		今は宝箱は取れま{keep:02}せん、ゴ{keep:01}メンネ{pause}		38
-D0_J.DAT_002E40	render	000DFF		２Ｄ{keep:01}マップに返ります{pause}		25
-D0_J.DAT_002E5D	render	000E34		{number:03}だす{pause}		9
-D0_J.DAT_002ECA	render	001AF1		画像選択エ{keep:01}ラー{pause}		19
-D0_J.DAT_002EE1	render	001BF1		画像選択エ{keep:01}ラー{pause}		19
+D0_J.DAT_002BDC	render	000975		Ｊ地点分岐{nl}デ{keep:01}バッグ選択表示{wait}	Point J branch[n]Debug selection	33
+D0_J.DAT_002C01	render	000987		Ｊ地点Ａ	Point J-A	8
+D0_J.DAT_002C0D	render	000997		Ｊ地点Ｂ	Point J-B	8
+D0_J.DAT_002C19	render	0009A7		Ｊ地点Ｃ	Point J-C	8
+D0_J.DAT_002C25	render	0009B7		テスト{pair}（無限{keep:01}ルー{keep:01}プ）	Test (infinite loop)	28
+D0_J.DAT_002C45	render	000ADD		そこに{keep:01}は、{speed:03}{tick}{speed:7F}宝箱が置かれてい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}だれかが隠し{keep:01}て、{speed:03}{tick}{speed:7F}{nl}そのままに{keep:01}なっていたのだろう{keep:01}か。{wait}	A treasure chest was sitting there. Had someone hidden it here and just left it?	123
+D0_J.DAT_002CC4	render	000B0F		今は宝箱は取れま{keep:02}せん、ゴ{keep:01}メンネ{pause}	Can't take the chest yet. Sorry!	38
+D0_J.DAT_002CEE	render	000C39		そこに{keep:01}は、{speed:03}{tick}{speed:7F}宝箱が置かれてい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}だれかが隠し{keep:01}て、{speed:03}{tick}{speed:7F}{nl}そのままに{keep:01}なっていたのだろう{keep:01}か。{wait}	A treasure chest was sitting there. Had someone hidden it here and just left it?	123
+D0_J.DAT_002D6D	render	000C6B		今は宝箱は取れま{keep:02}せん、ゴ{keep:01}メンネ{pause}	Can't take the chest yet. Sorry!	38
+D0_J.DAT_002D97	render	000D95		そこに{keep:01}は、{speed:03}{tick}{speed:7F}宝箱が置かれてい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}だれかが隠し{keep:01}て、{speed:03}{tick}{speed:7F}{nl}そのままに{keep:01}なっていたのだろう{keep:01}か。{wait}	A treasure chest was sitting there. Had someone hidden it here and just left it?	123
+D0_J.DAT_002E16	render	000DC7		今は宝箱は取れま{keep:02}せん、ゴ{keep:01}メンネ{pause}	Can't take the chest yet. Sorry!	38
+D0_J.DAT_002E40	render	000DFF		２Ｄ{keep:01}マップに返ります{pause}	Returning to the 2D map	25
+D0_J.DAT_002E5D	render	000E34		{number:03}だす{pause}	It's [num03]!	9
+D0_J.DAT_002ECA	render	001AF1		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+D0_J.DAT_002EE1	render	001BF1		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 D0_J.DAT_002EF8	render	002834		{keep:01}セーブします{keep:01}か？	Save your game?	22
 D0_J.DAT_002F12	render	002868		する	Yes	4
 D0_J.DAT_002F1A	render	002878		しない	No	6

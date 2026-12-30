@@ -1,11 +1,11 @@
 id	kind	refs	dup	jp	en	bytes
-MF021.DAT_004328	render	0010BB		宝箱があ{keep:01}る。{nl}どうしよ{keep:01}う？		32
-MF021.DAT_00434C	render	0010F2		開ける		6
+MF021.DAT_004328	render	0010BB		宝箱があ{keep:01}る。{nl}どうしよ{keep:01}う？	There was a treasure chest. What should I do?	32
+MF021.DAT_00434C	render	0010F2		開ける	Open it	6
 MF021.DAT_004356	render	001102		やめる	Never mind	6
-MF021.DAT_004360	render	001133		{clear}{keep:01}やっぱ{keep:01}り、やめておこ{keep:01}う。{wait}		37
-MF021.DAT_004389	render	001163		宝箱に{keep:01}は、敵が{keep:01}潜んでいた{wait}		32
-MF021.DAT_00440D	render	001E52		画像選択エ{keep:01}ラー{pause}		19
-MF021.DAT_004424	render	001F52		画像選択エ{keep:01}ラー{pause}		19
+MF021.DAT_004360	render	001133		{clear}{keep:01}やっぱ{keep:01}り、やめておこ{keep:01}う。{wait}	On second thought, I'd better not.	37
+MF021.DAT_004389	render	001163		宝箱に{keep:01}は、敵が{keep:01}潜んでいた{wait}	An enemy was hiding in the treasure chest!	32
+MF021.DAT_00440D	render	001E52		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF021.DAT_004424	render	001F52		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF021.DAT_00443B	render	002B95		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF021.DAT_004455	render	002BC9		する	Yes	4
 MF021.DAT_00445D	render	002BD9		しない	No	6

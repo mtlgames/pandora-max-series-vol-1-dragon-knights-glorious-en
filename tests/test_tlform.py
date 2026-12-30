@@ -47,6 +47,17 @@ def test_coloured_name_moves_with_the_english():
     assert tlform.compose(row(jp), 'Got [c6]"Rope"[/c]!', "notice", 208)[0] == 'Got {color:06}"Rope"{color:7F}!'
 
 
+def test_fragments_keep_the_space_that_joins_them():
+    assert tlform.compose(row("と"), " and ", "narration", 289)[0] == " and "
+    assert tlform.compose(row("と{page}で"), " and[page] so", "narration", 289)[0] == " and{page}so"
+
+
+def test_name_at_the_end_is_text():
+    jp = "「{indent}やあ、{given:00}・{family:00}」{dedent}"
+    assert tlform.view(row(jp), "dialogue")[1] == "やあ、[Daik]・[Thompson]"
+    assert tlform.compose(row(jp), "Hey, [Daik] [Thompson]", "dialogue", 289)[0].endswith('{family:00}"{dedent}')
+
+
 def test_header_pattern_is_not_exponential():
     start = time.time()
     tlform.view(row("あ" * 400), "narration")

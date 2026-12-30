@@ -1,11 +1,11 @@
 id	kind	refs	dup	jp	en	bytes
-MF060.DAT_00408C	render	0006DC		{keep:01}ロッククライ{keep:01}ミングは…{wait}		30
-MF060.DAT_0040AE	render	00077B		崖上マクロエ{keep:01}ラー		19
-MF060.DAT_0040C5	render	000B9C		泳ぎが得意なら渡れたのに…{wait}		28
-MF060.DAT_0040E5	render	000C36		泳ぎマクロエ{keep:01}ラー		19
+MF060.DAT_00408C	render	0006DC		{keep:01}ロッククライ{keep:01}ミングは…{wait}	Rock climbing isn't really my...	30
+MF060.DAT_0040AE	render	00077B		崖上マクロエ{keep:01}ラー	Clifftop macro error	19
+MF060.DAT_0040C5	render	000B9C		泳ぎが得意なら渡れたのに…{wait}	If only I were a good swimmer, I could've gotten across...	28
+MF060.DAT_0040E5	render	000C36		泳ぎマクロエ{keep:01}ラー	Swimming macro error	19
 MF060.DAT_0040FC	render	001303		{clear}{speed:00}{xy16:00000000}{zero:01}：{zero:02}：{zero:02}{speed:7F}	[zer01]:[zer02]:[zer02]	27
-MF060.DAT_00417B	render	001F4D		画像選択エ{keep:01}ラー{pause}		19
-MF060.DAT_004192	render	00204D		画像選択エ{keep:01}ラー{pause}		19
+MF060.DAT_00417B	render	001F4D		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF060.DAT_004192	render	00204D		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF060.DAT_0041A9	render	002C90		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF060.DAT_0041C3	render	002CC4		する	Yes	4
 MF060.DAT_0041CB	render	002CD4		しない	No	6

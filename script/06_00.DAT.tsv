@@ -25,7 +25,7 @@ id	kind	refs	dup	jp	en	bytes
 06_00.DAT_003D68	render	00023B		リリス	Lilith	6
 06_00.DAT_003D72	render	00024B		{keep:01}パット	Pat	9
 06_00.DAT_003D7F	render	00025B		パトリシア	Patricia	10
-06_00.DAT_003D8D	render	00026B		マリ{keep:01}アン		11
+06_00.DAT_003D8D	render	00026B		マリ{keep:01}アン	Marian	11
 06_00.DAT_003D9C	render	00027B		{keep:01}ティナ	Tina	9
 06_00.DAT_003DA9	render	00028B		{keep:01}ポー{keep:01}チェ	Porche	14
 06_00.DAT_003DBB	render	00029B		一人	Alone	4

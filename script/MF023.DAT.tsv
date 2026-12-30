@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
-MF023.DAT_002DB4	render	000FCC		画像選択エ{keep:01}ラー{pause}		19
-MF023.DAT_002DCB	render	0010CC		画像選択エ{keep:01}ラー{pause}		19
+MF023.DAT_002DB4	render	000FCC		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF023.DAT_002DCB	render	0010CC		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF023.DAT_002DE2	render	001D0F		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF023.DAT_002DFC	render	001D43		する	Yes	4
 MF023.DAT_002E04	render	001D53		しない	No	6

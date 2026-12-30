@@ -1,7 +1,7 @@
 id	kind	refs	dup	jp	en	bytes
-MF007.DAT_00329C	render	000855		{clear}{speed:00}{xy16:00000000}{number:01}Ｆ{speed:7F}		19
-MF007.DAT_003313	render	00149F		画像選択エ{keep:01}ラー{pause}		19
-MF007.DAT_00332A	render	00159F		画像選択エ{keep:01}ラー{pause}		19
+MF007.DAT_00329C	render	000855		{clear}{speed:00}{xy16:00000000}{number:01}Ｆ{speed:7F}	Floor [num01]	19
+MF007.DAT_003313	render	00149F		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF007.DAT_00332A	render	00159F		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF007.DAT_003341	render	0021E2		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF007.DAT_00335B	render	002216		する	Yes	4
 MF007.DAT_003363	render	002226		しない	No	6

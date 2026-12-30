@@ -236,7 +236,7 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | 平和のメタファー | metaphor of peace | - | | |
 | 骸骨の紙切れ | Skeleton's Note | - | item | |
 | 歌うブッチ人形 | Singing Butch Doll | - | item | |
-| 時空の輪 | Ring of Space-Time | - | item | |
+| 時空の輪 | Ring of Space-Time / Rings of Space-Time | - | item | |
 | 桃源郷の桃 | Shangri-La Peach | - | item | |
 | グーリコのバッジ | Gooriko's Badge | - | item | |
 | 花の種 | Flower Seeds | - | item | |

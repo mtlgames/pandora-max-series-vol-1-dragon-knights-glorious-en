@@ -9,8 +9,8 @@ MF058.DAT_0030BF	render	000212		今回はやめておこ{keep:01}う。{wait}	I 
 MF058.DAT_0030DC	render	0006A7		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF058.DAT_0030F6	render	0006DB		する	Yes	4
 MF058.DAT_0030FE	render	0006EB		しない	No	6
-MF058.DAT_003174	render	001395		画像選択エ{keep:01}ラー{pause}		19
-MF058.DAT_00318B	render	001495		画像選択エ{keep:01}ラー{pause}		19
+MF058.DAT_003174	render	001395		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MF058.DAT_00318B	render	001495		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MF058.DAT_0031A2	render	0020D8		{keep:01}セーブします{keep:01}か？	Save your game?	22
 MF058.DAT_0031BC	render	00210C		する	Yes	4
 MF058.DAT_0031C4	render	00211C		しない	No	6

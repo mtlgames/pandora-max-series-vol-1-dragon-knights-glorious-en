@@ -139,12 +139,22 @@ class Picture:
             out[at:clut] = stream
             out[8:12] = (at+len(stream)).to_bytes(4, "little")
             return bytes(out)
-        for x, y, w, h, at, size, packed in self.parts:
-            raw = self.pack([p for r in range(y, y+h) for p in new[r*self.w+x:r*self.w+x+w]])
-            if packed:
-                raise ValueError("packed picture in several parts: extend Picture.encode")
-            out[at:at+size] = raw
-        return bytes(out)
+        raws = [self.pack([p for r in range(y, y+h) for p in new[r*self.w+x:r*self.w+x+w]])
+                for x, y, w, h, *_ in self.parts]
+        if not self.parts[0][6]:
+            for (*_, at, size, _), raw in zip(self.parts, raws):
+                out[at:at+size] = raw
+            return bytes(out)
+        # packed parts lie one after another, then the palette: the header's offsets move with the new lengths
+        clut = u32(self.data, 8)
+        starts = [p[4] for p in self.parts]
+        del out[starts[0]:]
+        for i, (raw, at, end) in enumerate(zip(raws, starts, [*starts[1:], clut])):
+            stream = self.data[at:end] if decompress(self.data[at:]) == raw else compress(raw)
+            out[24+16*i:28+16*i] = len(out).to_bytes(4, "little")
+            out += stream + bytes(-len(stream) % 4)
+        out[8:12] = len(out).to_bytes(4, "little")
+        return bytes(out + self.data[clut:])
 
 
 def archive(name):
