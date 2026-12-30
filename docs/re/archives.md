@@ -81,4 +81,5 @@ Used by all 86 `.PCK` files in `DATA.GRP` plus `DEFANI.DAT`:
 - **`MMG.BIN/{BJ,SL,PK}.BIN`**: offset table of `u32[count]` where `count = offsets[0] / 4` (13, 20, 13 entries), each
   pointing to a Pandora Box LZSS-compressed `.TIM` image. Verified: all 46 TIMs decompress and render cleanly.
 - **`MINI3D.GRP/*.MAG`** (`ETC.MAG`, `GRAPH2D.MAG`, `GRAPH3D.MAG`): `u32 count`, `u32 sizes[count]`, followed by
-  concatenated raw 4bpp/8bpp/CLUT texture blocks (no `.TIM` header).
+  a reserved header through 0x123 and concatenated blocks. The first 0x8D8 bytes at ETC.MAG+0x124
+  are a font. Do not decode the whole archive as raw textures.

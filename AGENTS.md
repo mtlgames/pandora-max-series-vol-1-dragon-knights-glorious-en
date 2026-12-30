@@ -7,6 +7,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Tools:    `python -X utf8 tools/skill.py fetch_emu.py pcsx` (also `psx-bios`, `mkpsxiso`, `armips`, `xdelta3`; `--version` pins)
 - Build:    `python -X utf8 tools/build.py` -> `build/dkg_en.bin` + `.cue` (checks the dump against `rom.sha1` first; `--identity` = no patches, must equal the dump)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this)
+- Marker:   `python -X utf8 tools/marker_check.py` (builds `build/dkg_marker.cue`, boots, tours, checks `docs/boxes.tsv` and writes `work/marker/limits.tsv`). See `docs/re/marker.md`.
 - Smoke:    `python -X utf8 tools/skill.py emu.py build/dkg_en.cue --out work/qa/smoke --frames 900 --smoke`
 - States:   `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom build/dkg_en.cue --warp tools/debug/warp.lua --out work/states --debugger --jobs 4 --sav-cases "work/saves/test_*.mcd" --sav-route "1700 -;8 down;40 -;8 circle;240 -;8 circle;360 -;8 up;30 -;8 circle;120 -;8 circle;300 -" --sav-flag 0x800863D0=0x01`
 - StrView:  `python -X utf8 tools/debug/strview.py --rom build/dkg_en.cue --script 01_00.DAT --start 20 --count 8 --out work/qa/strview`

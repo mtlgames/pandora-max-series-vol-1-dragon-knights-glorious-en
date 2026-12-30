@@ -1,0 +1,50 @@
+group	wrap	line_max	shot	note
+dialogue	px	289	work/marker/viewer/sv_0002_pages_p1.png	4 lines at y=0/18/36/54, last 269 with wait icon. Portrait behind the frame
+narration	px	289	work/marker/tour/ch3_start.png	184 high, 8 lines with 8 leading. Reserve 20 on wait
+bonus	px	260	work/marker/extra/bonus/final.png	53 high, 3 lines with 2 leading. Reserve 20 on wait
+list	px	272	work/marker/tour/ch1_debug.png	304x208 less two 16px cursor cells, one line per option
+menu	px	224	work/marker/tour/dev_menu.png	256x204 less cursor and jewel, one line per option
+exam	px	252	work/marker/tour/ch3_exam.png	Origin x36 plus 32 prefix, screen ends at 320, one line per option
+framed_choice	px	66	work/marker/extra/prompt/final.png	98x41 less 32 cursor gutter, one line. Individual frame widths in limits.tsv. See also extra/decide
+bag	px	98	work/marker/extra/bag/final.png	DSP_TSWTS2 at x90. 130x201 less 32 cursor gutter, ten lines with 4 leading
+notice	px	208	work/marker/tour/mini_takara.png	208x16 at x56, one line
+notice_double	px	208	work/marker/tour/ch2_start.png	Same 208px interior. DSP_WIN_I with E1 height 32 or 40, two lines at zero leading
+prompt	px	118	work/marker/extra/prompt/final.png	118x16 at x101, one line. Override from E1[2] for other widths
+banner	px	256	work/marker/tour/mini_ekaki.png	256x24 at x8, one line
+location	px	208	work/marker/viewer/sv_0004_location_p1.png	Map destination label tested at the notice width, one line
+character	px	79	work/marker/tour/battle_normal.png	8 nine-pixel letters and seven gaps before HP at x80. Also name entry, 2 bytes per cell
+grid	px	285	work/marker/tour/name_entry.png	24x6. 9px glyph plus gap 3, last cell ends at 285 in 289x120
+instructions	px	288	work/marker/tour/name_entry.png	288x32 at x16, two lines, spacing changes on line two
+confirm	px	288	work/marker/extra/confirm/final.png	288x16 at x16, one line
+chapter	px	288	work/marker/extra/card/final.png	First line of 288x48 card summary. Match TITLE.TXT and lookup keys
+card_menu	px	64	work/marker/tour/save_menu.png	64x16 heading and 64x32 slot list at x128, one line per label
+card_dialogue	px	288	work/marker/extra/card/final.png	288x32 at x16, two lines
+slot	px	288	work/marker/extra/card/final.png	3 lines. Split line 2 at x176, line 3 at x160. FF clock uses fixed font
+camp	px	80	work/marker/extra/camp/final.png	100x140 at x28, five lines positioned up to x20
+camp_stats	px	44	work/marker/extra/camp/final.png	Three positioned lines. Level at x234 before value x278
+party	px	64	work/marker/extra/formation/final.png	One row, columns at relative x0,64,112. Up to 48 in middle
+stats	px	96	work/marker/viewer/sv_0005_stats_p1.png	Debug stat label tested at status window width, one line before value
+status	px	48	work/marker/tour/camp_status.png	96x20 at x188..200, numbers start x258. Tightest level field x236..284
+experience	px	138	work/marker/tour/camp_status.png	150x20 at x148 before bar at x290, one line
+equipment	px	36	work/marker/tour/camp_equip.png	One label before item at x176, label starts x140. Longer explanations use help pane
+category	px	72	work/marker/tour/camp_items.png	72x18 heading, 120x250 list, one line per category
+inventory	px	130	work/marker/tour/camp_skills.png	158 wide, TP or count at x132, one line per row
+detail	px	304	work/marker/tour/camp_skills.png	304x40 at x8, two lines with 2 leading
+shop_list	px	128	work/marker/tour/shop_buy.png	128x176 at x108, zero spacing, one line per item
+stock	px	9	work/marker/tour/shop_buy.png	Single FF separator between price and quantity
+shop_detail	px	304	work/marker/tour/shop_buy.png	312x48 with 8 indent at y192, two visible lines plus comparison field
+partner	px	208	work/marker/viewer/sv_0006_partner_p1.png	Partner and place fragments tested together at notice width
+commands	px	40	work/marker/tour/battle_normal.png	Five cells spaced 60 from x32. 20 for next icon and gutter
+attack_list	px	128	work/marker/extra/attack/f001200.png	128x80 at x32, one line per attack. Skill list has TP at x132
+battle_detail	px	304	work/marker/tour/battle_ch4.png	304x32 at x8, two lines with zero leading
+battle_log	px	288	work/marker/extra/result/message.png	288x16 at x16, one line including substituted actor or enemy
+time	px	80	work/marker/tour/mini_shopjob.png	80x16, 8 fixed nine-pixel cells at zero spacing
+casino	px	80	work/marker/tour/mini_blackjack.png	80x20 button labels, one line. Same width in poker and slot
+slot_counter	px	60	work/marker/tour/mini_slot.png	60x20 at x248, spacing -1, one line
+maze_help	px	60	work/marker/extra/maze_help/final.png	One label per anchor. Narrowest right column x246..306, fixed advance 9 plus 2
+maze_clock	px	20	work/marker/extra/maze/final.png	20x20 between two numeric fields, one line
+maze_prompt	px	170	work/marker/extra/maze/final.png	One line from x75 to x245 inside blue frame
+maze_choice	px	56	work/marker/extra/maze/final.png	Answers x105 and x165, one line each
+staff	px	256	work/marker/extra/gallery/final.png	256x256 gallery reader, nine stored lines, 6 leading
+credits	px	150	work/marker/tour/credits.png	Scrolling 150px column at x16. Preserve per-block height and y anchors
+trailer	px	255	work/marker/extra/trailer/final.png	255x150 scrolling overlay, keep existing breaks

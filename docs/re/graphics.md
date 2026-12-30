@@ -34,7 +34,7 @@ Glorious" with small katakana `ドラゴンナイツ グロリアス` on the swo
 | 100-Defeat action instructions | `DACT.BIN/EXPLAIN.TIM`, `EXPLAIN2.TIM` | 16bpp `.TIM` | `操作説明`, `方向キーの左右で移動`, `□ボタンで攻撃だ！`, `９９人倒したら俺が相手をしてやろう。` (`ACTSET.FUS`/`NEWPACK.FUS` already English) | Redraw in English |
 | Casino Blackjack banners | `MMG.BIN/BJ.BIN` entries `[10]` & `[11]` | LZ `.TIM` | `[10]`: `ブラックジャック`; `[11]`: `ファイブダウン` (`[12]` BUSTED, Poker `PK.BIN`, and Slots `SL.BIN` are already English) | Redraw in English |
 | Omake Minigame menu | `DKGT.BIN/MINIG.FUS_01` | `.TIM` | Already English (`CASINO`, `ORDER GAME`, `100DEFEAT`, `3D LABYRINTH`, `ARBEIT`, `EXIT`, etc.) | Keep (optional typo polish `ARBEIT`/`PROTECTIVE SHOP`) |
-| 3D Labyrinth (`MINI3D.GRP`) | `WINDOW.DIV` (blank frame), `*.MAG` (raw tiles) | `.DIV` / `.MAG` | HUD labels are strings in `OVERLAY/MINI3D.BIN`; verify `.MAG` in Phase 2/5 in-game tour | Verify in-game |
+| 3D Labyrinth (`MINI3D.GRP`) | `WINDOW.DIV` (blank frame), `ETC.MAG` (local font) | `.DIV` / `.MAG` | Help, exit confirmation and HUD use `MINI3D.BIN` strings. See [marker proof](marker.md) | Translate as text, keep maze font hook |
 
 ## 3. Omake menu & Pandora Max Series bonus episodes / trailers
 
@@ -49,13 +49,14 @@ Glorious" with small katakana `ドラゴンナイツ グロリアス` on the swo
 | *Yami no Sanagi* trailer | `DKGD.BIN/Y0000..Y0012.TIM`, `MS.FUS_00..03`, `YAM.FUS` | `.TIM` / `.FUS` | Psychological-horror trailer text slides (`完全な密室`, `五感を直撃する圧倒的恐怖`, etc.) | Redraw in English |
 | *Risutora no Asa* trailer | `DKGD.BIN/LI001..LI019.TIM`, `LIFONT.FUS` (19), `LIFONTA.FUS` (9), `LIFONTB.FUS` (10), `LAFONT.FUS` (7), `TITL.TIM`, `WINL.TIM` + `RISUTORA.STR` | `.TIM` / `.FUS` / `.STR` | Trailer text cards (`平成不況、大ニッポン`, `会社が悪い`, `政治が悪い`, etc.); see [fmv.md](fmv.md) for `RISUTORA.STR` subtitle/carry-limit options | Redraw `.TIM`/`.FUS`; decide `.STR` runtime overlay in Phase 6 |
 
-## 4. Items to double-check in Phase 2/5 (in-game tour & marker build)
+## 4. Marker tour follow-up
 
-- **154 `bpp=2` MDEC `.DIV` backgrounds** in `GRAPH.GRP` (`B*.DIV`, `ETC000..002.DIV`, `LB_06.DIV`, `LC07..08.DIV`,
-  `N502/503/508.DIV`, `WM000.DIV`) and 5 in `DATA.GRP/*.PCK` were not offline-decoded by the 4bpp/8bpp decoder; check
-  whether `WM000.DIV` (world map) or any `B*.DIV` background contains painted Japanese signs during the Phase 2/5
-  emulator tour.
-- **277 `.ANI` animation files** in `GRAPH.GRP` and `MINI3D.GRP/*.MAG` raw textures: verify in-game during Phase 2/5
-  marker tour (any remaining Japanese will stand out immediately against English marker text).
-- **Battle UI (`OVERLAY/BATTLE.BIN`)** and **Sound Test (`OVERLAY/SNDTEST.BIN`)**: confirm during Phase 2 warps
-  whether any battle command labels or Sound Test headers are graphic tiles rather than strings.
+The cold-boot marker tour confirmed the known chapter cards, world map banners, title, Options,
+Omake labels, action instructions and bonus title remain graphic text. Battle commands showed IDs
+from BATTLE.BIN. The Sound Test shot shows English headers. No additional Japanese signs were visible
+in the sampled map and dungeon backgrounds. The tour does not prove every animation frame or background.
+
+The offline scan omitted 154 MDEC backgrounds in `GRAPH.GRP`, five in `DATA.GRP/*.PCK`, 277 animation
+files in `GRAPH.GRP` and raw texture blocks in `MINI3D.GRP/*.MAG`. Check for painted signs in these
+families again during translated playthroughs. The maze HUD, help and exit overlays all drew English
+markers once the engine stopped loading the local font.

@@ -134,6 +134,9 @@ local SCENES = {
                       press = { { 240, "-" }, { 8, "circle" }, { 120, "-" }, { 8, "circle" } } },
   ch1_debug       = { script = "\\SYSD.GRP\\01_00.DAT", label = "\x83\x66\x83\x6F\x83\x62\x83\x4F\x95\xAA\x8A\xF2" }, -- デバッグ分岐
   ch1_town        = { script = "\\SYSD.GRP\\01_01.DAT", label = "\x83\x56\x81\x5B\x83\x93\x82\x51", party = true }, -- シーン２
+  ch1_bag         = { script = "\\SYSD.GRP\\01_01.DAT", label = "LABEL0027", party = true },
+  ch1_prompt      = { script = "\\SYSD.GRP\\01_01.DAT", label = "SAVEPOINT", party = true },
+  ch1_decide      = { script = "\\SYSD.GRP\\01_01.DAT", label = "\x82\xb7\x82\xae\x8f\x6f\x82\xe9\x82\xa9\x82\xe0", party = true },
   ch2_start       = { script = "\\SYSD.GRP\\02_00.DAT", label = "LABEL0136", party = true },
   ch2_worldmap    = { script = MAIN, label = "\x83\x8F\x81\x5B\x83\x8B\x83\x68\x83\x7D\x83\x62\x83\x76\x82\x51\x8F\xCD", party = true }, -- ワールドマップ２章
   ch3_start       = { script = "\\SYSD.GRP\\03_00.DAT", label = "LABEL0509", party = true },
@@ -232,6 +235,9 @@ if not warped then
     if cfg.press then
       for _, step in ipairs(cfg.press) do L.press(step[2], step[1]) end
     end
+    if EXTRA_KEYS then
+      for duration, key in EXTRA_KEYS:gmatch("(%d+) ([%w+%-]+)") do L.press(key, tonumber(duration)) end
+    end
     L.log("WARP " .. SCENE .. " frame " .. L.frame)
   end)
 
@@ -246,6 +252,44 @@ if not warped then
       end
     end)
   end
+end
+
+if BOX_TRACE then
+  local seen = {}
+  local battle_shot
+  L.on_frame(function(n)
+    if n == battle_shot then L.shot("message.png") end
+  end)
+  L.on_exec(0x80024170, function()
+    local r = PCSX.getRegisters().GPR.n
+    local w = r.s0
+    if not battle_shot and u16(w+0x74) == 288 and u16(w+0x76) == 16 and u16(w+0x6A) == 16 then
+      battle_shot = L.frame + 7
+    end
+    local key = string.format("%dx%d @%d,%d gap=%d,%d font=%02x", u16(w+0x74), u16(w+0x76),
+        u16(w+0x68), u16(w+0x6A), peek(w+0x63), peek(w+0x64), peek(w+0x61))
+    if not seen[key] then
+      seen[key] = true
+      L.log(string.format("DRAW %d %s at %d,%d", L.frame, key, r.s5, r.s4))
+    end
+  end)
+  L.on_exec(0x800231ec, function()
+    local r = PCSX.getRegisters().GPR.n
+    local key = string.format("MISSING %04x font=%08x", r.a1, r.a2)
+    if not seen[key] then seen[key] = true; L.log(key) end
+  end)
+  L.on_exec(0x8002313C, function()
+    local r = PCSX.getRegisters().GPR.n
+    local w = r.a0
+    local bytes = {}
+    for i = 0, 31 do bytes[#bytes+1] = string.format("%02x", peek(r.a1+i)) end
+    local key = string.format("%dx%d @%d,%d pc=%08x src=%08x %s", u16(w+0x74), u16(w+0x76),
+        u16(w+0x68), u16(w+0x6A), r.ra, r.a1, table.concat(bytes))
+    if not seen[key] then
+      seen[key] = true
+      L.log("BOX " .. L.frame .. " " .. key)
+    end
+  end)
 end
 
 local last

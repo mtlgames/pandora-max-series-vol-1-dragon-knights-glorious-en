@@ -39,6 +39,7 @@ def main(argv=None) -> int:
     ap.add_argument("--queue", help="pre-built TSV queue (id<TAB>hex_bytes)")
     ap.add_argument("--out", required=True, help="output directory")
     ap.add_argument("--frames", type=int, default=8000, help="max frames (strview stops early when done)")
+    ap.add_argument("--probe-widths", action="store_true", help="log every rendered pen position and fallback")
     a = ap.parse_args(argv)
 
     out_dir = Path(a.out)
@@ -68,6 +69,8 @@ def main(argv=None) -> int:
         "--var", f"QUEUE={q_path.as_posix()!r}",
         "--debugger", "--frames", str(a.frames),
     ]
+    if a.probe_widths:
+        cmd.extend(["--var", "PROBE_WIDTHS=1"])
     r = subprocess.run(cmd, cwd=ROOT)
     if r.returncode != 0:
         return r.returncode

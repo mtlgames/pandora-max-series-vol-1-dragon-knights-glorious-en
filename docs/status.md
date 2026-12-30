@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build. Extraction passed.
+- **Phase:** 6. Translate. The marker build and width gate passed.
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build
     already byte-identical (`tools/build.py --identity`, `tests/test_build.py`).
@@ -29,10 +29,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
     See [extraction notes](re/extraction.md) for exact counts, protected data, duplicate keys and fixed slots.
     The string viewer now preserves embedded zeros. Cold-boot proof in `work/qa/extract_view/` and
     `work/qa/extract_multi/` (both three-page strings reached the end). All 10 project tests passed.
-- **Next:** read the extraction notes and phase 5 references. Prove the font strategy in-game, build and boot
-  the marker disc, check for missed strings and false positives, then measure every box group for `boxes.py`.
-  Keep title keys synchronized and patch both copies of each mirrored WDT. The current build is still Japanese.
-- **Open bugs:** none.
+  - phase 5: `python -X utf8 tools/marker_check.py` exited 0 on 2026-12-31. Marker SHA-1
+    `0b6b27d4a44b4fe0f59a1dabb565dd1ac1450999` at `build/dkg_marker.bin`. Smoke passed, 56/56
+    warps and 15 extra routes, 113 exact widths, printable ASCII, dynamic name, two pages and three
+    constrained field probes. No glyph fallback in the traced routes. `boxes.py` reported 0 problems
+    on 11,980 placements in 49 groups. All 14 tests passed. See [marker notes](re/marker.md).
+- **Next:** prepare phase 6 translation batches, glossary and independent reviews, story pass and
+  [graphics redraws](re/graphics.md). Use [boxes.tsv](boxes.tsv) with `work/marker/limits.tsv`
+  for per-ID caps and the font metrics in `tools/english_font.py`. Skip the five formatting templates
+  in `tools/marker.py`. Synchronize TITLE keys. The marker disc uses probe text and a test alphabet.
+  The normal build remains Japanese until the phase 7 inserter is wired.
+- **Open bugs:** none blocking phase 6. Before release, handle old Japanese custom names with the new FF
+  alphabet, retest growing strings and confirm the original callers of the viewer-tested location,
+  stat and partner fields. The sampled tour does not reach every branch, image or legacy EVENT.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works); Redump hash check
   (.bin: 196349664 bytes, CRC-32 75871740, MD5 3fca8d945da7e1455f55699a2704026c).
 - **Waiting on the user:** nothing blocking. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check

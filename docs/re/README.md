@@ -19,6 +19,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | [font.md](font.md) | 2-level SJIS 2bpp proportional VWF font format (`DKGFONT.BIN` etc.), lookup & draw engine, no BIOS font | verified |
 | [text.md](text.md) | Shift-JIS encoding, all 36 control codes, compiled script bytecode & string pools, EXE/overlay pointer tables & ranges | verified |
 | [extraction.md](extraction.md) | Phase 4 corrections, tested pool boundaries, static slots, translation IDs and exclusions | verified by roundtrip |
+| [marker.md](marker.md) | English renderer, EXE repacking, measured widths, special fonts and marker routes | cold-boot pen traces and screenshots |
 | [graphics.md](graphics.md) | exhaustive graphics-text survey across 1,402 decoded images + OCR + contact sheets | verified (154 MDEC `.DIV` & `.MAG` to confirm in Phase 2/5 tour) |
 | [fmv.md](fmv.md) | `PANDORA.STR`, `MOVSMP.STR`, `RISUTORA.STR` streams, burnt-in JP, `patchaudit.py` carry note | verified |
 | [save_layout.md](../../tools/debug/save_layout.md) | PS1 `.mcd` container, `PandoraBox950Sys` payload, variable schema (`0x8006C238`), inventory & character offsets | verified |

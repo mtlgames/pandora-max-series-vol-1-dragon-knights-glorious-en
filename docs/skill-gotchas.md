@@ -8,3 +8,6 @@ One line each: reference file it belongs in, then the fact. A retro greps this a
 - `emulator-qa.md`: `sheet.py` does not accept `--glob`; pass explicit PNG file paths when filenames are not `f<frame>.png`.
 - `pipeline.md`: a zero argument in a length-prefixed command cuts a C-string scan short. Bound extraction by the next pointer and track the payload end in the Lua viewer across page waits.
 - `pipeline.md`: the standard label-table signature misses three headerless EVENT scripts in DATA.GRP. Scan the other DAT files too, including older caret-command variants.
+- `platform-ps1.md`: trace the font pointer at draw time. Slots FF and FE are negative indices into resident fonts, and the maze replaces slot zero from ETC.MAG after its opening animation.
+- `pipeline.md`: ADVMAIN copies a two-byte shop separator into a formatted list. Padding a one-byte replacement with NUL cut off every quantity and all prices after the first.
+- `emulator-qa.md`: a viewer that bypasses the game's input handler can resume at the previous page's pen. Trace the first and last glyph of each line and issue an explicit clear for the page stress test.

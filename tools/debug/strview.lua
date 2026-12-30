@@ -95,8 +95,28 @@ local page = 0
 local settle = 0
 local page_guard = 0
 
+-- Optional phase 5 pen trace. Only count glyphs that reached the blitter.
+if PROBE_WIDTHS then
+  L.on_exec(0x800231ec, function()
+    L.log(string.format("MISSING %04x", PCSX.getRegisters().GPR.n.a1))
+  end)
+  L.on_exec(0x80024170, function()
+    local r = PCSX.getRegisters().GPR.n
+    if r.s0 == win_ptr and idx > 0 and items[idx] then
+      L.log(string.format("INK %s %d %d %d", items[idx].id, page, r.s4, r.s5 + peek(r.s2+2)))
+    end
+  end)
+end
+
 local function load_item(i)
   local it = items[i]
+  if PROBE_WIDTHS then
+    local width = tonumber(it.id:match("^edge(%d+)$")) or
+                  ({location=208, partner=208, stats=96})[it.id] or 289
+    assert(width > 0 and width <= 289)
+    poke(win_ptr + 0x74, width)
+    poke(win_ptr + 0x75, math.floor(width / 256))
+  end
   write_payload(it.data)
   init_dummy_args()
   w32(win_ptr + 0x0C, SCRATCH_STR)
