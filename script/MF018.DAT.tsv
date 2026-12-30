@@ -1,0 +1,6 @@
+id	kind	refs	dup	jp	en	bytes
+MF018.DAT_0031B4	render	000FDA		画像選択エ{keep:01}ラー{pause}		19
+MF018.DAT_0031CB	render	0010DA		画像選択エ{keep:01}ラー{pause}		19
+MF018.DAT_0031E2	render	001D1D		{keep:01}セーブします{keep:01}か？		22
+MF018.DAT_0031FC	render	001D51		する		4
+MF018.DAT_003204	render	001D61		しない		6

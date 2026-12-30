@@ -1,5 +1,8 @@
 # Text encoding, control codes, pointers, and ranges
 
+For the verified phase 4 counts and ranges, use [extraction.md](extraction.md). The early survey below
+split some strings at zero-valued arguments and missed three headerless events.
+
 **Verified** by disassembling `SLPS_023.91` (`0x80023608..0x800242c0`), decoding real in-game strings (including the
 opening dialogue `SYSD.GRP/01_00.DAT @ 0x8bf9` matching `work/qa/recon_tour/sheet_2.png`), and scanning all 123
 compiled scripts, `SLPS_023.91`, and all 14 overlays.
@@ -78,8 +81,8 @@ EOF-4..EOF      u32   0x00000000        end-of-table sentinel
 - Because bytecode sits *before* `string_pool` and internal jumps are relative, expanding `string_pool` only requires
   rewriting `0x03 <u32>` string offsets and `u32 label_table_off` at `0x0000` (and keeping file paths/label strings
   intact).
-- **Volume**: **29,385** total pool strings across 123 unique scripts (**13,960** containing Japanese/Shift-JIS,
-  **1,562,809** bytes).
+- **Volume** (phase 4): 26,607 pointed records across 123 scripts, including 10,414 rendered text strings,
+  2,449 control-only records and 93 save-title keys. The three headerless events have their own format.
 
 ## 4. Complete text range inventory
 

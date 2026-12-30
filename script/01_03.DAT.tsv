@@ -1,0 +1,6 @@
+id	kind	refs	dup	jp	en	bytes
+01_03.DAT_001B88	render	000C5E		画像選択エ{keep:01}ラー{pause}		19
+01_03.DAT_001B9F	render	000D5E		画像選択エ{keep:01}ラー{pause}		19
+01_03.DAT_001BB6	render	0019A1		{keep:01}セーブします{keep:01}か？		22
+01_03.DAT_001BD0	render	0019D5		する		4
+01_03.DAT_001BD8	render	0019E5		しない		6

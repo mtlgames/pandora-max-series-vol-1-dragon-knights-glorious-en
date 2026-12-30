@@ -1,0 +1,16 @@
+id	kind	refs	dup	jp	en	bytes
+MF058.DAT_002D7B	title_key	0001D4	TITLE.TXT_000C52	３章・ガムリンの森・泉		22
+MF058.DAT_002DB2	title_key	00022C	TITLE.TXT_000C52	３章・ガムリンの森・泉		22
+MF058.DAT_00305C	render	0000E5		泉があ{keep:01}る。{speed:05}{tick}{speed:7F}{keep:01}飲んでみる{keep:01}か？{wait}		43
+MF058.DAT_00308B	render	000120		飲む		4
+MF058.DAT_003093	render	000130		飲まない		8
+MF058.DAT_00309F	render	000189		ＨＰとＴＰが全回復した		22
+MF058.DAT_0030BF	render	000212		今回はやめておこ{keep:01}う。{wait}		25
+MF058.DAT_0030DC	render	0006A7		{keep:01}セーブします{keep:01}か？		22
+MF058.DAT_0030F6	render	0006DB		する		4
+MF058.DAT_0030FE	render	0006EB		しない		6
+MF058.DAT_003174	render	001395		画像選択エ{keep:01}ラー{pause}		19
+MF058.DAT_00318B	render	001495		画像選択エ{keep:01}ラー{pause}		19
+MF058.DAT_0031A2	render	0020D8		{keep:01}セーブします{keep:01}か？		22
+MF058.DAT_0031BC	render	00210C		する		4
+MF058.DAT_0031C4	render	00211C		しない		6

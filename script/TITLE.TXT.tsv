@@ -1,0 +1,111 @@
+id	kind	refs	dup	jp	en	bytes
+TITLE.TXT_000000	title			１章・妖精の少女		16
+TITLE.TXT_000012	title			１章・２週間前…		16
+TITLE.TXT_000024	title			１章・旅立ち！		14
+TITLE.TXT_000034	title			１章・夢の前の清算		18
+TITLE.TXT_000048	title			１章・夢の前の屈辱		18
+TITLE.TXT_00005C	title			１章・グーリコを追って		22
+TITLE.TXT_000074	title			１章・サハギンの洞窟前		22
+TITLE.TXT_00008C	title			１章・サハギンの洞窟内		22
+TITLE.TXT_0000A4	title			１章・さらばボーヘイム（くもりなき出発）		40
+TITLE.TXT_0000CE	title			１章・さらばボーヘイム（封印された宝箱）		40
+TITLE.TXT_0000F8	title			１章・さらばボーヘイム（箱の中身は…？）		40
+TITLE.TXT_000122	title			１章・さらばボーヘイム（美少女は食い逃げ犯）		44
+TITLE.TXT_000150	title			１章・さらばボーヘイム（失った父の志）		38
+TITLE.TXT_000178	title			１章・さらばボーヘイム（争いを避けて）		38
+TITLE.TXT_0001A0	title			１章・さらばボーヘイム（屈辱を背に）		36
+TITLE.TXT_0001C6	title			１章・さらばボーヘイム（もう一押しの勇気）		42
+TITLE.TXT_0001F2	title			１章・さらばボーヘイム（下山）		30
+TITLE.TXT_000212	title			１章・さらばライアン二等兵（エンディング１５）		46
+TITLE.TXT_000242	title			１章・さらばボーヘイム（探索を打ち切って）		42
+TITLE.TXT_00026E	title			１章・さらばボーヘイム（探索完了！）		36
+TITLE.TXT_000294	title			２章・ハルキリアス全図		22
+TITLE.TXT_0002AC	title			２章・ブルーグラス・夕刻		24
+TITLE.TXT_0002C6	title			２章・竜の声を聞いて		20
+TITLE.TXT_0002DC	title			２章・ブルーグラス（到着初日）		30
+TITLE.TXT_0002FC	title			２章・スラムの若き帝王（エンディング０６）		42
+TITLE.TXT_000328	title			２章・閉ざされた前途		20
+TITLE.TXT_00033E	title			２章・きっとこの子も（エンディング０１）		40
+TITLE.TXT_000368	title			２章・怪獣王ここにあり（エンディング０２）		42
+TITLE.TXT_000394	title			２章・子供も伴侶も…（エンディング０３）		40
+TITLE.TXT_0003BE	title			２章・文通の末に（エンディング０８）		36
+TITLE.TXT_0003E4	title			２章・名店ブルーグラス（エンディング０５）		42
+TITLE.TXT_000410	title			２章・世界最強の漢（エンディング１３）		38
+TITLE.TXT_000438	title			２章・ヤミノサナギ（エンディング２１）		38
+TITLE.TXT_000460	title			２章・完		8
+TITLE.TXT_00046A	title			３章・日曜日の朝（１週目）		26
+TITLE.TXT_000486	title			３章・筆記試験前		16
+TITLE.TXT_000498	title			３章・ガムリンの森		18
+TITLE.TXT_0004AC	title			３章・バレッケスの塔		20
+TITLE.TXT_0004C2	title			３章・ヴィゴの岸壁		18
+TITLE.TXT_0004D6	title			３章・タッタリア遺跡		20
+TITLE.TXT_0004EC	title			３章・キロックリフの森		22
+TITLE.TXT_000504	title			３章・完		8
+TITLE.TXT_00050E	title			３章・壊れた連帯（エンディング２３）		36
+TITLE.TXT_000534	title			３章・不良リベンジ（エンディング１０）		38
+TITLE.TXT_00055C	title			３章・逆襲のマディガン（エンディング１８）		42
+TITLE.TXT_000588	title			３章・最悪だ…（エンディング１７）		34
+TITLE.TXT_0005AC	title			３章・寂しげな瞳（エンディング２０）		36
+TITLE.TXT_0005D2	title			３章・小鳥さえも（エンディング１６）		36
+TITLE.TXT_0005F8	title			最終章・いざ、聖地へ！		22
+TITLE.TXT_000610	title			最終章・ドラゴンの聖地		22
+TITLE.TXT_000628	title			最終章・凱旋		12
+TITLE.TXT_000636	title			最終章・負け犬の身の程（エンディング２２）		42
+TITLE.TXT_000662	title			最終章・竜を駆る男たち（エンディング１１）		42
+TITLE.TXT_00068E	title			最終章・さらばパトリシア（エンディング０７）		44
+TITLE.TXT_0006BC	title			最終章・パトリシアの勇者（エンディング２４）		44
+TITLE.TXT_0006EA	title			最終章・リリスを待つ日々（エンディング１９）		44
+TITLE.TXT_000718	title			最終章・ポーチェの笑顔に（エンディング０４）		44
+TITLE.TXT_000746	title			最終章・マリアンとの家庭（エンディング１２）		44
+TITLE.TXT_000774	title			最終章・ティナの熱烈求愛（エンディング２５）		44
+TITLE.TXT_0007A2	title			最終章・ポーチェとの旅立ち（エンディング１４）		46
+TITLE.TXT_0007D2	title			最終章・仲間と共に（エンディング０９）		38
+TITLE.TXT_0007FA	title			最終章・窮鼠のひと噛み		22
+TITLE.TXT_000812	title			最終章・雑草の実力		18
+TITLE.TXT_000826	title			最終章・超える者の名		20
+TITLE.TXT_00083C	title			１章・親友グーリコ		18
+TITLE.TXT_000850	title			２章・熱い男（ホテルローズロッサ）		34
+TITLE.TXT_000874	title			２章・冷たい男（猫目亭）		24
+TITLE.TXT_00088E	title			３章・ハルキリアス全図		22
+TITLE.TXT_0008A6	title			２章・散歩道の出会い		20
+TITLE.TXT_0008BC	title			２章・波乱の出会い		18
+TITLE.TXT_0008D0	title			３章・男装の麗人		16
+TITLE.TXT_0008E2	title			３章・日曜日の朝（２週目）		26
+TITLE.TXT_0008FE	title			３章・日曜日の朝（３週目）		26
+TITLE.TXT_00091A	title			３章・日曜日の朝（４週目）		26
+TITLE.TXT_000936	title			２章・ソウルラバーズ（到着初日）		32
+TITLE.TXT_000958	title			２章・ソウルラバーズ（到着２日目）		34
+TITLE.TXT_00097C	title			２章・ソウルラバーズ（到着３日目）		34
+TITLE.TXT_0009A0	title			２章・ソウルラバーズ（到着４日目）		34
+TITLE.TXT_0009C4	title		TITLE.TXT_000328	２章・閉ざされた前途		20
+TITLE.TXT_0009DA	title			２章・小さな希望		16
+TITLE.TXT_0009EC	title			３章・日曜日の晩（１週目）		26
+TITLE.TXT_000A08	title			３章・日曜日の晩（２週目）		26
+TITLE.TXT_000A24	title			３章・日曜日の晩（３週目）		26
+TITLE.TXT_000A40	title			３章・日曜日の晩（４週目）		26
+TITLE.TXT_000A5C	title			３章・学科試験前（５週目）		26
+TITLE.TXT_000A78	title		TITLE.TXT_00046A	３章・日曜日の朝（１週目）		26
+TITLE.TXT_000A94	title		TITLE.TXT_0008E2	３章・日曜日の朝（２週目）		26
+TITLE.TXT_000AB0	title		TITLE.TXT_0008FE	３章・日曜日の朝（３週目）		26
+TITLE.TXT_000ACC	title		TITLE.TXT_00091A	３章・日曜日の朝（４週目）		26
+TITLE.TXT_000AE8	title			３章・ソウルラバーズ（１週目）		30
+TITLE.TXT_000B08	title			３章・ソウルラバーズ（２週目）		30
+TITLE.TXT_000B28	title			３章・ソウルラバーズ（３週目）		30
+TITLE.TXT_000B48	title			３章・ソウルラバーズ（４週目）		30
+TITLE.TXT_000B68	title		TITLE.TXT_000498	３章・ガムリンの森		18
+TITLE.TXT_000B7C	title		TITLE.TXT_0004AC	３章・バレッケスの塔		20
+TITLE.TXT_000B92	title		TITLE.TXT_0004C2	３章・ヴィゴの岸壁		18
+TITLE.TXT_000BA6	title		TITLE.TXT_0004D6	３章・タッタリア遺跡		20
+TITLE.TXT_000BBC	title		TITLE.TXT_0004EC	３章・キロックリフの森		22
+TITLE.TXT_000BD4	title		TITLE.TXT_0005F8	最終章・いざ、聖地へ！		22
+TITLE.TXT_000BEC	title		TITLE.TXT_000610	最終章・ドラゴンの聖地		22
+TITLE.TXT_000C04	title			最終章・ホルスとの誓い		22
+TITLE.TXT_000C1C	title			最終章・日曜日の朝		18
+TITLE.TXT_000C30	title			最終章・ソウルラバーズ		22
+TITLE.TXT_000C48	title			１章・完		8
+TITLE.TXT_000C52	title			３章・ガムリンの森・泉		22
+TITLE.TXT_000C6A	title			最終章・ババリーニの大樹		24
+TITLE.TXT_000C84	title			２章・ブルーグラス（到着２日目）		32
+TITLE.TXT_000CA6	title			２章・ブルーグラス（到着３日目）		32
+TITLE.TXT_000CC8	title			２章・ブルーグラス（到着４日目）		32
+TITLE.TXT_000CEA	title			３章・筆記試験前夜		18

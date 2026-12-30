@@ -1,0 +1,6 @@
+id	kind	refs	dup	jp	en	bytes
+PUZZLE.DAT_0028C0	render	0016FF		画像選択エ{keep:01}ラー{pause}		19
+PUZZLE.DAT_0028D7	render	0017FF		画像選択エ{keep:01}ラー{pause}		19
+PUZZLE.DAT_0028EE	render	002442		{keep:01}セーブします{keep:01}か？		22
+PUZZLE.DAT_002908	render	002476		する		4
+PUZZLE.DAT_002910	render	002486		しない		6

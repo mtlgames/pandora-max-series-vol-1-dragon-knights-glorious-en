@@ -1,0 +1,16 @@
+id	kind	refs	dup	jp	en	bytes
+D0_C.DAT_001F24	render	0000C4		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}う{keep:02}わぁ、{speed:04}{tick}{speed:7F}{keep:01}なんてきれい{keep:01}なんだ{keep:01}…」{dedent}{wait}		81
+D0_C.DAT_001F79	render	0000EA		僕は一{keep:01}瞬、{speed:03}{tick}{speed:7F}目を{keep:01}疑っ{keep:01}た。{speed:05}{tick}{speed:7F}洞窟の奥に{speed:02}{tick}{speed:7F}{keep:01}こんな{nl}美しい湖が{keep:01}あった{keep:01}なん{keep:01}て。{speed:05}{tick}{speed:7F}{nl}それ{keep:01}は、{speed:03}{tick}{speed:7F}とても幻想的な風景{keep:01}だっ{keep:01}た。{page}{spacing:00}今僕が目にしている景色{keep:01}は、{speed:04}{tick}{speed:7F}危険を乗り越え{spacing:01}{nl}たものだけに与えられる{speed:02}{tick}{speed:7F}最高の褒美のよう{nl}に思え{keep:01}て、{speed:04}{tick}{speed:7F}うれしさで体が震えてき{keep:01}た。{wait}{spacing:00}エメラルド・グ{keep:02}リーン色に見える{speed:02}{tick}{speed:7F}透き{keep:01}通った{keep:01}水。{speed:05}{tick}{speed:7F}{spacing:01}{nl}湖に見とれてい{keep:01}て、{speed:03}{tick}{speed:7F}気が付い{keep:01}た。{page}あ{keep:01}れ？{speed:05}{tick}{speed:7F}　湖の底のほう{keep:01}で、{speed:03}{tick}{speed:7F}キラキラと輝く{nl}ものがある{keep:01}ぞ。{page}		535
+D0_C.DAT_002194	render	00012E		剣		2
+D0_C.DAT_00219A	render	000140		鎧		2
+D0_C.DAT_0021A0	render	000152		金貨		4
+D0_C.DAT_0021A8	render	00015D		ではなさそうだけどな{keep:01}あ。{speed:05}{tick}{speed:7F}{nl}{keep:01}ペン{keep:01}ダントのようにも見えるけ{keep:01}ど？{wait}		80
+D0_C.DAT_0021FC	render	000190		残念ながら僕はほ{keep:01}とんど泳げな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}湖の底で眠る{color:04}何か{color:07}{keep:01}を、{speed:03}{tick}{speed:7F}指をくわえて見てい{nl}るしかな{keep:01}かっ{keep:01}た。{page}せめ{keep:01}て、{speed:03}{tick}{speed:7F}僕が少しでも泳げれば{keep:02}なぁ。{speed:05}{tick}{speed:7F}{nl}ここに長居しても仕方な{keep:01}い。{speed:05}{tick}{speed:7F}{nl}気になるだけ{keep:01}だ。{speed:05}{tick}{speed:7F}ほかを捜してみよ{keep:01}う。{wait}		278
+D0_C.DAT_002316	render	0001DE		僕{keep:01}は、{speed:03}{tick}{speed:7F}泳ぎには少し自信があ{keep:01}る。{speed:05}{tick}{speed:7F}{nl}キラキラと輝く何かに惹かれた僕{keep:01}は、{speed:04}{tick}{speed:7F}思い{nl}{keep:01}切って泳ぐことにし{keep:01}た。{page}さほど深くも大きくもない湖{keep:01}は、{speed:03}{tick}{speed:7F}僕には楽勝{nl}{keep:01}だっ{keep:01}た。{wait}よ{keep:01}し、{speed:03}{tick}{speed:7F}これなら手に入れられる{keep:01}ぞ。{speed:05}{tick}{speed:7F}{nl}{spacing:00}底に沈むそれを手にする{keep:01}と、{speed:04}{tick}{speed:7F}僕は陸に上{keep:01}がっ{spacing:01}{nl}てからまじまじと見{keep:01}た。{wait}		349
+D0_C.DAT_002477	render	00028B		それ{keep:01}は、{speed:02}{tick}{speed:7F}ブ{keep:01}ローチ{keep:01}だっ{keep:01}た。{speed:05}{tick}{speed:7F}{nl}互いに見つめあう男女の細工が施された{speed:03}{tick}{speed:7F}{nl}実に見事なもの{keep:01}だっ{keep:01}た。{page}な{keep:01}ぜ、{speed:03}{tick}{speed:7F}洞窟の湖に{keep:01}こんなものが{keep:01}…？{page}僕{keep:01}は、{speed:02}{tick}{speed:7F}少し不思議に{keep:01}思ったけれ{keep:01}ど、{speed:04}{tick}{speed:7F}たいして{nl}{spacing:00}気にすることもなく{speed:02}{tick}{speed:7F}それを袋にしまい{keep:01}込ん{keep:01}だ。{spacing:01}{wait}少し得した気分{keep:01}だ。{speed:05}{tick}{speed:7F}もう少し湖を見ていた{nl}{keep:01}かった{keep:01}が、{speed:03}{tick}{speed:7F}先を急がなけれ{keep:01}ば。{wait}		410
+D0_C.DAT_002615	render	0002FC		{leading:00}{color:06}{pair}「{indent}地底湖のブ{keep:01}ロー{keep:01}チ」{dedent}{color:7F}を{keep:01}拾った		52
+D0_C.DAT_0026B3	render	000FC8		画像選択エ{keep:01}ラー{pause}		19
+D0_C.DAT_0026CA	render	0010C8		画像選択エ{keep:01}ラー{pause}		19
+D0_C.DAT_0026E1	render	001D0B		{keep:01}セーブします{keep:01}か？		22
+D0_C.DAT_0026FB	render	001D3F		する		4
+D0_C.DAT_002703	render	001D4F		しない		6

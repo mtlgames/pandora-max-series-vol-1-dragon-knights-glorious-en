@@ -1,0 +1,6 @@
+id	kind	refs	dup	jp	en	bytes
+MF056.DAT_002C3C	render	000F3B		画像選択エ{keep:01}ラー{pause}		19
+MF056.DAT_002C53	render	00103B		画像選択エ{keep:01}ラー{pause}		19
+MF056.DAT_002C6A	render	001C7E		{keep:01}セーブします{keep:01}か？		22
+MF056.DAT_002C84	render	001CB2		する		4
+MF056.DAT_002C8C	render	001CC2		しない		6

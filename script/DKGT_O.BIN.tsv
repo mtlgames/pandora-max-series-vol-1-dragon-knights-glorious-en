@@ -1,0 +1,15 @@
+id	kind	refs	dup	jp	en	bytes
+DKGT_O.BIN_0001D0	staff			みんなで、この『ＰＡＮＤＯＲＡ　ＭＡＸ』を{nl}ドンドン盛り上げていきましょう！{speed:07}！{speed:01}{nl}{color:06}　１６０－００２３{nl}　東京都新宿区西新宿７丁目１８－１６{nl}　　　　　　　　東信西新宿ビル３階{nl}　　株式会社パンドラボックス「ＭＡＸ」係{nl}　{color:02}ユーザーサポートテレフォン{nl}　　　　　　　　　０３－３３７１－０９９３{nl}　（平日の月～金　午前１１時～午後５時）		342
+DKGT_O.BIN_000328	staff			第一弾『ドラゴンナイツ・グロリアス』{nl}いかがでしたか{speed:07}？{speed:01}{nl}パンドラボックスでは、皆さんのハガキ{nl}を大募集します！{speed:07}！{speed:01}{nl}ご意見、イラスト、なんでもＯＫ{speed:07}！{speed:01}{nl}優秀なハガキは、他作品のこのコーナー{nl}で紹介されたり、ゲームに反映されたり{nl}するかも！？{nl}		256
+DKGT_O.BIN_000E24	credits			メインプログラム{xy:0014}　大内　　崇{xy:0034}プログラム{xy:0048}　小早川　大{nl}　内野　裕介{xy:0078}ゲームデザイン{xy:008C}　會田　健二		110
+DKGT_O.BIN_000E94	credits			２Ｄグラフィック{xy:0014}　上野かおり{nl}　飯田　静可{nl}　菅沼　桂子{nl}　田中　瑞穂		74
+DKGT_O.BIN_000EE0	credits			３Ｄグラフィック{xy:0014}　中島まゆみ{nl}　奥友　孝充{nl}　小川まゆみ{nl}　竹内　文子{nl}　八巻　祐樹{nl}		90
+DKGT_O.BIN_000F3C	credits			サウンド{xy:0014}　三垣　敦史{nl}　橋本　泰弘{nl}　根本　一朗{nl}　渡来亜人{nl}		66
+DKGT_O.BIN_000F80	credits			{font:7F}”{font:FF}ＭＥＮＵＥＴ　ＡＮＴＩＱＵＥ{font:7F}”{nl}{font:FF}　ＢＹ　ＭＡＵＲＩＣＥ　ＲＡＶＥＬ{nl}{font:7F}”{font:FF}ＶＡＬＳＥ{font:7F}，{font:FF}ＯＰ．６９１{font:7F}”{nl}{font:FF}　ＢＹ　ＦＲＹＤＥＲＹＫ　ＦＲＡＮＣＩＳＺＥＫ　ＣＨＯＰＩＮ{nl}{font:7F}”ジムノペディ３番”{nl}{font:FF}　ＢＹ　ＥＲＩＫ　ＡＬＦＲＥＤ　ＬＥＳＬＩＥ　ＳＡＴＩＥ{nl}		278
+DKGT_O.BIN_001098	credits			シナリオ{xy:0014}　飯島　健男{xy:0030}キャラクターデザイン{xy:0044}　上野かおり{xy:0070}イベントデータ{xy:0084}　榊田　真一{nl}　高木　　真		112
+DKGT_O.BIN_00110C	credits			詩提供{xy:0014}　飯島　晴美		22
+DKGT_O.BIN_001124	credits			デバッガー{xy:0014}　石山　博貴{nl}　西沢　　暁{nl}　渡辺　匡如{nl}　上原　隆史{nl}　岸田　展明{nl}　志賀　　修{nl}　徳田実和子{nl}　成澤　拓也{nl}　古沢　　仁{nl}　石川都矢子		152
+DKGT_O.BIN_0011C0	credits			スペシャルサンクス{xy:0014}　飯島　貞子{nl}　小池　　等{nl}　大舘　恭子{nl}　平野　真希{nl}　山口奈津江{nl}　藤田　正美{nl}　村田宇一郎{nl}　小津奈津子{nl}　白井佐智子{nl}　勝木　丈晴{nl}		162
+DKGT_O.BIN_001264	credits			　吉田　国広{nl}　岡山　憲一{nl}　松井　明子{nl}　村上　将俊{nl}　金子　健一{nl}　長谷川雅弘{nl}　新　　正裕{nl}　川上　俊則{nl}　宮本　利幸{nl}　河西　貴則{nl}　越谷　勝治{nl}		154
+DKGT_O.BIN_001300	credits			ディレクション{xy:0014}　和田　慶子{nl}　伊藤　幸子{nl}　入間川竜哉		58
+DKGT_O.BIN_00133C	credits			プロデュース{xy:0014}　飯島　健男		28

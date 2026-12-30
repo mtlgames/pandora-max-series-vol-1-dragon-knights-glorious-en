@@ -1,0 +1,10 @@
+id	kind	refs	dup	jp	en	bytes
+D_HOLY2.WDT_003020	render	0010B0		画像選択エ{keep:01}ラー{pause}		19
+D_HOLY2.WDT_003037	render	0011B0		画像選択エ{keep:01}ラー{pause}		19
+D_HOLY2.WDT_00304E	render	001DF3		{keep:01}セーブします{keep:01}か？		22
+D_HOLY2.WDT_003068	render	001E27		する		4
+D_HOLY2.WDT_003070	render	001E37		しない		6
+D_HOLY2.WDT_003086	render	001F00		{speed:00}地竜エリア		13
+D_HOLY2.WDT_003097	render	002017		{speed:00}洞窟の出口		13
+D_HOLY2.WDT_0030A8	render	00212E		{speed:00}空竜エリア		13
+D_HOLY2.WDT_0030B9	render	002247		{speed:00}海竜エリア		13

@@ -1,0 +1,7 @@
+id	kind	refs	dup	jp	en	bytes
+MF061.DAT_003280	render	000257		{color:06}{pair}「{indent}アシの{keep:01}花」{dedent}{color:7F}を手に入れた		39
+MF061.DAT_003311	render	001180		画像選択エ{keep:01}ラー{pause}		19
+MF061.DAT_003328	render	001280		画像選択エ{keep:01}ラー{pause}		19
+MF061.DAT_00333F	render	001EC3		{keep:01}セーブします{keep:01}か？		22
+MF061.DAT_003359	render	001EF7		する		4
+MF061.DAT_003361	render	001F07		しない		6

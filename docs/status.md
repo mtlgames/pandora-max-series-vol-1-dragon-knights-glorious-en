@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract. The disc rebuild is verified and ready for text extraction.
+- **Phase:** 5. Engine spike and marker build. Extraction passed.
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build
     already byte-identical (`tools/build.py --identity`, `tests/test_build.py`).
@@ -24,8 +24,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
       via `scene_states.py regen --sav-cases`.
   - phase 3: `python -X utf8 tools/build.py --identity` passed on 2026-12-31. The unpatched rebuild
     `build/identity.bin` matches the original 196,349,664-byte dump (SHA-1 `9542d352a8b8bcc746e9d25afac61fa9ce6adc3e`).
-- **Next:** extract all 123 scripts, `TITLE.TXT`, `SLPS_023.91`, and 6 text-bearing overlays. Test byte-exact
-  roundtrips and check the original text ranges for gaps.
+  - phase 4: `python -X utf8 tools/extract.py --check` passed. 11,566 translation rows in 137 TSVs, covering
+    123 compiled scripts, 5 PCK mirrors, 3 headerless events, 110 titles, the decompressed EXE and 10 overlays.
+    See [extraction notes](re/extraction.md) for exact counts, protected data, duplicate keys and fixed slots.
+    The string viewer now preserves embedded zeros. Cold-boot proof in `work/qa/extract_view/` and
+    `work/qa/extract_multi/` (both three-page strings reached the end). All 10 project tests passed.
+- **Next:** read the extraction notes and phase 5 references. Prove the font strategy in-game, build and boot
+  the marker disc, check for missed strings and false positives, then measure every box group for `boxes.py`.
+  Keep title keys synchronized and patch both copies of each mirrored WDT. The current build is still Japanese.
 - **Open bugs:** none.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works); Redump hash check
   (.bin: 196349664 bytes, CRC-32 75871740, MD5 3fca8d945da7e1455f55699a2704026c).

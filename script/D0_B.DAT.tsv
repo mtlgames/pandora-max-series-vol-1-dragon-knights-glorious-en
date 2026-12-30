@@ -1,0 +1,42 @@
+id	kind	refs	dup	jp	en	bytes
+D0_B.DAT_00291C	render	0000C9		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}う…{speed:04}{tick}{speed:7F}何{keep:01}だ、{speed:02}{tick}{speed:7F}この臭{keep:01}い」{dedent}{wait}		73
+D0_B.DAT_002969	render	0000EF		僕は思わず鼻をつ{keep:01}まん{keep:01}だ。{speed:05}{tick}{speed:7F}辺りに{keep:01}は、{speed:02}{tick}{speed:7F}卵の{nl}{spacing:00}{keep:01}腐ったような異臭が立ちこめていたから{keep:01}だ。{spacing:01}{page}何{keep:01}だ、{speed:02}{tick}{speed:7F}この臭い{keep:01}は？{speed:05}{tick}{speed:7F}　何かいるの{keep:01}か？{wait}		180
+D0_B.DAT_002A21	render	00012A		{leading:05}天井を見る		13
+D0_B.DAT_002A32	render	00013A		壁を見る		8
+D0_B.DAT_002A3E	render	00014A		地面を見る		10
+D0_B.DAT_002A4C	render	00015A		急いで駆け抜ける		16
+D0_B.DAT_002A60	render	000182		僕{keep:01}は、{speed:03}{tick}{speed:7F}天井に注意しながら{keep:01}進ん{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}ん？{speed:05}{tick}{speed:7F}　暗くてよく見えな{keep:01}かったけ{keep:01}ど、{speed:03}{tick}{speed:7F}何やら{nl}もぞもぞと天井で動いてい{keep:01}る。{page}僕{keep:01}は、{speed:03}{tick}{speed:7F}目を凝らして注意深く観察し{keep:01}た。{wait}		208
+D0_B.DAT_002B34	render	0001A2		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}う{keep:03}わっ！」{dedent}{wait}		44
+D0_B.DAT_002B64	render	0001C8		スライム{keep:01}だ。{speed:05}{tick}{speed:7F}天井には{speed:02}{tick}{speed:7F}無数のスライムがうご{nl}めいてい{keep:01}た。{page}{keep:01}きっ{keep:01}と、{speed:02}{tick}{speed:7F}獲物を{keep:01}待っているのだろ{keep:01}う。{speed:05}{tick}{speed:7F}{nl}{spacing:00}気づかずに{keep:01}通っていたら{speed:03}{tick}{speed:7F}今ごろ餌食に{keep:01}なって{spacing:01}{nl}いた{keep:01}な。{wait}		217
+D0_B.DAT_002C41	render	000226		石を投げる		10
+D0_B.DAT_002C4F	render	00023D		戦う		4
+D0_B.DAT_002C57	render	00024D		引き返す		8
+D0_B.DAT_002C63	render	000296		{spacing:00}僕{keep:01}は、{speed:02}{tick}{speed:7F}石を取り出す{keep:01}と、{speed:03}{tick}{speed:7F}狙いを定めて思い切り{spacing:01}{nl}スライムに投げつけ{keep:01}た。{page}{spacing:00}命中{keep:01}だ！{speed:05}{tick}{speed:7F}　石が当たると{speed:02}{tick}{speed:7F}スライムは不規則に{spacing:01}{nl}動{keep:01}き、{speed:04}{tick}{speed:7F}そのまま地面に落ち{keep:01}た。{page}今{keep:01}だ！{speed:05}{tick}{speed:7F}　僕はスライムに飛びか{keep:01}かっ{keep:01}た。{wait}		265
+D0_B.DAT_002D70	render	0002E5		{spacing:00}スライムを倒さないことに{keep:01}は、{speed:03}{tick}{speed:7F}先に進めな{keep:01}い。{speed:05}{tick}{speed:7F}{spacing:01}{nl}僕{keep:01}は、{speed:02}{tick}{speed:7F}スライムをうまく誘い出{keep:01}し、{speed:04}{tick}{speed:7F}１匹ずつ{nl}{spacing:00}天井から落として戦いに持ち込むことにし{keep:01}た。{spacing:01}{page}さ{keep:01}あ、{speed:04}{tick}{speed:7F}行く{keep:01}ぞ！{wait}		219
+D0_B.DAT_002E4F	render	000334		{spacing:00}僕{keep:01}は、{speed:03}{tick}{speed:7F}あまりの気味悪さと悪臭に{speed:02}{tick}{speed:7F}その場から{spacing:01}{nl}離れることにし{keep:01}た。{page}{spacing:00}戦うと{keep:01}いって{keep:01}も、{speed:04}{tick}{speed:7F}あれだけの数を相手にする{spacing:01}{nl}のは今は避けた{keep:01}い。{speed:05}{tick}{speed:7F}{nl}ほかにも道はあるはず{keep:01}だ。{page}{spacing:00}僕{keep:01}は、{speed:03}{tick}{speed:7F}引き返しほかの道を進むことにし{keep:01}た。{spacing:01}{wait}		274
+D0_B.DAT_002F65	render	0003E4		僕{keep:01}は、{speed:02}{tick}{speed:7F}左右の壁に注意しながら歩い{keep:01}た。{page}{spacing:00}何が出てくるかわからないか{keep:01}ら、{speed:03}{tick}{speed:7F}気をつけて{spacing:01}{nl}行かないと{keep:01}な。{wait}		130
+D0_B.DAT_002FEB	render	00043A		僕{keep:01}は、{speed:03}{tick}{speed:7F}足もとに気をつけながら{speed:02}{tick}{speed:7F}{keep:01}ゆっくりと{nl}{keep:01}進ん{keep:01}だ。{page}{spacing:00}ただでさえ滑りそうな岩肌{keep:01}を、{speed:03}{tick}{speed:7F}さらに注意深く{spacing:01}{nl}１歩ずつ踏みしめ{keep:01}た。{wait}		164
+D0_B.DAT_003093	render	000461		何がいるかわからないから{keep:01}な。{speed:05}{tick}{speed:7F}{nl}言い知れぬ恐怖が全身を包みこ{keep:01}む。{page}よ{keep:01}し、{speed:04}{tick}{speed:7F}一気に駆け抜けてしま{keep:02}えっ！{speed:05}{tick}{speed:7F}{nl}{keep:01}が、{speed:03}{tick}{speed:7F}しかし…{speed:04}{tick}{speed:7F}僕の判断は甘すぎ{keep:01}た。{wait}		190
+D0_B.DAT_003155	render	0004C5		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}痛{keep:03}てっ！」{dedent}{wait}		44
+D0_B.DAT_003185	render	0004FD		足を滑ら{keep:01}せ、{speed:03}{tick}{speed:7F}思い切り尻もちを着い{keep:01}た。{page}ただでさえ滑るの{keep:01}に、{speed:03}{tick}{speed:7F}{keep:01}走ったりしたら余計{nl}バ{keep:01}ランスを崩{keep:01}す。{speed:05}{tick}{speed:7F}{nl}転ぶのは当然だよ{keep:01}な。{wait}		163
+D0_B.DAT_00322C	render	000525		{font:FF}５{font:7F}のダ{keep:01}メージを受けた		29
+D0_B.DAT_003253	render	000590		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}う{keep:03}わっ！」{dedent}{wait}		44
+D0_B.DAT_003283	render	0005B6		突{keep:01}然、{speed:03}{tick}{speed:7F}僕の顔に何かが覆い被{keep:01}さっ{keep:01}た。{speed:05}{tick}{speed:7F}{nl}スライム{keep:01}だ！{wait}		78
+D0_B.DAT_0032D5	render	0005C1		{spacing:00}もがきながら見る{keep:01}と、{speed:04}{tick}{speed:7F}天井には無数のスライム{spacing:01}{nl}がうごめいてい{keep:01}た。{page}だめ{keep:01}だ、{speed:03}{tick}{speed:7F}逃げられな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}戦うしかな{keep:01}い！{wait}		149
+D0_B.DAT_00336E	render	0006B3		…{keep:02}ふぅ、{speed:03}{tick}{speed:7F}危な{keep:01}かった{keep:02}なぁ。{speed:05}{tick}{speed:7F}{nl}で{keep:01}も、{speed:02}{tick}{speed:7F}何とか勝つことができ{keep:01}た。{page}敵の残がいが辺りに飛び{keep:01}散ってい{keep:01}る。{speed:05}{tick}{speed:7F}{nl}ものすごい臭気で鼻が曲がりそう{keep:01}だ。{wait}		186
+D0_B.DAT_00342C	render	0006D9		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:02}や？」{dedent}{wait}		42
+D0_B.DAT_00345A	render	0006FF		僕{keep:01}は、{speed:03}{tick}{speed:7F}スライムの残がいの中に{speed:02}{tick}{speed:7F}キラリと光る{nl}小さな物体を見つけ{keep:01}た。{page}{spacing:00}恐る恐る手を伸ばしてみる{keep:01}と、{speed:03}{tick}{speed:7F}それは３本の{spacing:01}{nl}小さな鍵{keep:01}だっ{keep:01}た。{page}{spacing:00}それぞれの鍵には{speed:02}{tick}{speed:7F}太陽と月と星の絵が刻まれ{spacing:01}{nl}てい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}僕はその鍵を{keep:01}持っていくことにし{keep:01}た。{wait}		290
+D0_B.DAT_003580	render	000727		{color:06}{pair}「{indent}３本の{keep:01}鍵」{dedent}{color:7F}を{keep:01}拾った		38
+D0_B.DAT_0035B0	render	00082E		辺りに異臭が立ち込め{keep:01}た。{speed:05}{tick}{speed:7F}{nl}ま{keep:01}た、{speed:03}{tick}{speed:7F}あの場所に{keep:01}やってきてし{keep:01}まっ{keep:01}た。{page}僕{keep:01}は、{speed:02}{tick}{speed:7F}迷わず天井を見{keep:01}た。{speed:05}{tick}{speed:7F}天井に{keep:01}は、{speed:03}{tick}{speed:7F}獲物を{nl}待ち構えるスライムの群{keep:01}れ。{page}さ{keep:01}あ、{speed:04}{tick}{speed:7F}今度こそ{keep:01}戦ってやる{keep:01}か。{wait}		248
+D0_B.DAT_0036AC	render	00088C		石を投げる		10
+D0_B.DAT_0036BA	render	0008A3		戦う		4
+D0_B.DAT_0036C2	render	0008B3		引き返す		8
+D0_B.DAT_0036CE	render	000BAF		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ウネウネしてるから数はよくわからない{nl}けど{keep:01}…、{speed:05}{tick}{speed:7F}まだ結構{keep:01}残ってる{keep:01}な」{dedent}{wait}		114
+D0_B.DAT_003744	render	000BBC		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}われながらいい調子{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}このまま全部{keep:01}やっつける{keep:02}ぞ！」{dedent}{wait}		100
+D0_B.DAT_0037AC	render	000BC9		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}半分は倒したみたい{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}ふう{keep:01}…、{speed:04}{tick}{speed:7F}{keep:01}なんとかなりそうだ{keep:01}な」{dedent}{wait}		113
+D0_B.DAT_003821	render	000BD6		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}最後の１匹{keep:01}だ。{speed:05}{tick}{speed:7F}よう{keep:01}し、{speed:04}{tick}{speed:7F}いく{keep:02}ぞ！」{dedent}{wait}		88
+D0_B.DAT_0038DD	render	00181B		画像選択エ{keep:01}ラー{pause}		19
+D0_B.DAT_0038F4	render	00191B		画像選択エ{keep:01}ラー{pause}		19
+D0_B.DAT_00390B	render	00255E		{keep:01}セーブします{keep:01}か？		22
+D0_B.DAT_003925	render	002592		する		4
+D0_B.DAT_00392D	render	0025A2		しない		6

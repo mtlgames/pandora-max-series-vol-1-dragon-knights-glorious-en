@@ -1,0 +1,22 @@
+id	kind	refs	dup	jp	en	bytes
+BATTLE.BIN_011038	commands			{clear}{spacing:01}{speed:00}{xy16:20000000}攻撃{xy16:5C000000}特技{xy16:98000000}防御{xy16:D4000000}道具{xy16:10010000}逃走		58
+BATTLE.BIN_01107C	result			{speed:00}戦闘に勝利した！！{nl}{decimal:05}の経験値と{nl}{decimal:05}ゴールドを手に入れた{page}		63
+BATTLE.BIN_0110BC	result			{speed:00}戦闘に勝利した！！{nl}{decimal:05}の経験値を手に入れた{page}		48
+BATTLE.BIN_0110ED	result			{string}を{number:01}こ手に入れた{page}		21
+BATTLE.BIN_011103	result			{given:00}は、レベルアップ！！{nl}ＨＰとＴＰが回復した{page}		47
+BATTLE.BIN_011133	result			・・・全滅した・・・		20
+BATTLE.BIN_011148	result			・・・敗走した・・・		20
+BATTLE.BIN_01115D	result			・・・力尽きた・・・		20
+BATTLE.BIN_011172	result			{string}をおぼえた{page}		14
+BATTLE.BIN_01134C	battle			{given:00}：{nl}「やった！　勝てたぞ。{nl}戦えることが判っただけでも心強いな」{wait}		69
+BATTLE.BIN_011392	battle			{given:00}：{nl}「石と技をうまく使えばなんとか戦えそうだな」{wait}		53
+BATTLE.BIN_0113C8	battle			{given:00}：{nl}「な…、なんとか勝てた。{nl}でも…技だけじゃ、やっぱり心細いや。{nl}何か武器になるものでもあればいいけど…」{wait}		113
+BATTLE.BIN_01143A	battle			{given:00}：{nl}「一体どう戦えば…。そうだ！{nl}さっき拾った{color:03}石{color:07}を投げつけてみよう。{nl}{color:03}道具{color:06}コマンドから{color:03}石{color:06}を選ぶ{color:07}んだ」{wait}		126
+BATTLE.BIN_0114B9	battle			{given:00}：{nl}「いけない、間違えたみたいだ。{nl}{color:03}道具{color:06}コマンドから{color:03}石{color:06}を選ぶ{color:07}んだ」{wait}		86
+BATTLE.BIN_011510	battle			{given:00}：{nl}「さっきのように{color:03}石{color:07}を投げつけよう。{nl}{color:03}道具{color:06}コマンドから{color:03}石{color:06}を選ぶ{color:07}んだ」{wait}		96
+BATTLE.BIN_011571	battle			{given:00}：{nl}「くっ、強い！　…よし、技を試してみるか。{nl}でもこの技は{color:03}突き{color:07}の後にしか出せない。{nl}まず{color:03}攻撃{color:06}コマンドから{color:03}突き{color:06}を選ぶ{color:07}んだ」{wait}		148
+BATTLE.BIN_011606	battle			{given:00}：{nl}「いけない、間違えたみたいだ。{nl}{color:03}攻撃{color:06}コマンドから{color:03}突き{color:06}を選ぶ{color:07}んだ」{wait}		88
+BATTLE.BIN_01165F	battle			{given:00}：{nl}「今だ。特技{color:03}エッジスタッブ{color:07}を使うんだ!!{nl}{color:03}特技{color:06}コマンドから{color:03}エッジスタッブ{color:06}を選んで…{color:07}」{wait}		112
+BATTLE.BIN_0116D0	battle			{given:00}：{nl}「いけない、間違えたみたいだ。{nl}{color:03}特技{color:06}コマンドから{color:03}エッジスタッブ{color:06}を選ぶ{color:07}んだ」{wait}		98
+BATTLE.BIN_011733	battle			{given:00}：{nl}「いちかばちか、あの技を試すしかない！{nl}でもあの技は{color:03}突き{color:07}の後にしか出せない。{nl}まず{color:03}攻撃{color:06}コマンドから{color:03}突き{color:06}を選ぶ{color:07}んだ」{wait}		144
+BATTLE.BIN_0117C4	battle			{given:00}：{nl}「くっ…まだ倒れないのか！{nl}もう一度、同じ手順で技を試すしかない！{nl}{color:03}攻撃{color:06}コマンドから{color:03}突き{color:06}を選ぶ{color:07}んだ」{wait}		124

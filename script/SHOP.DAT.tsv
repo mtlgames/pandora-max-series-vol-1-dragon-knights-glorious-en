@@ -1,0 +1,8 @@
+id	kind	refs	dup	jp	en	bytes
+SHOP.DAT_0026B9	render	00112B		画像選択エ{keep:01}ラー{pause}		19
+SHOP.DAT_0026D0	render	00122B		画像選択エ{keep:01}ラー{pause}		19
+SHOP.DAT_0026E7	render	001E6C		{keep:01}セーブします{keep:01}か？		22
+SHOP.DAT_002701	render	001EA0		する		4
+SHOP.DAT_002709	render	001EB0		しない		6
+SHOP.DAT_00271F	render	00244C		{speed:00}買えるものがなにもない・・・{wait}		33
+SHOP.DAT_002744	render	00245E		{speed:00}売れるものがなにもない・・・{wait}		33

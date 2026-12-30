@@ -1,0 +1,14 @@
+id	kind	refs	dup	jp	en	bytes
+MF002.DAT_00312C	render	0001B4		地面をよく見る{keep:01}と、{speed:03}{tick}{speed:7F}石ころがたく{keep:01}さん落ちて{nl}い{keep:01}る。{speed:05}{tick}{speed:7F}石ころで{keep:01}も、ないよりはまし{keep:01}だ。{page}		111
+MF002.DAT_00319F	render	000232		僕{keep:01}は、{speed:03}{tick}{speed:7F}持てるだけの石ころを{keep:01}拾っ{keep:01}た。{wait}		53
+MF002.DAT_0031D8	render	00026E		{color:06}{pair}「{indent}{decimal:22}個の{keep:01}石」{dedent}{color:7F}を{keep:01}拾った		39
+MF002.DAT_003209	render	000299		だけ{keep:01}ど、これだけ{keep:01}持っていれば十分{keep:01}か。{speed:05}{tick}{speed:7F}{nl}無く{keep:01}なったらまた来よ{keep:01}う。{wait}		87
+MF002.DAT_003264	render	000300		ここ{keep:01}に、{speed:02}{tick}{speed:7F}石ころが落ちてい{keep:01}る。{speed:05}{tick}{speed:7F}{nl}		52
+MF002.DAT_00329C	render	00037E		僕{keep:01}は、{speed:03}{tick}{speed:7F}持てるだけの石ころを{keep:01}拾っ{keep:01}た。{wait}		53
+MF002.DAT_0032D5	render	0003BA		{color:06}{pair}「{indent}{decimal:22}個の{keep:01}石」{dedent}{color:7F}を{keep:01}拾った		39
+MF002.DAT_003306	render	0003E5		だけ{keep:01}ど、これだけ{keep:01}持っていれば十分{keep:01}か。{speed:05}{tick}{speed:7F}{nl}無く{keep:01}なったらまた来よ{keep:01}う。{wait}		87
+MF002.DAT_0033C1	render	0013BC		画像選択エ{keep:01}ラー{pause}		19
+MF002.DAT_0033D8	render	0014BC		画像選択エ{keep:01}ラー{pause}		19
+MF002.DAT_0033EF	render	0020FF		{keep:01}セーブします{keep:01}か？		22
+MF002.DAT_003409	render	002133		する		4
+MF002.DAT_003411	render	002143		しない		6

@@ -1,0 +1,17 @@
+id	kind	refs	dup	jp	en	bytes
+D0_A.DAT_002080	render	0000E8		地面をよく見る{keep:01}と、{speed:03}{tick}{speed:7F}石ころがたく{keep:01}さん落ちて{nl}い{keep:01}る。{speed:05}{tick}{speed:7F}石ころで{keep:01}も、ないよりはまし{keep:01}だ。{page}何も武器がないのは心細い{keep:01}もん{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}石ころで{keep:01}も、{speed:03}{tick}{speed:7F}投げつければ少しは役に立つ{nl}だろ{keep:01}う。{page}		223
+D0_A.DAT_002163	render	000166		僕{keep:01}は、{speed:03}{tick}{speed:7F}持てるだけの石ころを{keep:01}拾っ{keep:01}た。{wait}		53
+D0_A.DAT_00219C	render	0001A2		{color:06}{pair}「{indent}{number:02}個の{keep:01}石」{dedent}{color:7F}を{keep:01}拾った		39
+D0_A.DAT_0021CD	render	0001CD		だけ{keep:01}ど、これだけ{keep:01}持っていれば十分{keep:01}か。{speed:05}{tick}{speed:7F}{nl}無く{keep:01}なったらまた来よ{keep:01}う。{wait}そうそ{keep:01}う、{speed:04}{tick}{speed:7F}{color:02}△{color:07}ボ{keep:01}タンでウ{keep:01}インドウを開け{keep:01}る{nl}ん{keep:01}だっ{keep:01}た。{speed:05}{tick}{speed:7F}新しいアイテムを手に入れた{keep:01}ら、{nl}開いてみることにしよ{keep:01}う。{pause}{pair}「{indent}アイテ{keep:01}ム」{dedent}を{nl}選ぶ{keep:01}と、{speed:04}{tick}{speed:7F}{keep:01}持っているアイテムの使い方{keep:01}や、{speed:03}{tick}{speed:7F}{nl}説明文が見られ{keep:01}るん{keep:01}だ。{speed:05}{tick}{speed:7F}武器や防具{keep:01}は、{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}装{keep:01}備」{dedent}で身につけることができる{keep:01}な。{page}{keep:01}なんだかわからないアイテム{keep:01}は、{speed:04}{tick}{speed:7F}とり{nl}あえずウ{keep:01}インドウを開いて確かめてみる{nl}ことにしよ{keep:01}う。{wait}		554
+D0_A.DAT_0023FB	render	00030A		ここに{keep:01}は、{speed:02}{tick}{speed:7F}石ころが落ちて{keep:01}るんだよ{keep:01}な。{speed:05}{tick}{speed:7F}{nl}		63
+D0_A.DAT_00243E	render	000388		僕{keep:01}は、{speed:03}{tick}{speed:7F}持てるだけの石ころを{keep:01}拾っ{keep:01}た。{wait}		53
+D0_A.DAT_002477	render	0003C4		{color:06}{pair}「{indent}{number:02}個の{keep:01}石」{dedent}{color:7F}を{keep:01}拾った		39
+D0_A.DAT_0024A8	render	0003EF		だけ{keep:01}ど、これだけ{keep:01}持っていれば十分{keep:01}か。{speed:05}{tick}{speed:7F}{nl}無く{keep:01}なったらまた来よ{keep:01}う。{wait}		87
+D0_A.DAT_002503	render	0004A8		剣		2
+D0_A.DAT_002509	render	0004B5		鎧		2
+D0_A.DAT_00250F	render	0004C2		金貨		4
+D0_A.DAT_002577	render	001107		画像選択エ{keep:01}ラー{pause}		19
+D0_A.DAT_00258E	render	001207		画像選択エ{keep:01}ラー{pause}		19
+D0_A.DAT_0025A5	render	001E4A		{keep:01}セーブします{keep:01}か？		22
+D0_A.DAT_0025BF	render	001E7E		する		4
+D0_A.DAT_0025C7	render	001E8E		しない		6

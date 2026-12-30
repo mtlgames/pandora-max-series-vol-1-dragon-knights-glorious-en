@@ -1,0 +1,17 @@
+id	kind	refs	dup	jp	en	bytes
+HARUKI_2.WDT_00411C	render	000F86		画像選択エ{keep:01}ラー{pause}		19
+HARUKI_2.WDT_004133	render	001086		画像選択エ{keep:01}ラー{pause}		19
+HARUKI_2.WDT_00414A	render	001CC9		{keep:01}セーブします{keep:01}か？		22
+HARUKI_2.WDT_004164	render	001CFD		する		4
+HARUKI_2.WDT_00416C	render	001D0D		しない		6
+HARUKI_2.WDT_004182	render	001E07		{speed:00}サラ{keep:01}シュ{keep:01}タン城		23
+HARUKI_2.WDT_00419D	render	001F15		{speed:00}カ{keep:01}ノン園御屋敷街		22
+HARUKI_2.WDT_0041B7	render	002024		{speed:00}{keep:01}デュ{keep:01}ポン大公園		23
+HARUKI_2.WDT_0041D2	render	002134		{speed:00}{keep:01}ディルコ商店街		20
+HARUKI_2.WDT_0041EA	render	002246		{speed:00}第一兵舎		11
+HARUKI_2.WDT_0041F9	render	002358		{speed:00}第二兵舎		11
+HARUKI_2.WDT_004208	render	00246A		{speed:00}ドラ{keep:01}ゴンナイツ宿舎		24
+HARUKI_2.WDT_004224	render	00257D		{speed:00}{keep:01}ザー{keep:01}レン住宅街		23
+HARUKI_2.WDT_00423F	render	002693		{speed:00}{keep:01}ロンゴ海商店街		20
+HARUKI_2.WDT_004257	render	0027A7		{speed:00}アルル商店街		15
+HARUKI_2.WDT_00426A	render	0028BC		{speed:00}ハルキリアス港		17

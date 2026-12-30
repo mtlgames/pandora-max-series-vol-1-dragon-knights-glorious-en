@@ -1,0 +1,7 @@
+id	kind	refs	dup	jp	en	bytes
+MF051.DAT_002BF8	render	00013E		さ{keep:01}あ、もう後には戻れないぞ{wait}		31
+MF051.DAT_002C7B	render	000ED4		画像選択エ{keep:01}ラー{pause}		19
+MF051.DAT_002C92	render	000FD4		画像選択エ{keep:01}ラー{pause}		19
+MF051.DAT_002CA9	render	001C17		{keep:01}セーブします{keep:01}か？		22
+MF051.DAT_002CC3	render	001C4B		する		4
+MF051.DAT_002CCB	render	001C5B		しない		6

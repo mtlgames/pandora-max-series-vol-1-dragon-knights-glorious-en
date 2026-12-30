@@ -1,0 +1,68 @@
+id	kind	refs	dup	jp	en	bytes
+ARBEIT.DAT_00412B	render	000479		{color:04}○{color:7F}		8
+ARBEIT.DAT_004137	render	00049B		{color:01}×{color:7F}		8
+ARBEIT.DAT_004143	render	0004BD		{color:02}△{color:7F}		8
+ARBEIT.DAT_00414F	render	0004E1		{color:05}□{color:7F}		8
+ARBEIT.DAT_00415B	render	000502		{color:06}上{color:7F}		8
+ARBEIT.DAT_004167	render	000532		{color:06}下{color:7F}		8
+ARBEIT.DAT_004173	render	000562		{color:06}右{color:7F}		8
+ARBEIT.DAT_00417F	render	000593		{color:06}左{color:7F}		8
+ARBEIT.DAT_00418B	render	0006BF		{color:04}○{color:7F}		8
+ARBEIT.DAT_004197	render	0006F9		{color:01}×{color:7F}		8
+ARBEIT.DAT_0041A3	render	000733		{color:02}△{color:7F}		8
+ARBEIT.DAT_0041AF	render	00076F		{color:05}□{color:7F}		8
+ARBEIT.DAT_0041BB	render	0007A8		{color:06}上{color:7F}		8
+ARBEIT.DAT_0041C7	render	0007E1		{color:06}下{color:7F}		8
+ARBEIT.DAT_0041D3	render	00081A		{color:06}右{color:7F}		8
+ARBEIT.DAT_0041DF	render	000854		{color:06}左{color:7F}		8
+ARBEIT.DAT_0041EB	render	000888		と		2
+ARBEIT.DAT_0041F1	render	0008AD		を連{keep:01}打！		11
+ARBEIT.DAT_004200	render	0008BF		を押{keep:01}せ！		11
+ARBEIT.DAT_004221	render	000C5F		{speed:7F}{clear}{color:06}ＡＬＬ　ＣＬＥＡＲ{color:7F}{wait}		31
+ARBEIT.DAT_00424A	render	000CFF		{speed:7F}{clear}ＴＩＭＥ　ＯＶＥＲ{nl}{color:06}成功数　{number:02}回{color:7F}{wait}		46
+ARBEIT.DAT_004282	render	000DA1		{speed:7F}{clear}{keep:01}ブッ{keep:02}ブー!!　違いま{keep:01}す。{speed:03}{tick}{tick}{speed:00}{nl}{color:06}成功数　{number:02}回{color:7F}{wait}		69
+ARBEIT.DAT_0042CB	render	000ED2		{clear}{speed:00}{xy16:00000000}{decimal:22}：{zero:02}：{zero:01}{font:FF}０{font:7F}		32
+ARBEIT.DAT_0042EF	render	000F18		{clear}{speed:00}{xy16:00000000}{decimal:22}：{zero:02}：{zero:02}		24
+ARBEIT.DAT_004312	render	0010D9		{color:04}○{color:7F}		8
+ARBEIT.DAT_00431E	render	0010FB		{color:01}×{color:7F}		8
+ARBEIT.DAT_00432A	render	00111D		{color:02}△{color:7F}		8
+ARBEIT.DAT_004336	render	001141		{color:05}□{color:7F}		8
+ARBEIT.DAT_004342	render	001162		{color:06}上{color:7F}		8
+ARBEIT.DAT_00434E	render	001183		{color:06}下{color:7F}		8
+ARBEIT.DAT_00435A	render	0011A4		{color:06}右{color:7F}		8
+ARBEIT.DAT_004366	render	0011C6		{color:06}左{color:7F}		8
+ARBEIT.DAT_004372	render	0011E8		{color:03}RR{color:7F}		8
+ARBEIT.DAT_00437E	render	00120A		{color:03}LL{color:7F}		8
+ARBEIT.DAT_00438A	render	001251		{nl}の順番に正確に押{keep:01}せ！{nl}{speed:00}ＧＥＴ　ＲＥＡＤＹ		48
+ARBEIT.DAT_0043BE	render	001262		　・		4
+ARBEIT.DAT_0043C6	render	001273		　・		4
+ARBEIT.DAT_0043CE	render	001284		　・		4
+ARBEIT.DAT_0043D6	render	001295		　Ｇ{keep:01}Ｏ！{speed:7F}		14
+ARBEIT.DAT_0043F4	render	00146E		{speed:7F}{clear}時間だ{keep:01}よ！{wait}		20
+ARBEIT.DAT_00440C	render	0014E6		{speed:7F}{clear}{color:06}正解数　{number:02}回{color:7F}{wait}		26
+ARBEIT.DAT_004436	render	00160E		{speed:7F}{clear}{keep:01}ブッ{keep:02}ブー!!　違いま{keep:01}す。{wait}		38
+ARBEIT.DAT_004460	render	001686		{speed:7F}{clear}{color:06}正解数　{number:02}回{color:7F}{wait}		26
+ARBEIT.DAT_00448A	render	0018C5		{speed:7F}{clear}{color:06}ＣＬＥＡＲ{color:7F}{wait}		23
+ARBEIT.DAT_0044A5	render	00195C		{speed:7F}{clear}{color:06}正解数　{number:02}回{color:7F}{wait}		26
+ARBEIT.DAT_0044C3	render	0019B3		{speed:7F}{clear}{color:06}ＩＴ　ＩＳ　ＴＥＲＲＩＦＩＣ{color:7F}{wait}		41
+ARBEIT.DAT_00450A	render	00222A		{speed:00}０		5
+ARBEIT.DAT_004513	render	00223C		{speed:00}１		5
+ARBEIT.DAT_00451C	render	00224E		{speed:00}２		5
+ARBEIT.DAT_004525	render	002260		{speed:00}３		5
+ARBEIT.DAT_00452E	render	002272		{speed:00}４		5
+ARBEIT.DAT_004537	render	002284		{speed:00}５		5
+ARBEIT.DAT_004540	render	002296		{speed:00}６		5
+ARBEIT.DAT_004549	render	0022A8		{speed:00}７		5
+ARBEIT.DAT_004552	render	0022BA		{speed:00}８		5
+ARBEIT.DAT_00455B	render	0022CC		{speed:00}９		5
+ARBEIT.DAT_004564	render	0022DE		{speed:00}Ａ		5
+ARBEIT.DAT_00456D	render	0022F0		{speed:00}Ｂ		5
+ARBEIT.DAT_004576	render	002302		{speed:00}Ｃ		5
+ARBEIT.DAT_00457F	render	002314		{speed:00}Ｄ		5
+ARBEIT.DAT_004588	render	002326		{speed:00}Ｅ		5
+ARBEIT.DAT_004591	render	002338		{speed:00}Ｆ		5
+ARBEIT.DAT_0045FA	render	002F84		画像選択エ{keep:01}ラー{pause}		19
+ARBEIT.DAT_004611	render	003084		画像選択エ{keep:01}ラー{pause}		19
+ARBEIT.DAT_004628	render	003CC7		{keep:01}セーブします{keep:01}か？		22
+ARBEIT.DAT_004642	render	003CFB		する		4
+ARBEIT.DAT_00464A	render	003D0B		しない		6

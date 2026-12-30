@@ -79,12 +79,13 @@ local function init_dummy_args()
   for i = 0, 15 do w32(SCRATCH_ARGS + i * 4, SCRATCH_DUMMY) end
 end
 
-local function make_payload(raw)
-  -- Strip trailing 01 06 / 01 05 / 01 09 then append 01 06 so window always stays open at end-wait (0x84)
-  local body = raw
-  if #body > 16300 then body = body:sub(1, 16300) end
+local payload_end = 0
+local function write_payload(body)
+  assert(#body <= 16300, "viewer string exceeds scratch space")
   -- Prepend 01 08 (clear box), default color/font, instant speed; end with 01 06 (hold box open) + NUL
-  return "\x01\x08\x02\x0C\x7F\x02\x0D\x7F\x02\x0E\x00" .. body .. "\x01\x06\x00"
+  local payload = "\x01\x08\x02\x0C\x7F\x02\x0D\x7F\x02\x0E\x00" .. body .. "\x01\x06"
+  payload_end = SCRATCH_STR + #payload
+  wstr(SCRATCH_STR, payload .. "\x00")
 end
 
 local warped = false
@@ -96,7 +97,7 @@ local page_guard = 0
 
 local function load_item(i)
   local it = items[i]
-  wstr(SCRATCH_STR, make_payload(it.data))
+  write_payload(it.data)
   init_dummy_args()
   w32(win_ptr + 0x0C, SCRATCH_STR)
   w32(win_ptr + 0x10, SCRATCH_STR)
@@ -137,7 +138,7 @@ L.on_exec(ADDR_TEXT_SET, function()
       win_ptr = r.a0
       idx = 1
       local it = items[1]
-      wstr(SCRATCH_STR, make_payload(it.data))
+      write_payload(it.data)
       init_dummy_args()
       r.a1 = SCRATCH_STR
       r.a2 = SCRATCH_ARGS
@@ -181,8 +182,9 @@ L.on_frame(function(n)
   local cur_ptr = u32(win_ptr + 0x10)
   -- Check if genuine text remains before the trailing 01 06 00 sentinel
   local rem_len = 0
-  if cur_ptr >= SCRATCH_STR and cur_ptr < (SCRATCH_STR + 16380) then
-    while peek(cur_ptr + rem_len) ~= 0 and rem_len < 16380 do rem_len = rem_len + 1 end
+  if cur_ptr >= SCRATCH_STR and cur_ptr < payload_end then
+    -- Commands such as 02 1B 00 contain NULs. The queue gives us the exact length.
+    rem_len = payload_end - cur_ptr
   end
   local is_trailing_wait = (rem_len == 2 and peek(cur_ptr) == 1 and peek(cur_ptr + 1) == 6)
   if (st == 0x83 or st == 0x82 or st == 0x84) and rem_len > 0 and not is_trailing_wait and page_guard < 16 then
@@ -192,6 +194,7 @@ L.on_frame(function(n)
       local rem = {}
       for k = 0, rem_len - 1 do rem[#rem + 1] = string.char(peek(cur_ptr + k)) end
       wstr(SCRATCH_STR, "\x01\x08\x02\x0E\x00" .. table.concat(rem) .. "\x00")
+      payload_end = SCRATCH_STR + 5 + rem_len
       w32(win_ptr + 0x0C, SCRATCH_STR)
       w32(win_ptr + 0x10, SCRATCH_STR)
     end

@@ -1,0 +1,13 @@
+id	kind	refs	dup	jp	en	bytes
+RUB_Y.DAT_004E8F	render	000168		ＰＡＮＤＯＲＡＢＯＸ　ＰＲＥＳＥＮＴＳ		38
+RUB_Y.DAT_004EDA	render	000246		{keep:01}キャラク{keep:01}ターデザ{keep:01}イン　珠梨やすゆき		43
+RUB_Y.DAT_004F2A	render	00068E		オレ…勇者になるよ{keep:01}…。		25
+RUB_Y.DAT_004F4D	render	000869		{speed:01}アルフ{keep:01}レッド{nl}{pair}「{indent}勇者になるために必要なもの{keep:01}…。{nl}それは{big}{keep:01}美{small}！{nl}俺こそ{keep:01}が、勇者にふさわし{keep:02}い！」{dedent}		118
+RUB_Y.DAT_004FC7	render	000928		{speed:01}村長{nl}{pair}「{indent}う{keep:01}む。勇者だらけのこの{keep:01}カーレイルで{nl}{keep:01}ナン{keep:01}バー１の勇者になるために{keep:01}も、{nl}究極の美をお前に伝授す{keep:01}る。それは{keep:01}…」{dedent}		144
+RUB_Y.DAT_005076	render	000E1E		{keep:01}こ、これしきで		17
+RUB_Y.DAT_005095	render	000E34		めげるものか…		14
+RUB_Y.DAT_0050B1	render	000E4A		……オレは……		14
+RUB_Y.DAT_0050CD	render	000E60		勇者に{keep:01}なって…		17
+RUB_Y.DAT_0050E8	render	001358		{speed:01}イ{keep:01}リー{keep:01}シャ{nl}{pair}「{indent}{big}アル～～～～～～～～～{keep:01}～!!{small}」{dedent}		64
+RUB_Y.DAT_005192	render	00393E		画像選択エ{keep:01}ラー{pause}		19
+RUB_Y.DAT_0051A9	render	003A3E		画像選択エ{keep:01}ラー{pause}		19
