@@ -18,5 +18,11 @@
   2. **Re-encode only altered macroblocks / full re-encode** (requires owner ruling in `docs/decisions.md` if carry
      exceeds 16 MB).
   3. **Leave the Omake *Risutora no Asa* trailer video Japanese** (requires owner ruling in `docs/decisions.md`).
-- Runtime subtitle overlay is strongly preferred as the default engineering path (keeps patch tiny and passes
-  `patchaudit.py` cleanly).
+- **Chosen (D11): option 1, the runtime overlay.** The English is ready in `tbl/risutora_subs.tsv`: 26 cues, first and
+  last frame (0-based), JP, English with `|` line breaks, and where the wording comes from. Frame numbers were read off the
+  decoded movie. Phase 7 builds the hook. The burnt-in Japanese stays visible under it, so give the English a solid
+  backing.
+- The same trailer also exists as an in-engine version: `DKGD.BIN` cards (`gfx/risutora.tsv`) plus captions
+  `DKGD_O.BIN_000604` to `_0008C0`. Movie names in the unpacked EXE are lower case (`Pandora.str` at 0x40, `risutora.str`
+  at 0x11C). **Not checked:** which version the Trailers menu plays. If it is the in-engine one and nothing opens
+  `risutora.str`, no overlay is needed. Check that first.

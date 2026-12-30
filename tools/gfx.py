@@ -17,6 +17,7 @@ gfx/GROUP.tsv columns: image, jp, en, rects, font, size, fill, line, align, note
   align  left, center, right
 A row with `keep` in note stays Japanese or was already English; say why there.
 """
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from struct import unpack_from
 import sys
@@ -310,7 +311,14 @@ def main(argv):
     groups = argv[1:] or sorted(p.stem for p in (ROOT / "gfx").glob("*.tsv"))
     if not groups:
         sys.exit("no gfx/*.tsv")
-    failed = 0
+    if argv[0] == "check":
+        failed = 0
+        with ProcessPoolExecutor(4) as pool:
+            for group, bad in zip(groups, pool.map(check, groups)):
+                failed += len(bad)
+                print(f"{group}: " + ("OK" if not bad else f"{len(bad)} problems"))
+                print("".join(f"  {b}\n" for b in bad), end="")
+        return 1 if failed else 0
     for group in groups:
         if argv[0] == "export":
             print(group, sum(original(row["image"]).width > 0 for row in rows(group)), "originals in", JP)
@@ -319,14 +327,9 @@ def main(argv):
             for row in rows(group):
                 if row["font"] and not row["note"].startswith("keep"):
                     draw(row).save(OUT / group / png(row["image"]))
-        elif argv[0] == "sheet":
-            sheet(group)
         else:
-            bad = check(group)
-            failed += len(bad)
-            print(f"{group}: " + ("OK" if not bad else f"{len(bad)} problems"))
-            print("".join(f"  {b}\n" for b in bad), end="")
-    return 1 if failed else 0
+            sheet(group)
+    return 0
 
 
 if __name__ == "__main__":

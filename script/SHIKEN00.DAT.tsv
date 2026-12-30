@@ -32,7 +32,7 @@ SHIKEN00.DAT_0035CF	render	000641		第１０問	Question 10	8
 SHIKEN00.DAT_0035DB	render	00064C		　王国護衛団が壊滅した後に{nl}誕生したの{keep:01}は？{nl}	Which organization was formed after the Royal Guard was destroyed?	47
 SHIKEN00.DAT_00360E	render	000669		カグ{keep:01}ランテス最強軍	Kaglantes Supreme Army	21
 SHIKEN00.DAT_003627	render	000679		サラ{keep:01}シュ{keep:01}タン兵団	Sarashtan Legion	22
-SHIKEN00.DAT_003641	render	000689		ドラ{keep:01}ゴンナイツ	A Dragon Knight	17
+SHIKEN00.DAT_003641	render	000689		ドラ{keep:01}ゴンナイツ	Dragon Knights	17
 SHIKEN00.DAT_003656	render	000699		勇者隊	Hero Corps	6
 SHIKEN00.DAT_003660	render	00073B		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_00366B	render	00074D		第１０問	Question 10	8
@@ -50,17 +50,17 @@ SHIKEN00.DAT_0037AD	render	0008A1		戦う誇り	Pride in fighting	8
 SHIKEN00.DAT_0037B9	render	0008B1		降伏する勇気	The courage to surrender	12
 SHIKEN00.DAT_0037C9	render	000953		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_0037D4	render	000965		第１０問	Question 10	8
-SHIKEN00.DAT_0037E0	render	000970		　ドラ{keep:01}ゴンナイツの主軸{keep:01}は？{nl}	What is the backbone of the Dragon Knights?	34
+SHIKEN00.DAT_0037E0	render	000970		　ドラ{keep:01}ゴンナイツの主軸{keep:01}は？{nl}	What is at the very heart of the Dragon Knights?	34
 SHIKEN00.DAT_003806	render	00098D		サラ{keep:01}シュ{keep:01}タン王	King Sarashtan	20
 SHIKEN00.DAT_00381E	render	00099D		ホルス・サラ{keep:01}シュ{keep:01}タン	Horus Sarashtan	26
 SHIKEN00.DAT_00383C	render	0009AD		３人の隊長	The 3 captains	10
 SHIKEN00.DAT_00384A	render	0009BD		ドラ{keep:01}ゴン	Dragons	11
 SHIKEN00.DAT_003859	render	000A5F		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003864	render	000A71		第１０問	Question 10	8
-SHIKEN00.DAT_003870	render	000A7C		　ドラ{keep:01}ゴンが唯一反応するのは{nl}{keep:01}どんなと{keep:01}き？{nl}	Under what circumstances alone will dragons respond?	53
+SHIKEN00.DAT_003870	render	000A7C		　ドラ{keep:01}ゴンが唯一反応するのは{nl}{keep:01}どんなと{keep:01}き？{nl}	When will dragons answer the call to battle?	53
 SHIKEN00.DAT_0038A9	render	000A99		防衛のとき	Only in defense	10
-SHIKEN00.DAT_0038B7	render	000AA9		報復攻撃のとき	Only when striking back	14
-SHIKEN00.DAT_0038C9	render	000AB9		侵略のとき	Only during an invasion	10
+SHIKEN00.DAT_0038B7	render	000AA9		報復攻撃のとき	Only in retaliation	14
+SHIKEN00.DAT_0038C9	render	000AB9		侵略のとき	Only when invading another country	10
 SHIKEN00.DAT_0038D7	render	000AC9		隊員の命令したとき	Only when a member gives an order	18
 SHIKEN00.DAT_0038ED	render	000B6B		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_0038F8	render	000B7D		第１０問	Question 10	8
@@ -74,7 +74,7 @@ SHIKEN00.DAT_003978	render	000C89		第１０問	Question 10	8
 SHIKEN00.DAT_003984	render	000C94		　空竜隊隊{keep:01}長、{nl}{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイの{nl}自慢は{keep:01}何？{nl}	What is Rubengartz Hathaway, captain of the Sky Dragon Corps, so proud of?	78
 SHIKEN00.DAT_0039D6	render	000CB1		カモシカのような脚	His legs, slender as a gazelle's	18
 SHIKEN00.DAT_0039EC	render	000CC1		美貌	His good looks	4
-SHIKEN00.DAT_0039F4	render	000CD1		金髪	His golden hair	4
+SHIKEN00.DAT_0039F4	render	000CD1		金髪	His golden locks	4
 SHIKEN00.DAT_0039FC	render	000CE1		たくましい体	His muscular body	12
 SHIKEN00.DAT_003A0C	render	000D83		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003A17	render	000D95		第１０問	Question 10	8
@@ -106,21 +106,21 @@ SHIKEN00.DAT_003C51	render	001101		４３名	43 members	6
 SHIKEN00.DAT_003C5B	render	001111		不明	Unknown	4
 SHIKEN00.DAT_003C63	render	0011B3		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003C6E	render	0011C5		第１０問	Question 10	8
-SHIKEN00.DAT_003C7A	render	0011D0		　地竜隊隊{keep:01}員、{nl}グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイアの{nl}{keep:01}モッ{keep:01}トーと{keep:01}は？{nl}	What is the motto of Glicken Backfire, member of the Earth Dragon Corps?	86
+SHIKEN00.DAT_003C7A	render	0011D0		　地竜隊隊{keep:01}員、{nl}グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイアの{nl}{keep:01}モッ{keep:01}トーと{keep:01}は？{nl}	What is the motto of Glicken Backfire, a member of the Earth Dragon Corps?	86
 SHIKEN00.DAT_003CD4	render	0011ED		{pair}『{indent}男は{keep:01}しゃべるより動{keep:01}け』{dedent}	'A man should act, not talk'	36
 SHIKEN00.DAT_003CFC	render	0011FD		{pair}『{indent}物事は結果がすべて{keep:01}だ』{dedent}	'Results are everything'	33
 SHIKEN00.DAT_003D21	render	00120D		{pair}『{indent}すべての人を愛そ{keep:01}う』{dedent}	'Love all people'	31
 SHIKEN00.DAT_003D44	render	00121D		{pair}『{indent}他人に優しく自分に厳し{keep:01}く』{dedent}	'Be kind to others, hard on yourself'	37
 SHIKEN00.DAT_003D6D	render	0012BF		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003D78	render	0012D1		第１０問	Question 10	8
-SHIKEN00.DAT_003D84	render	0012DC		　{keep:01}ルー{keep:01}ベンガルツの{nl}自慢の金髪は毎日何時間かけて{nl}手入れを施{keep:01}す？{nl}	How many hours every day are spent grooming the golden hair Rubengartz is so proud of?	75
+SHIKEN00.DAT_003D84	render	0012DC		　{keep:01}ルー{keep:01}ベンガルツの{nl}自慢の金髪は毎日何時間かけて{nl}手入れを施{keep:01}す？{nl}	How many hours a day does Rubengartz spend tending to his prized golden locks?	75
 SHIKEN00.DAT_003DD3	render	0012F9		１時間	1 hour	6
 SHIKEN00.DAT_003DDD	render	001309		２時間半	2 and a half hours	8
 SHIKEN00.DAT_003DE9	render	001319		２時間４５分	2 hours and 45 minutes	12
 SHIKEN00.DAT_003DF9	render	001329		３時間	3 hours	6
 SHIKEN00.DAT_003E03	render	0013CB		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003E0E	render	0013DD		第１０問	Question 10	8
-SHIKEN00.DAT_003E1A	render	0013E8		　ホルス王子の再来と{nl}噂されるのは{keep:01}誰？{nl}	Who is rumored to be the second coming of Prince Horus?	43
+SHIKEN00.DAT_003E1A	render	0013E8		　ホルス王子の再来と{nl}噂されるのは{keep:01}誰？{nl}	Who is said to be Prince Horus reborn?	43
 SHIKEN00.DAT_003E49	render	001405		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
 SHIKEN00.DAT_003E63	render	001415		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア	Glicken Backfire	38
 SHIKEN00.DAT_003E8D	render	001425		マイケル・{keep:01}シュ{keep:01}ワンツ	Michael Schwantz	26
@@ -137,7 +137,7 @@ SHIKEN00.DAT_003F9D	render	0015F5		第１０問	Question 10	8
 SHIKEN00.DAT_003FA9	render	001600		　グ{keep:01}リッ{keep:01}ケンの武器{keep:01}は？{nl}	What are Glicken's weapons?	33
 SHIKEN00.DAT_003FCE	render	00161D		素手	His bare hands	4
 SHIKEN00.DAT_003FD6	render	00162D		鋼の斧	A steel axe	6
-SHIKEN00.DAT_003FE0	render	00163D		バトル{keep:01}アックスの二刀流	Dual Battle Axes	25
+SHIKEN00.DAT_003FE0	render	00163D		バトル{keep:01}アックスの二刀流	A pair of Battle Axes	25
 SHIKEN00.DAT_003FFD	render	00164D		鉄の爪	Iron claws	6
 SHIKEN00.DAT_004067	render	002384		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 SHIKEN00.DAT_00407E	render	002484		画像選択エ{keep:01}ラー{pause}	Image selection error	19

@@ -73,7 +73,7 @@ SHIKEN01.DAT_0039B7	render	000C80		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_0039C2	render	000C92		第１０問	Question 10	8
 SHIKEN01.DAT_0039CE	render	000C9D		　外出{keep:01}時、制服の着用を{nl}義務づけられているの{keep:01}は？{nl}	Who must wear a uniform when out?	56
 SHIKEN01.DAT_003A0A	render	000CBA		ドラ{keep:01}ゴンナイツの隊員全員	Every member of the Dragon Knights	27
-SHIKEN01.DAT_003A29	render	000CCA		隊長以外の全員	Everyone but the captains	14
+SHIKEN01.DAT_003A29	render	000CCA		隊長以外の全員	Everyone except the captains	14
 SHIKEN01.DAT_003A3B	render	000CDA		研修生全員	Every trainee	10
 SHIKEN01.DAT_003A49	render	000CEA		隊長のみ	Only the captains	8
 SHIKEN01.DAT_003A55	render	000D8C		第{zero:01}問	Question [zer01]	7
@@ -99,11 +99,11 @@ SHIKEN01.DAT_003C34	render	000FFE		バムル	Bamul	6
 SHIKEN01.DAT_003C3E	render	00100E		{keep:01}ギャ{keep:01}モン	Gammon	14
 SHIKEN01.DAT_003C50	render	0010B0		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_003C5B	render	0010C2		第１０問	Question 10	8
-SHIKEN01.DAT_003C67	render	0010CD		　{pair}『{indent}太陽の大虐{keep:01}殺』{dedent}という{nl}事件で何人の教官が犠牲に{keep:01}なっ{keep:01}た？{nl}	How many instructors fell victim to the incident called the 'Massacre of the Sun'?	75
+SHIKEN01.DAT_003C67	render	0010CD		　{pair}『{indent}太陽の大虐{keep:01}殺』{dedent}という{nl}事件で何人の教官が犠牲に{keep:01}なっ{keep:01}た？{nl}	How many instructors fell victim to the 'Massacre of the Sun'?	75
 SHIKEN01.DAT_003CB6	render	0010EA		１人も犠牲に{keep:01}なっていない	Not a single one	27
 SHIKEN01.DAT_003CD5	render	0010FA		２人	2	4
 SHIKEN01.DAT_003CDD	render	00110A		７人	7	4
-SHIKEN01.DAT_003CE5	render	00111A		１０人	10 instructors	6
+SHIKEN01.DAT_003CE5	render	00111A		１０人	10	6
 SHIKEN01.DAT_003CEF	render	0011BC		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_003CFA	render	0011CE		第１０問	Question 10	8
 SHIKEN01.DAT_003D06	render	0011D9		　昨年の合格者の数{keep:01}は？{nl}	How many people passed last year?	27
@@ -113,14 +113,14 @@ SHIKEN01.DAT_003D35	render	001216		１１名	11 people	6
 SHIKEN01.DAT_003D3F	render	001226		２２名	22 people	6
 SHIKEN01.DAT_003D49	render	0012C8		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_003D54	render	0012DA		第１０問	Question 10	8
-SHIKEN01.DAT_003D60	render	0012E5		　ドラ{keep:01}ゴンナイツの{nl}隊員の間で絶対的な規則に{keep:01}よって{nl}守られているもの{keep:01}は？{nl}	What must all Dragon Knights uphold without exception?	83
+SHIKEN01.DAT_003D60	render	0012E5		　ドラ{keep:01}ゴンナイツの{nl}隊員の間で絶対的な規則に{keep:01}よって{nl}守られているもの{keep:01}は？{nl}	What do the Dragon Knights' strict rules preserve among their members?	83
 SHIKEN01.DAT_003DB7	render	001302		ドラ{keep:01}ゴンと正しく付き合うこと	Getting along with dragons properly	31
 SHIKEN01.DAT_003DDA	render	001312		連帯感	Solidarity	6
 SHIKEN01.DAT_003DE4	render	001322		誇りと威厳を{keep:01}持った行動	Acting with pride and dignity	25
 SHIKEN01.DAT_003E01	render	001332		使命を第一に考えること	Putting the mission first	22
 SHIKEN01.DAT_003E1B	render	0013D4		第{zero:01}問	Question [zer01]	7
 SHIKEN01.DAT_003E26	render	0013E6		第１０問	Question 10	8
-SHIKEN01.DAT_003E32	render	0013F1		　ドラ{keep:01}ゴンナイツの研修は{nl}月～土曜日まで毎日何時間行われ{keep:01}る？{nl}	How many hours a day does Dragon Knights training run, every day from Monday to Saturday?	68
+SHIKEN01.DAT_003E32	render	0013F1		　ドラ{keep:01}ゴンナイツの研修は{nl}月～土曜日まで毎日何時間行われ{keep:01}る？{nl}	How many hours a day does Dragon Knights training last from Monday through Saturday?	68
 SHIKEN01.DAT_003E7A	render	00140E		３時間	3 hours	6
 SHIKEN01.DAT_003E84	render	00141E		８時間	8 hours	6
 SHIKEN01.DAT_003E8E	render	00142E		１１時間	11 hours	8
@@ -137,7 +137,7 @@ SHIKEN01.DAT_003F24	render	0015FE		第１０問	Question 10	8
 SHIKEN01.DAT_003F30	render	001609		　研修生の最終試験は{nl}{keep:01}カーベクス山のどこで行われ{keep:01}る？{nl}	Where on Mount Carbex is the final exam for trainees held?	60
 SHIKEN01.DAT_003F70	render	001626		頂上	The summit	4
 SHIKEN01.DAT_003F78	render	001636		ふもとの洞窟の中	In a cave at the foot	16
-SHIKEN01.DAT_003F8C	render	001646		聖地	The sanctuary	4
+SHIKEN01.DAT_003F8C	render	001646		聖地	The Dragon Sanctuary	4
 SHIKEN01.DAT_003F94	render	001656		地底湖のほとり	The shore of the cave lake	14
 SHIKEN01.DAT_004006	render	00237B		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 SHIKEN01.DAT_00401D	render	00247B		画像選択エ{keep:01}ラー{pause}	Image selection error	19

@@ -98,7 +98,7 @@ id	kind	refs	dup	jp	en	bytes
 01_00.DAT_009B73	render	001DBC		星が奇麗な真夜中	Midnight, lovely stars	16
 01_00.DAT_009B87	render	001E72		{clear}{speed:00}{given:01}：{speed:7F}{nl}{pair}「{indent}人間誰しも大切な物を{keep:01}持っているよ{keep:01}ね。{speed:05}{tick}{speed:7F}{nl}{keep:02}ねぇ、{speed:03}{tick}{speed:7F}{keep:01}あんたの大切な物を教えて{keep:02}よ？」{dedent}{nl}	Everybody's got something precious to them, right? So come on, tell me what's precious to you.	130
 01_00.DAT_009C0D	render	001EA6		{leading:05}美しく輝くお金	Beautiful, gleaming money	17
-01_00.DAT_009C22	render	001EB6		感謝している親	The parents I'm grateful to	14
+01_00.DAT_009C22	render	001EB6		感謝している親	My father, for all he's done for me	14
 01_00.DAT_009C34	render	001EC6		愛しい恋人	My beloved sweetheart	10
 01_00.DAT_009C42	render	001ED6		つらい事を一緒に乗り越える仲間	Friends who share the hard times	30
 01_00.DAT_009C64	render	001F7D		{clear}{speed:00}{given:01}：{speed:7F}{nl}{pair}「{indent}辛{keep:01}く、{speed:03}{tick}{speed:7F}苦しい{keep:01}旅。{speed:05}{tick}{speed:7F}{nl}で{keep:01}も、{keep:01}あんたの足は歩き続ける{keep:01}よ。{speed:05}{tick}{speed:7F}{nl}なぜ旅を続ける{keep:02}の？」{dedent}	It's a hard, painful journey. But your feet just keep on walking. Why do you go on with it?	137
@@ -158,7 +158,7 @@ id	kind	refs	dup	jp	en	bytes
 01_00.DAT_00A75C	render	002C62		相手との距離を縮める事	Get closer to the person	22
 01_00.DAT_00A776	render	002D38		{clear}{speed:00}{given:01}：{speed:7F}{nl}{pair}「{indent}{keep:01}あんたが辛{keep:01}く、{speed:02}{tick}{speed:7F}挫けそうな{keep:01}時。{speed:05}{tick}{speed:7F}{nl}いつ{keep:01}も、{speed:03}{tick}{speed:7F}支えてくれるものは何な{keep:02}の？」{dedent}{nl}	When things are hard and you're about to crack, what's always there to hold you up?	130
 01_00.DAT_00A7FC	render	002D6C		{leading:05}仲間の声援	My friends' cheers	13
-01_00.DAT_00A80D	render	002D7C		親の言葉	My parents' words	8
+01_00.DAT_00A80D	render	002D7C		親の言葉	My father's words	8
 01_00.DAT_00A819	render	002D8C		恋人の存在	My sweetheart	10
 01_00.DAT_00A827	render	002D9C		自分のプライド	My own pride	14
 01_00.DAT_00A839	render	002E90		{clear}{speed:00}{given:01}：{speed:7F}{nl}{pair}「{indent}大いなる力を与えてくれるものと言えば{nl}…{speed:04}{tick}{speed:7F}{keep:01}愛。{speed:05}{tick}{speed:7F}ところ{keep:01}で、{speed:03}{tick}{speed:7F}{keep:01}あんたが感{keep:01}じ、{speed:03}{tick}{speed:7F}思う愛は{nl}{keep:01}どんなものな{keep:02}の？」{dedent}{nl}	You know what can give you incredible strength? Love! So tell me, what does love mean to you?	171
@@ -238,7 +238,7 @@ id	kind	refs	dup	jp	en	bytes
 01_00.DAT_00B981	render	004118		すべてを作り上げた神の存在	The existence of a god who made it all	26
 01_00.DAT_00B99F	render	0041BD		{clear}{speed:00}{given:01}：{speed:7F}{nl}{pair}「{indent}{spacing:00}長い道のりの{keep:01}末、{speed:04}{tick}{speed:7F}ようやく街につい{keep:01}たん{keep:01}だ。{speed:05}{tick}{speed:7F}{spacing:01}{nl}さ{keep:01}て、{speed:04}{tick}{speed:7F}{keep:01}あんたはそのとき何に感謝す{keep:02}る？」{dedent}{nl}	After a long, long road, you've finally made it to a town. So, what do you feel thankful for?	153
 01_00.DAT_00BA3C	render	0041F1		{leading:05}自分を助けてくれた仲間達	The friends who helped me	27
-01_00.DAT_00BA5B	render	004201		自分を鍛え上げてくれた親	The parents who toughened me up	24
+01_00.DAT_00BA5B	render	004201		自分を鍛え上げてくれた親	My father, who toughened me up	24
 01_00.DAT_00BA77	render	004211		生きるすべを教えてくれた先生	The teacher who taught me to survive	28
 01_00.DAT_00BA97	render	004221		強敵に遭わせな{keep:01}かった神	The god who kept strong foes away	25
 01_00.DAT_00BAB4	render	0042B7		{clear}{speed:00}{given:01}：{speed:7F}{nl}{pair}「{indent}{keep:01}あんたが道を歩いている{keep:01}と、{speed:03}{tick}{speed:7F}暴れ{keep:01}狂って{nl}{spacing:00}いるゴブ{keep:01}リンがいた{keep:01}よ。{speed:05}{tick}{speed:7F}そのゴブ{keep:01}リン{keep:01}は、{speed:03}{tick}{speed:7F}何に{spacing:01}{nl}腹を立てているのか{keep:02}な？」{dedent}{nl}	You're walking down the road when you come across a goblin on a rampage. What do you suppose that goblin's so mad about?	185

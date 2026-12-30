@@ -47,7 +47,7 @@ Glorious" with small katakana `ドラゴンナイツ グロリアス` on the swo
 | *Rubbish Blazon* trailer | `GRAPH.GRP/LL00..LL40.DIV`, `LL13改.DIV`, `LL_41..LL_45_00.DIV` (47 files) | LZ `.DIV` | Comedy trailer job-ad cards & shout captions (`急募：勇者若干名`, `経験：不問`, `業務：勧善懲悪`, `条件：美形！`, `就業：年中無休`, `待遇：モテます`, `鋭意制作中！`, `村長ー！`, `アルー！`, `肉体美じゃあ！`, etc.) | Redraw in English |
 | *Catch! Kimochi Sensation* trailer | `DKGD.BIN/CATCH.TIM`, `CYOKOKU0/1.TIM`, `CYOKOKUA..H.TIM`, `CYOKOKUX.TIM`, `LO000.TIM` (12 files) | `.TIM` | School-exam board (`紫明院学園入学試験合格者`) and trailer caption slides (`近日発売`, `ラ…ラッキ～～～～！！`, `なんなんだこの学校は？`, `ギクッ！！`, etc.) | Redraw in English |
 | *Yami no Sanagi* trailer | `DKGD.BIN/Y0000..Y0012.TIM`, `MS.FUS_00..03`, `YAM.FUS` | `.TIM` / `.FUS` | Psychological-horror trailer text slides (`完全な密室`, `五感を直撃する圧倒的恐怖`, etc.) | Redraw in English |
-| *Risutora no Asa* trailer | `DKGD.BIN/LI001..LI019.TIM`, `LIFONT.FUS` (19), `LIFONTA.FUS` (9), `LIFONTB.FUS` (10), `LAFONT.FUS` (7), `TITL.TIM`, `WINL.TIM` + `RISUTORA.STR` | `.TIM` / `.FUS` / `.STR` | Trailer text cards (`平成不況、大ニッポン`, `会社が悪い`, `政治が悪い`, etc.); see [fmv.md](fmv.md) for `RISUTORA.STR` subtitle/carry-limit options | Redraw `.TIM`/`.FUS`; decide `.STR` runtime overlay in Phase 6 |
+| *Risutora no Asa* trailer | `DKGD.BIN/LI001..LI019.TIM`, `LIFONT.FUS` (19), `LIFONTA.FUS` (9), `LIFONTB.FUS` (10), `LAFONT.FUS` (7), `TITL.TIM`, `WINL.TIM` + `RISUTORA.STR` | `.TIM` / `.FUS` / `.STR` | Trailer text cards (`平成不況、大ニッポン`, `会社が悪い`, `政治が悪い`, etc.); see [fmv.md](fmv.md) for `RISUTORA.STR` subtitle/carry-limit options | Redraw `.TIM`/`.FUS`; `.STR`: English cues in `tbl/risutora_subs.tsv`, runtime overlay in phase 7 (D11) |
 
 ## 4. Marker tour follow-up
 

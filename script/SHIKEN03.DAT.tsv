@@ -19,11 +19,11 @@ SHIKEN03.DAT_0033B5	render	000434		　任期が終わりドラ{keep:01}ゴンナ
 SHIKEN03.DAT_003419	render	000451		ふもとの洞窟	The cave at the foot	12
 SHIKEN03.DAT_003429	render	000461		頂上	The summit	4
 SHIKEN03.DAT_003431	render	000471		地底湖のほとり	The shore of the cave lake	14
-SHIKEN03.DAT_003443	render	000481		聖地	The sanctuary	4
+SHIKEN03.DAT_003443	render	000481		聖地	The Dragon Sanctuary	4
 SHIKEN03.DAT_00344B	render	000523		第{zero:01}問	Question [zer01]	7
 SHIKEN03.DAT_003456	render	000535		第１０問	Question 10	8
 SHIKEN03.DAT_003462	render	000540		　{pair}『{indent}太陽の大虐{keep:01}殺』{dedent}という{nl}事件で何人に及ぶ研修生が殺傷され{keep:01}た？{nl}	How many trainees were killed or wounded in the incident called the 'Massacre of the Sun'?	76
-SHIKEN03.DAT_0034B2	render	00055D		７人	7	4
+SHIKEN03.DAT_0034B2	render	00055D		７人	7 trainees	4
 SHIKEN03.DAT_0034BA	render	00056D		９３人	93 trainees	6
 SHIKEN03.DAT_0034C4	render	00057D		４２３人	423 trainees	8
 SHIKEN03.DAT_0034D0	render	00058D		２０００人	2,000 trainees	10
@@ -39,18 +39,18 @@ SHIKEN03.DAT_0035BD	render	00074D		第１０問	Question 10	8
 SHIKEN03.DAT_0035C9	render	000758		　ドラ{keep:01}ゴンナイツの隊員は{nl}どのようにしてドラ{keep:01}ゴンを{nl}手にいれるの{keep:01}か？{nl}	How do members of the Dragon Knights obtain their dragons?	79
 SHIKEN03.DAT_00361C	render	000775		大金で買う	They buy them for a fortune	10
 SHIKEN03.DAT_00362A	render	000785		前任者から譲り受ける	Their predecessors hand them down	20
-SHIKEN03.DAT_003642	render	000795		{keep:01}カーベクス山にある聖地を{nl}訪れて自ら手にいれる	They go to the sanctuary on Mount[n]Carbex to get their own dragons	49
+SHIKEN03.DAT_003642	render	000795		{keep:01}カーベクス山にある聖地を{nl}訪れて自ら手にいれる	They visit the Dragon Sanctuary[n]on Mount Carbex to get their own	49
 SHIKEN03.DAT_003677	render	0007A5		生け捕る	They capture them alive	8
 SHIKEN03.DAT_003683	render	000847		第{zero:01}問	Question [zer01]	7
 SHIKEN03.DAT_00368E	render	000859		第１０問	Question 10	8
-SHIKEN03.DAT_00369A	render	000864		　ドラ{keep:01}ゴンナイツの隊員の{nl}資格は何歳から得られ{keep:01}る？{nl}	From what age can you qualify as a member of the Dragon Knights?	58
+SHIKEN03.DAT_00369A	render	000864		　ドラ{keep:01}ゴンナイツの隊員の{nl}資格は何歳から得られ{keep:01}る？{nl}	At what age does eligibility for the Dragon Knights begin?	58
 SHIKEN03.DAT_0036D8	render	000881		１３歳	Age 13	6
 SHIKEN03.DAT_0036E2	render	000891		１５歳	Age 15	6
 SHIKEN03.DAT_0036EC	render	0008A1		１８歳	Age 18	6
 SHIKEN03.DAT_0036F6	render	0008B1		１９歳	Age 19	6
 SHIKEN03.DAT_003700	render	000953		第{zero:01}問	Question [zer01]	7
 SHIKEN03.DAT_00370B	render	000965		第１０問	Question 10	8
-SHIKEN03.DAT_003717	render	000970		　ドラ{keep:01}ゴンナイツの{nl}入隊試験の受験料{keep:01}は？{nl}	What is the exam fee for the Dragon Knights entrance exam?	48
+SHIKEN03.DAT_003717	render	000970		　ドラ{keep:01}ゴンナイツの{nl}入隊試験の受験料{keep:01}は？{nl}	How much does it cost to take the Dragon Knights entrance exam?	48
 SHIKEN03.DAT_00374B	render	00098D		無料	Free	4
 SHIKEN03.DAT_003753	render	00099D		１５０{keep:01}ゴールド	150 gold	17
 SHIKEN03.DAT_003768	render	0009AD		３７５{keep:01}ゴールド	375 gold	17
@@ -85,7 +85,7 @@ SHIKEN03.DAT_0039F9	render	000DDD		５度まで	Up to 5 chances	8
 SHIKEN03.DAT_003A05	render	000DED		何度でもいい	As many as you like	12
 SHIKEN03.DAT_003A15	render	000E8F		第{zero:01}問	Question [zer01]	7
 SHIKEN03.DAT_003A20	render	000EA1		第１０問	Question 10	8
-SHIKEN03.DAT_003A2C	render	000EAC		　昨年度の受験者数{keep:01}は？{nl}	What was last year's number of examinees?	27
+SHIKEN03.DAT_003A2C	render	000EAC		　昨年度の受験者数{keep:01}は？{nl}	How many people took the entrance exam last year?	27
 SHIKEN03.DAT_003A4B	render	000EC9		２２８７名	2,287	10
 SHIKEN03.DAT_003A59	render	000ED9		３３３４名	3,334	10
 SHIKEN03.DAT_003A67	render	000EE9		５４９３名	5,493	10
@@ -106,7 +106,7 @@ SHIKEN03.DAT_003B75	render	001101		サラ{keep:01}シュ{keep:01}タン城	Saras
 SHIKEN03.DAT_003B8D	render	001111		{keep:01}デュ{keep:01}ポン大公園	Dupont Grand Park	20
 SHIKEN03.DAT_003BA5	render	0011B3		第{zero:01}問	Question [zer01]	7
 SHIKEN03.DAT_003BB0	render	0011C5		第１０問	Question 10	8
-SHIKEN03.DAT_003BBC	render	0011D0		　{keep:01}ルー{keep:01}ベンガルツの{keep:01}後、{nl}隊長候補なの{keep:01}は？{nl}	Who is a candidate for next captain after Rubengartz?	54
+SHIKEN03.DAT_003BBC	render	0011D0		　{keep:01}ルー{keep:01}ベンガルツの{keep:01}後、{nl}隊長候補なの{keep:01}は？{nl}	Who is a candidate to succeed Rubengartz as captain?	54
 SHIKEN03.DAT_003BF6	render	0011ED		{keep:01}バー{keep:01}ナード・{keep:01}カー{keep:01}ニー	Bernard Carney	32
 SHIKEN03.DAT_003C1A	render	0011FD		マイケル・{keep:01}シュ{keep:01}ワンツ	Michael Schwantz	26
 SHIKEN03.DAT_003C38	render	00120D		マ{keep:01}ディ{keep:01}カン・クロウ	Madigan Crow	24

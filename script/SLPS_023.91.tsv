@@ -283,7 +283,7 @@ SLPS_023.91_002608	item	069454		巨大迷路完全制覇の証。	Proof that you
 SLPS_023.91_002620	item	069450		迷路マスター勲章	Maze Master Medal	16
 SLPS_023.91_002634	item	06944C		巨大迷路の『コイン拾い・上級コース』クリアの証。	Proof of clearing the giant maze's[n]'Coin Collecting: Advanced Course'.	48
 SLPS_023.91_002668	item	069448		メダル収集認定証	Medal Hunter Award	16
-SLPS_023.91_00267C	item	069444		巨大迷路の『タイムアタック・上級コース』クリアの証。	Proof of clearing the giant maze's[n]'Time Attack: Advanced Course'.	52
+SLPS_023.91_00267C	item	069444		巨大迷路の『タイムアタック・上級コース』クリアの証。	Proof of clearing the giant maze's[n]'Time Trial: Advanced Course'.	52
 SLPS_023.91_0026B4	item	069440		迷路早解き認定証	Maze Speed Award	16
 SLPS_023.91_0026C8	item	06943C		色とりどりの貝殻でできた、手のひらサイズの船。	A palm-sized ship made of colorful seashells.	46
 SLPS_023.91_0026F8	item	069438		貝殻の船	Seashell Ship	8
@@ -372,7 +372,7 @@ SLPS_023.91_00318C	skill	069588		ワンフォーオール	One for All	16
 SLPS_023.91_0031A0	skill	069584		精神を集中することで、ダメージを最小限に抑える技。防御から連携。	Focuses the mind to keep damage to a minimum.[n]Combo from Defend.	64
 SLPS_023.91_0031E4	skill	069580		ハードガード	Hard Guard	12
 SLPS_023.91_0031F4	skill	069654		イルカの祝福からの連携。武器に海竜の魂を宿らせ攻撃。水属性。	Combo from Dolphin's Blessing. Attacks with a[n]Sea Dragon's soul in the weapon. Water element.	60
-SLPS_023.91_003234	skill	06964C		轟沈からの連携。敵の視界から姿を消し、斬り上げ。水属性。	Combo from Ship Sinker. Vanishes from sight,[n]then slashes upward. Water element.	56
+SLPS_023.91_003234	skill	06964C		轟沈からの連携。敵の視界から姿を消し、斬り上げ。水属性。	Combo from Sunk in a Flash. Vanishes,[n]then slashes upward. Water element.	56
 SLPS_023.91_003270	skill	069644		海峡横断からの連携。武器を上空高く放り投げ、串刺し。	Combo from Strait Crossing. Hurls the weapon[n]high into the sky to skewer the enemy.	52
 SLPS_023.91_0032A8	skill	06963C		沖の夕焼けからの連携。敵を武器で引き寄せてから斬る。水属性。	Combo from Offshore Sunset. Reels the enemy in[n]with the weapon, then slashes. Water element.	60
 SLPS_023.91_0032E8	skill	069638		１本釣り	Pole Fishing	8
@@ -519,13 +519,13 @@ SLPS_023.91_004214	chapter	069A88		３章・ガムリンの森・泉	Chapter 3: 
 SLPS_023.91_00422C	chapter	069A84		１章・完	Chapter 1: End	8
 SLPS_023.91_004238	chapter	069A80		最終章・ソウルラバーズ	Final Chapter: Soul Lovers	22
 SLPS_023.91_004250	chapter	069A7C		最終章・日曜日の朝	Final Chapter: Sunday Morning	18
-SLPS_023.91_004264	chapter	069A78		最終章・ホルスとの誓い	Final Chapter: The Vow We Made with Horus	22
+SLPS_023.91_004264	chapter	069A78		最終章・ホルスとの誓い	Final Chapter: The Pact with Horus	22
 SLPS_023.91_00427C	chapter	069A64		３章・ヴィゴの岩壁	Chapter 3: Vigo Cliffs	18
 SLPS_023.91_004290	chapter	069A58		３章・ソウルラバーズ（４週目）	Chapter 3: Soul Lovers (Week 4)	30
 SLPS_023.91_0042B0	chapter	069A54		３章・ソウルラバーズ（３週目）	Chapter 3: Soul Lovers (Week 3)	30
 SLPS_023.91_0042D0	chapter	069A50		３章・ソウルラバーズ（２週目）	Chapter 3: Soul Lovers (Week 2)	30
 SLPS_023.91_0042F0	chapter	069A4C		３章・ソウルラバーズ（１週目）	Chapter 3: Soul Lovers (Week 1)	30
-SLPS_023.91_004310	chapter	069A38		３章・学科試験前（５週目）	Chapter 3: Before the Academic Exam (Week 5)	26
+SLPS_023.91_004310	chapter	069A38		３章・学科試験前（５週目）	Chapter 3: Before the Written Exam (Week 5)	26
 SLPS_023.91_00432C	chapter	069A34		３章・日曜日の晩（４週目）	Chapter 3: Sunday Evening (Week 4)	26
 SLPS_023.91_004348	chapter	069A30		３章・日曜日の晩（３週目）	Chapter 3: Sunday Evening (Week 3)	26
 SLPS_023.91_004364	chapter	069A2C		３章・日曜日の晩（２週目）	Chapter 3: Sunday Evening (Week 2)	26
@@ -550,7 +550,7 @@ SLPS_023.91_004558	chapter	0699E0		最終章・雑草の実力	Final Chapter: Th
 SLPS_023.91_00456C	chapter	0699DC		最終章・窮鼠のひと噛み	Final Chapter: A Cornered Rat's Bite	22
 SLPS_023.91_004584	chapter	0699D8		最終章・仲間と共に（エンディング０９）	Final Chapter: With My Friends (Ending 09)	38
 SLPS_023.91_0045AC	chapter	0699D4		最終章・ポーチェとの旅立ち（エンディング１４）	Final Chapter: Off with Porche (Ending 14)	46
-SLPS_023.91_0045DC	chapter	0699D0		最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina Won't Quit (Ending 25)	44
+SLPS_023.91_0045DC	chapter	0699D0		最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina's Love Blitz (Ending 25)	44
 SLPS_023.91_00460C	chapter	0699CC		最終章・マリアンとの家庭（エンディング１２）	Final Chapter: Home with Marian (Ending 12)	44
 SLPS_023.91_00463C	chapter	0699C8		最終章・ポーチェの笑顔に（エンディング０４）	Final Chapter: Porche's Smile (Ending 04)	44
 SLPS_023.91_00466C	chapter	0699C4		最終章・リリスを待つ日々（エンディング１９）	Final Chapter: Waiting for Lilith (Ending 19)	44

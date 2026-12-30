@@ -1,6 +1,6 @@
 image	jp	en	rects	font	size	fill	line	align	note
 DKGD.BIN/TITL.TIM	リストラの朝	Layoff Morning	all						logo redrawn on its ringed strip
-DKGD.BIN/LI001.TIM	平成不況、大ニッポン	Great Japan,|Great Recession	all						not loaded by DKGD_O.BIN
+DKGD.BIN/LI001.TIM	平成不況、大ニッポン	Great Japan,|Great Slump	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LI002.TIM	バブルがはじけ|お先真っ暗の今	The bubble has burst,|the future is pitch black	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LI003.TIM	サラリーマンが危ない！！	Salarymen are in danger!!	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LI004.TIM	ある朝、大河原泰造は突然、肩をたたかれた。	One morning, Taizo Ogawara|got the tap on the shoulder.	all						not loaded by DKGD_O.BIN
@@ -20,7 +20,7 @@ DKGD.BIN/LI017.TIM	男泰造４６歳|果たして自分を捨てた会社を救
 DKGD.BIN/LI018.TIM	「ドラゴンナイツ　グロリアス」に続き、|飯島健男が送る全サラリーマン待望の|ココロの癒しゲーム、ついに登場！！	After “Dragon Knights Glorious,”|Takeo Iijima brings every salaryman|the soul-healing game he craves!!	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LI019.TIM	ニッポンのサラリーマンの幸せを考え、２０００年春、降臨。	For the happiness of Japan's salarymen,|descending in spring 2000.	all						not loaded by DKGD_O.BIN
 DKGD.BIN/WINL.TIM	リストラの朝	Layoff Morning	all						the logo strip tiled
-DKGD.BIN/LIFONT.FUS#0	平成不況、大ニッポン	Great Japan,|Great Recession	all						not loaded by DKGD_O.BIN
+DKGD.BIN/LIFONT.FUS#0	平成不況、大ニッポン	Great Japan,|Great Slump	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LIFONT.FUS#1	バブルがはじけ|お先真っ暗の今	The bubble has burst,|the future is pitch black	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LIFONT.FUS#2	サラリーマンが危ない！！	Salarymen are in danger!!	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LIFONT.FUS#3	ある朝、大河原泰造は突然、肩をたたかれた。	One morning, Taizo Ogawara|got the tap on the shoulder.	all						not loaded by DKGD_O.BIN
@@ -39,7 +39,7 @@ DKGD.BIN/LIFONT.FUS#15	会社には先客がいた。|会社を占拠したテ�
 DKGD.BIN/LIFONT.FUS#16	男泰造４６歳|果たして自分を捨てた会社を救うことはできるのか！？	TAIZO, AGE 46|Can he save the company that dumped him!?	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LIFONT.FUS#17	「ドラゴンナイツ　グロリアス」に続き、|飯島健男が送る全サラリーマン待望の|ココロの癒しゲーム、ついに登場！！	After “Dragon Knights Glorious,”|Takeo Iijima brings every salaryman|the soul-healing game he craves!!	all						not loaded by DKGD_O.BIN
 DKGD.BIN/LIFONT.FUS#18	ニッポンのサラリーマンの幸せを考え、２０００年春、降臨。	For the happiness of Japan's salarymen,|descending in spring 2000.	all						not loaded by DKGD_O.BIN
-DKGD.BIN/LIFONTA.FUS#0	平成不況、大ニッポン	Great Japan,|Great Recession	all						-
+DKGD.BIN/LIFONTA.FUS#0	平成不況、大ニッポン	Great Japan,|Great Slump	all						-
 DKGD.BIN/LIFONTA.FUS#1	バブルがはじけ|お先真っ暗の今	The bubble has burst,|the future is pitch black	all						-
 DKGD.BIN/LIFONTA.FUS#2	サラリーマンが危ない！！	Salarymen are in danger!!	all						-
 DKGD.BIN/LIFONTA.FUS#3	ある朝、大河原泰造は突然、肩をたたかれた。	One morning, Taizo Ogawara|got the tap on the shoulder.	all						-

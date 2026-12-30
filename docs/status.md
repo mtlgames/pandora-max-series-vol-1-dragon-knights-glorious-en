@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate. The marker build and width gate passed.
+- **Phase:** 7. Insert, fit, check. Not started. Script and redrawn graphics are finished (phase 6 passed).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build
     already byte-identical (`tools/build.py --identity`, `tests/test_build.py`).
@@ -34,16 +34,26 @@ Updated at the end of every session. Keep it to what the next session needs; his
     warps and 15 extra routes, 113 exact widths, printable ASCII, dynamic name, two pages and three
     constrained field probes. No glyph fallback in the traced routes. `boxes.py` reported 0 problems
     on 11,980 placements in 49 groups. All 14 tests passed. See [marker notes](re/marker.md).
-- **Next:** prepare phase 6 translation batches, glossary and independent reviews, story pass and
-  [graphics redraws](re/graphics.md). Use [boxes.tsv](boxes.tsv) with `work/marker/limits.tsv`
-  for per-ID caps and the font metrics in `tools/english_font.py`. Skip the five formatting templates
-  in `tools/marker.py`. Synchronize TITLE keys. The marker disc uses probe text and a test alphabet.
-  The normal build remains Japanese until the phase 7 inserter is wired.
-- **Open bugs:** none blocking phase 6. Before release, handle old Japanese custom names with the new FF
+  - phase 6: all 11,566 rows in `script/` are English (`batches.py lint`: 0 problems). Every batch was reviewed by codex
+    (`tools/review.py`), then all 16 chapters in a story pass, then the exam questions against the library books. Every
+    Critical and Important finding is fixed, and every line changed late was read again. Story verdicts are in
+    `work/qa/story/`. `docs/polish.md` is fully ticked (6 waived for width). The 13 graphics groups in `gfx/*.tsv` are
+    redrawn in `gfx/out/` and pass `gfx.py check`. English cues for the burnt-in captions of `RISUTORA.STR` are in
+    `tbl/risutora_subs.tsv`.
+- **Next (phase 7):**
+  1. Write the inserter in `tools/build.py` (`patched_files()` still returns nothing, so the normal build is Japanese).
+     `tools/marker.py` already repacks scripts, EXE, overlays and the font for the marker disc: start from it.
+     Swap its probe text and test alphabet for `script/` and the real font. `tools/tlform.py` says what the
+     `[tokens]` in the `en` column compile to. Leave the five formatting templates in `tools/marker.py` alone and keep the
+     TITLE keys in step. Widths: `tbl/limits.tsv` and `tbl/limits_local.tsv`.
+  2. Put `gfx/out/` back through the build with `tools/gfx.py` (`Picture.encode`), every copy on disc.
+  3. Find out whether the game ever plays `risutora.str`; if so, build the subtitle overlay ([fmv.md](re/fmv.md), D11).
+  4. Add `romdiff.py` with allowed ranges to `tools/check.py` and set the phase 7 check in `status.json`.
+- **Open bugs:** none blocking phase 7. Before release, handle old Japanese custom names with the new FF
   alphabet, retest growing strings and confirm the original callers of the viewer-tested location,
   stat and partner fields. The sampled tour does not reach every branch, image or legacy EVENT.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works); Redump hash check
   (.bin: 196349664 bytes, CRC-32 75871740, MD5 3fca8d945da7e1455f55699a2704026c).
 - **Waiting on the user:** nothing blocking. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check
-  the keyboard moves the menus; later in phase 6/9 confirm preference on `RISUTORA.STR` (default plan: runtime subtitle
+  the keyboard moves the menus; before release confirm preference on `RISUTORA.STR` (default plan: runtime subtitle
   overlay so patch stays well under 16 MB).

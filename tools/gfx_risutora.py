@@ -19,7 +19,7 @@ WHITE, BLACK = (255, 255, 255), (16, 16, 16)
 
 # Each caption: (text, centre x or left edge, top, height of a capital with descender, widest, align)
 CAPTIONS = [
-    [("Great Japan,", 160, 76, 42, 304), ("Great Recession", 160, 124, 42, 304)],
+    [("Great Japan,", 160, 76, 42, 304), ("Great Slump", 160, 124, 42, 304)],
     [("The bubble has burst,", 160, 46, 70, 300), ("the future is pitch black", 160, 123, 70, 300)],
     [("Salarymen are in danger!!", 160, 93, 54, 308)],
     [("One morning, Taizo Ogawara", 160, 80, 38, 304), ("got the tap on the shoulder.", 160, 124, 38, 304)],

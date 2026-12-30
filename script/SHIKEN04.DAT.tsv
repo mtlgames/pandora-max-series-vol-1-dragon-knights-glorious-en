@@ -64,7 +64,7 @@ SHIKEN04.DAT_00391F	render	000AD2		６枚	6 gills	4
 SHIKEN04.DAT_003927	render	000AE2		１４枚	14 gills	6
 SHIKEN04.DAT_003931	render	000B84		第{zero:01}問	Question [zer01]	7
 SHIKEN04.DAT_00393C	render	000B96		第１０問	Question 10	8
-SHIKEN04.DAT_003948	render	000BA1		　四足に羽の生えている{nl}タイプは何ドラ{keep:02}ゴン？{nl}	Which dragon is the type that has four legs and wings?	49
+SHIKEN04.DAT_003948	render	000BA1		　四足に羽の生えている{nl}タイプは何ドラ{keep:02}ゴン？{nl}	Which type of dragon has four legs and wings?	49
 SHIKEN04.DAT_00397D	render	000BBE		ウ{keep:01}イングドラ{keep:01}ゴン	Wing Dragon	22
 SHIKEN04.DAT_003997	render	000BCE		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー	Dragon Fairy	27
 SHIKEN04.DAT_0039B6	render	000BDE		ドラ{keep:01}ゴンフライ	Dragonfly	17
@@ -78,7 +78,7 @@ SHIKEN04.DAT_003A6A	render	000CEA		ドラ{keep:01}ゴンフライ	Dragonfly	17
 SHIKEN04.DAT_003A7F	render	000CFA		ウ{keep:01}イングドラ{keep:01}ゴン	Wing Dragon	22
 SHIKEN04.DAT_003A99	render	000D9C		第{zero:01}問	Question [zer01]	7
 SHIKEN04.DAT_003AA4	render	000DAE		第１０問	Question 10	8
-SHIKEN04.DAT_003AB0	render	000DB9		　空竜隊が駆るドラ{keep:01}ゴンで{nl}機動力に優れているの{keep:01}は？{nl}	Which dragon ridden by the Sky Dragon Corps excels in mobility?	58
+SHIKEN04.DAT_003AB0	render	000DB9		　空竜隊が駆るドラ{keep:01}ゴンで{nl}機動力に優れているの{keep:01}は？{nl}	Which of the dragons ridden by the Sky Dragon Corps excels in maneuverability?	58
 SHIKEN04.DAT_003AEE	render	000DD6		ウ{keep:01}イングドラ{keep:01}ゴン	Wing Dragon	22
 SHIKEN04.DAT_003B08	render	000DE6		スカイドラ{keep:01}ゴン	Sky Dragon	17
 SHIKEN04.DAT_003B1D	render	000DF6		バタフライドラ{keep:01}ゴン	Butterfly Dragon	21
@@ -92,7 +92,7 @@ SHIKEN04.DAT_003BB0	render	000F02		プロメテウス	Prometheus	12
 SHIKEN04.DAT_003BC0	render	000F12		{keep:01}ギャ{keep:01}モン	Gammon	14
 SHIKEN04.DAT_003BD2	render	000FB4		第{zero:01}問	Question [zer01]	7
 SHIKEN04.DAT_003BDD	render	000FC6		第１０問	Question 10	8
-SHIKEN04.DAT_003BE9	render	000FD1		　地竜隊が駆るドラ{keep:01}ゴンは{nl}攻撃力と何が優先され{keep:01}る？{nl}	For the dragons the Earth Dragon Corps rides, attack power and what else take priority?	58
+SHIKEN04.DAT_003BE9	render	000FD1		　地竜隊が駆るドラ{keep:01}ゴンは{nl}攻撃力と何が優先され{keep:01}る？{nl}	Besides attack power, what does the Earth Dragon Corps prioritize in its dragons?	58
 SHIKEN04.DAT_003C27	render	000FEE		防御力	Defense	6
 SHIKEN04.DAT_003C31	render	000FFE		瞬発力	Explosive speed	6
 SHIKEN04.DAT_003C3B	render	00100E		機敏性	Nimbleness	6
@@ -127,17 +127,17 @@ SHIKEN04.DAT_003E9A	render	00143E		ビビ	Vivi	4
 SHIKEN04.DAT_003EA2	render	00144E		ガイア	Gaia	6
 SHIKEN04.DAT_003EAC	render	0014F0		第{zero:01}問	Question [zer01]	7
 SHIKEN04.DAT_003EB7	render	001502		第１０問	Question 10	8
-SHIKEN04.DAT_003EC3	render	00150D		　すべてのドラ{keep:01}ゴンを統べる{nl}ドラ{keep:01}ゴンの中のドラ{keep:01}ゴンと{keep:01}は？{nl}	What is the dragon among dragons, which rules over all dragons?	70
+SHIKEN04.DAT_003EC3	render	00150D		　すべてのドラ{keep:01}ゴンを統べる{nl}ドラ{keep:01}ゴンの中のドラ{keep:01}ゴンと{keep:01}は？{nl}	Which dragon reigns supreme over all other dragons?	70
 SHIKEN04.DAT_003F0D	render	00152A		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー	Dragon Fairy	27
 SHIKEN04.DAT_003F2C	render	00153A		カイ{keep:01}ザードラ{keep:01}ゴン	Kaiser Dragon	22
 SHIKEN04.DAT_003F46	render	00154A		ドラ{keep:01}ゴンサウルス	Dragonsaurus	19
 SHIKEN04.DAT_003F5D	render	00155A		ドラ{keep:01}ゴン{keep:01}キング	Dragon King	20
 SHIKEN04.DAT_003F75	render	0015FC		第{zero:01}問	Question [zer01]	7
 SHIKEN04.DAT_003F80	render	00160E		第１０問	Question 10	8
-SHIKEN04.DAT_003F8C	render	001619		　ドラ{keep:01}ゴンはどのようにして{nl}子孫を増やしていくの{keep:01}か？{nl}	How do dragons increase their numbers?	60
+SHIKEN04.DAT_003F8C	render	001619		　ドラ{keep:01}ゴンはどのようにして{nl}子孫を増やしていくの{keep:01}か？{nl}	How do dragons reproduce?	60
 SHIKEN04.DAT_003FCC	render	001636		分裂する	They split in two	8
 SHIKEN04.DAT_003FD8	render	001646		卵を生む	They lay eggs	8
-SHIKEN04.DAT_003FE4	render	001656		子を産む	They give birth	8
+SHIKEN04.DAT_003FE4	render	001656		子を産む	They give birth to live young	8
 SHIKEN04.DAT_003FF0	render	001666		まだ解明されていない	It is still a mystery	20
 SHIKEN04.DAT_004068	render	00238B		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 SHIKEN04.DAT_00407F	render	00248B		画像選択エ{keep:01}ラー{pause}	Image selection error	19

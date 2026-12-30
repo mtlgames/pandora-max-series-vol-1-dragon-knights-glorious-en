@@ -18,3 +18,4 @@ D1-D8 are the owner's standing answers, given in the run prompt before work star
 | D8 | 2026-12-31 | Existing saves | use the user's, none | None provided; build the debug tool |
 | D9 | 2026-12-31 | Names with no official or fan English (agent default under D2 and D6; the user may change any) | bare Hepburn (Daiku, Ririsu), Western spellings of the katakana | Western spellings: Daik Thompson (not "Dyke", a slur in English), Lilith, Bamul, Glicken. Chill follows the disc's own `CHILLFNT.BIN` |
 | D10 | 2026-12-31 | Item notices (「X」を手に入れた) | "GET!", plain sentence | `Got "X"!`, `Received "X".`, `Bought "X".`, `Paid "30 gold".` |
+| D11 | 2026-12-31 | Burnt-in Japanese in `RISUTORA.STR` (agent default under D5 and D6; the user may change it) | runtime subtitles, re-encoded movie (patch over 16 MB of game footage), leave Japanese | Runtime subtitles from `tbl/risutora_subs.tsv`, unless the game turns out never to play the movie ([fmv.md](re/fmv.md)) |
