@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
-02_03.DAT_017D43	title_key	008C08	TITLE.TXT_000328	２章・閉ざされた前途		20
-02_03.DAT_018BF7	title_key	010866	TITLE.TXT_000460	２章・完		8
+02_03.DAT_017D43	title_key	008C08	TITLE.TXT_000328	２章・閉ざされた前途	Chapter 2: The Way Ahead Is Closed	20
+02_03.DAT_018BF7	title_key	010866	TITLE.TXT_000460	２章・完	Chapter 2: End	8
 02_03.DAT_019744	render	00011E		ここ{keep:01}は、{speed:04}{tick}{speed:7F}海に面した海岸通り{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}商店街と呼ばれているけれ{keep:01}ど、{speed:04}{tick}{speed:7F}{nl}それほどお店があるわけ{keep:01}じゃない{keep:01}し、{speed:04}{tick}{speed:7F}{nl}{keep:01}あっても{speed:02}{tick}{speed:7F}似たり{keep:01}寄ったりの店ばかり{keep:01}だ。{page}で{keep:01}も、{speed:03}{tick}{speed:7F}潮風が気持ちい{keep:01}い。{speed:05}{tick}{speed:7F}{nl}浜辺もある{keep:01}し、{speed:04}{tick}{speed:7F}そこで寝たら{speed:02}{tick}{speed:7F}{nl}気持ちよさそうだな{keep:01}あ。{wait}さ{keep:01}て、{speed:04}{tick}{speed:7F}どこに行こ{keep:01}う？{wait}		358
 02_03.DAT_0198AE	render	00017D		{leading:05}海鮮問屋・{keep:01}シーラ{keep:02}グーン		31
 02_03.DAT_0198D1	render	00018D		クライパスの浜辺		16

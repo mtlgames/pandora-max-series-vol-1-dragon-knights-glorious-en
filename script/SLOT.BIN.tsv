@@ -1,7 +1,7 @@
 id	kind	refs	dup	jp	en	bytes
-SLOT.BIN_0001C0	casino			ＣＯＵＮＴ		10
-SLOT.BIN_0001CC	casino			ＢＯＮＵＳ		10
-SLOT.BIN_0001D8	casino			ＢＥＴ		6
-SLOT.BIN_0001E0	casino			ＥＸＩＴ		8
-SLOT.BIN_0001EC	casino			ＦＵＬＬ		8
-SLOT.BIN_0001F8	casino			ＳＴＡＲＴ		10
+SLOT.BIN_0001C0	casino			ＣＯＵＮＴ	COUNT	10
+SLOT.BIN_0001CC	casino			ＢＯＮＵＳ	BONUS	10
+SLOT.BIN_0001D8	casino			ＢＥＴ	BET	6
+SLOT.BIN_0001E0	casino			ＥＸＩＴ	EXIT	8
+SLOT.BIN_0001EC	casino			ＦＵＬＬ	FULL	8
+SLOT.BIN_0001F8	casino			ＳＴＡＲＴ	START	10

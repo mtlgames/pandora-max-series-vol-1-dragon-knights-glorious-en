@@ -1,21 +1,21 @@
 id	kind	refs	dup	jp	en	bytes
-01_00.DAT_008204	title_key	0057FD	TITLE.TXT_000212	１章・さらばライアン二等兵（エンディング１５）		46
-01_00.DAT_008251	title_key	00582D	TITLE.TXT_0002FC	２章・スラムの若き帝王（エンディング０６）		42
-01_00.DAT_00829A	title_key	00585D	TITLE.TXT_00033E	２章・きっとこの子も（エンディング０１）		40
-01_00.DAT_0082E1	title_key	00588D	TITLE.TXT_000368	２章・怪獣王ここにあり（エンディング０２）		42
-01_00.DAT_00832A	title_key	0058BD	TITLE.TXT_000394	２章・子供も伴侶も…（エンディング０３）		40
-01_00.DAT_008371	title_key	0058ED	TITLE.TXT_0003BE	２章・文通の末に（エンディング０８）		36
-01_00.DAT_0083B4	title_key	00591D	TITLE.TXT_0003E4	２章・名店ブルーグラス（エンディング０５）		42
-01_00.DAT_0083FD	title_key	00594D	TITLE.TXT_000410	２章・世界最強の漢（エンディング１３）		38
-01_00.DAT_008442	title_key	00597D	TITLE.TXT_000636	最終章・負け犬の身の程（エンディング２２）		42
-01_00.DAT_00848B	title_key	0059AD	TITLE.TXT_000438	２章・ヤミノサナギ（エンディング２１）		38
-01_00.DAT_0084D0	title_key	0059DD	TITLE.TXT_00050E	３章・壊れた連帯（エンディング２３）		36
-01_00.DAT_008513	title_key	005A0D	TITLE.TXT_000588	３章・最悪だ…（エンディング１７）		34
-01_00.DAT_008554	title_key	005A3D	TITLE.TXT_0005AC	３章・寂しげな瞳（エンディング２０）		36
-01_00.DAT_008597	title_key	005A6D	TITLE.TXT_0005D2	３章・小鳥さえも（エンディング１６）		36
-01_00.DAT_0085DA	title_key	005A9D	TITLE.TXT_000534	３章・不良リベンジ（エンディング１０）		38
-01_00.DAT_00861F	title_key	005ACD	TITLE.TXT_00055C	３章・逆襲のマディガン（エンディング１８）		42
-01_00.DAT_008684	title_key	005BA6	TITLE.TXT_000000	１章・妖精の少女		16
+01_00.DAT_008204	title_key	0057FD	TITLE.TXT_000212	１章・さらばライアン二等兵（エンディング１５）	Chapter 1: Farewell Private Ryan (Ending 15)	46
+01_00.DAT_008251	title_key	00582D	TITLE.TXT_0002FC	２章・スラムの若き帝王（エンディング０６）	Chapter 2: Young Slum King (Ending 06)	42
+01_00.DAT_00829A	title_key	00585D	TITLE.TXT_00033E	２章・きっとこの子も（エンディング０１）	Chapter 2: Surely This Child, Too (Ending 01)	40
+01_00.DAT_0082E1	title_key	00588D	TITLE.TXT_000368	２章・怪獣王ここにあり（エンディング０２）	Chapter 2: Monster King Is Here (Ending 02)	42
+01_00.DAT_00832A	title_key	0058BD	TITLE.TXT_000394	２章・子供も伴侶も…（エンディング０３）	Chapter 2: No Child, No Spouse... (Ending 03)	40
+01_00.DAT_008371	title_key	0058ED	TITLE.TXT_0003BE	２章・文通の末に（エンディング０８）	Chapter 2: After Many Letters (Ending 08)	36
+01_00.DAT_0083B4	title_key	00591D	TITLE.TXT_0003E4	２章・名店ブルーグラス（エンディング０５）	Chapter 2: The Famous Blue Grass (Ending 05)	42
+01_00.DAT_0083FD	title_key	00594D	TITLE.TXT_000410	２章・世界最強の漢（エンディング１３）	Chapter 2: World's Strongest Man (Ending 13)	38
+01_00.DAT_008442	title_key	00597D	TITLE.TXT_000636	最終章・負け犬の身の程（エンディング２２）	Final Chapter: A Loser's Place (Ending 22)	42
+01_00.DAT_00848B	title_key	0059AD	TITLE.TXT_000438	２章・ヤミノサナギ（エンディング２１）	Chapter 2: Chrysalis of Darkness (Ending 21)	38
+01_00.DAT_0084D0	title_key	0059DD	TITLE.TXT_00050E	３章・壊れた連帯（エンディング２３）	Chapter 3: Broken Solidarity (Ending 23)	36
+01_00.DAT_008513	title_key	005A0D	TITLE.TXT_000588	３章・最悪だ…（エンディング１７）	Chapter 3: This Is the Worst... (Ending 17)	34
+01_00.DAT_008554	title_key	005A3D	TITLE.TXT_0005AC	３章・寂しげな瞳（エンディング２０）	Chapter 3: Lonely Eyes (Ending 20)	36
+01_00.DAT_008597	title_key	005A6D	TITLE.TXT_0005D2	３章・小鳥さえも（エンディング１６）	Chapter 3: Even the Little Birds (Ending 16)	36
+01_00.DAT_0085DA	title_key	005A9D	TITLE.TXT_000534	３章・不良リベンジ（エンディング１０）	Chapter 3: The Punks' Revenge (Ending 10)	38
+01_00.DAT_00861F	title_key	005ACD	TITLE.TXT_00055C	３章・逆襲のマディガン（エンディング１８）	Chapter 3: Madigan Strikes Back (Ending 18)	42
+01_00.DAT_008684	title_key	005BA6	TITLE.TXT_000000	１章・妖精の少女	Chapter 1: The Fairy Girl	16
 01_00.DAT_008808	render	000074		{color:06}０７月２６日{keep:01}バー{keep:02}ジョン{color:07}{pause}		36
 01_00.DAT_008837	render	000116		牢屋の中から		12
 01_00.DAT_008847	render	000126		牢屋扉の前から		14

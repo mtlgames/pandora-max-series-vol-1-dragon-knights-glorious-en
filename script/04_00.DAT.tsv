@@ -1,11 +1,11 @@
 id	kind	refs	dup	jp	en	bytes
-04_00.DAT_00F30F	title_key	002118	TITLE.TXT_0005F8	最終章・いざ、聖地へ！		22
-04_00.DAT_00F895	title_key	003CCC	TITLE.TXT_0007FA	最終章・窮鼠のひと噛み		22
-04_00.DAT_00F9D3	title_key	0048FB	TITLE.TXT_000812	最終章・雑草の実力		18
-04_00.DAT_00FB3B	title_key	005317	TITLE.TXT_000826	最終章・超える者の名		20
-04_00.DAT_00FBCD	title_key	0056D9	TITLE.TXT_000812	最終章・雑草の実力		18
-04_00.DAT_00FCED	title_key	005E22	TITLE.TXT_000812	最終章・雑草の実力		18
-04_00.DAT_010A64	title_key	00CDD6	TITLE.TXT_000610	最終章・ドラゴンの聖地		22
+04_00.DAT_00F30F	title_key	002118	TITLE.TXT_0005F8	最終章・いざ、聖地へ！	Final Chapter: On to the Sanctuary!	22
+04_00.DAT_00F895	title_key	003CCC	TITLE.TXT_0007FA	最終章・窮鼠のひと噛み	Final Chapter: A Cornered Rat's Bite	22
+04_00.DAT_00F9D3	title_key	0048FB	TITLE.TXT_000812	最終章・雑草の実力	Final Chapter: The Strength of Weeds	18
+04_00.DAT_00FB3B	title_key	005317	TITLE.TXT_000826	最終章・超える者の名	Final Chapter: Name of One Who Surpasses	20
+04_00.DAT_00FBCD	title_key	0056D9	TITLE.TXT_000812	最終章・雑草の実力	Final Chapter: The Strength of Weeds	18
+04_00.DAT_00FCED	title_key	005E22	TITLE.TXT_000812	最終章・雑草の実力	Final Chapter: The Strength of Weeds	18
+04_00.DAT_010A64	title_key	00CDD6	TITLE.TXT_000610	最終章・ドラゴンの聖地	Final Chapter: Dragon Sanctuary	22
 04_00.DAT_010BBC	render	000049		０７月２７日{keep:01}バー{keep:02}ジョン{wait}		30
 04_00.DAT_010BDE	render	000069		{leading:00}{keep:01}ワールド{keep:01}マップ選択		27
 04_00.DAT_010BFD	render	000079		ババ{keep:01}リーニの大樹		19

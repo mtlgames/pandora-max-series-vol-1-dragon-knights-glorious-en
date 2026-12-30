@@ -1,8 +1,8 @@
 id	kind	refs	dup	jp	en	bytes
-03_02.DAT_005DB0	title_key	0009B3	TITLE.TXT_00046A	３章・日曜日の朝（１週目）		26
-03_02.DAT_005DE8	title_key	0009D7	TITLE.TXT_0008E2	３章・日曜日の朝（２週目）		26
-03_02.DAT_005E20	title_key	0009FB	TITLE.TXT_0008FE	３章・日曜日の朝（３週目）		26
-03_02.DAT_005E58	title_key	000A1F	TITLE.TXT_00091A	３章・日曜日の朝（４週目）		26
+03_02.DAT_005DB0	title_key	0009B3	TITLE.TXT_00046A	３章・日曜日の朝（１週目）	Chapter 3: Sunday Morning (Week 1)	26
+03_02.DAT_005DE8	title_key	0009D7	TITLE.TXT_0008E2	３章・日曜日の朝（２週目）	Chapter 3: Sunday Morning (Week 2)	26
+03_02.DAT_005E20	title_key	0009FB	TITLE.TXT_0008FE	３章・日曜日の朝（３週目）	Chapter 3: Sunday Morning (Week 3)	26
+03_02.DAT_005E58	title_key	000A1F	TITLE.TXT_00091A	３章・日曜日の朝（４週目）	Chapter 3: Sunday Morning (Week 4)	26
 03_02.DAT_0068FC	render	000B2E		今日は待ちに{keep:01}待った日曜日{keep:01}だ。{speed:04}{tick}{speed:7F}{nl}今日の予定は{keep:01}…。{wait}		65
 03_02.DAT_006941	render	000BB2		今日はマリ{keep:01}アンと会う約束{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}それ{keep:01}じゃ{keep:01}あ、{speed:02}{tick}{speed:7F}迎えに行く{keep:01}か。{wait}		89
 03_02.DAT_00699E	render	000D2F		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}おば{keep:02}さん、{speed:02}{tick}{speed:7F}{keep:01}こんにち{keep:01}は」{dedent}{wait}		70

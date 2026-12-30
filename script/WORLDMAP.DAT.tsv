@@ -1,14 +1,14 @@
 id	kind	refs	dup	jp	en	bytes
-WORLDMAP.DAT_001EF8	render	000169		名古屋		6
-WORLDMAP.DAT_001F02	render	0001A8		{keep:02}ニュー{keep:01}ヨーク		18
-WORLDMAP.DAT_001F18	render	0001E6		オ{keep:01}デッサ		11
-WORLDMAP.DAT_001F27	render	0002C2		{speed:00}名古屋だがや{nl}		17
-WORLDMAP.DAT_001F3C	render	0002D7		{keep:02}ちゃん{keep:01}ぽん屋{nl}		20
-WORLDMAP.DAT_001F54	render	0002E7		ういろう屋{nl}		12
-WORLDMAP.DAT_001F64	render	0002F7		エビフ{keep:02}リャー{nl}		17
-WORLDMAP.DAT_001F79	render	000311		{clear}{keep:02}ちゃん{keep:01}ぽん屋{wait}		22
-WORLDMAP.DAT_001F93	render	000361		{clear}ういろう屋{wait}		14
-WORLDMAP.DAT_001FA5	render	0003B1		{clear}エビフ{keep:02}リャー{wait}		19
-WORLDMAP.DAT_001FBC	render	00044D		オ{keep:01}デッサであるさ{wait}		21
-WORLDMAP.DAT_002035	render	00108E		画像選択エ{keep:01}ラー{pause}		19
-WORLDMAP.DAT_00204C	render	00118E		画像選択エ{keep:01}ラー{pause}		19
+WORLDMAP.DAT_001EF8	render	000169		名古屋	Nagoya	6
+WORLDMAP.DAT_001F02	render	0001A8		{keep:02}ニュー{keep:01}ヨーク	New York	18
+WORLDMAP.DAT_001F18	render	0001E6		オ{keep:01}デッサ	Odessa	11
+WORLDMAP.DAT_001F27	render	0002C2		{speed:00}名古屋だがや{nl}	This here's Nagoya, dontcha know!	17
+WORLDMAP.DAT_001F3C	render	0002D7		{keep:02}ちゃん{keep:01}ぽん屋{nl}	Champon Shop	20
+WORLDMAP.DAT_001F54	render	0002E7		ういろう屋{nl}	Uiro Shop	12
+WORLDMAP.DAT_001F64	render	0002F7		エビフ{keep:02}リャー{nl}	Fried Shramp	17
+WORLDMAP.DAT_001F79	render	000311		{clear}{keep:02}ちゃん{keep:01}ぽん屋{wait}	Champon Shop	22
+WORLDMAP.DAT_001F93	render	000361		{clear}ういろう屋{wait}	Uiro Shop	14
+WORLDMAP.DAT_001FA5	render	0003B1		{clear}エビフ{keep:02}リャー{wait}	Fried Shramp	19
+WORLDMAP.DAT_001FBC	render	00044D		オ{keep:01}デッサであるさ{wait}	This is Odessa, that it is.	21
+WORLDMAP.DAT_002035	render	00108E		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+WORLDMAP.DAT_00204C	render	00118E		画像選択エ{keep:01}ラー{pause}	Image selection error	19

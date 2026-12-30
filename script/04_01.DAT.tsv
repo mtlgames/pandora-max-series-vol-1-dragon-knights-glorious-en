@@ -1,9 +1,9 @@
 id	kind	refs	dup	jp	en	bytes
-04_01.DAT_0102B3	title_key	00A1BC	TITLE.TXT_000C6A	最終章・ババリーニの大樹		24
-04_01.DAT_010764	title_key	00CBBE	TITLE.TXT_000610	最終章・ドラゴンの聖地		22
-04_01.DAT_0107B5	title_key	00CC29	TITLE.TXT_000610	最終章・ドラゴンの聖地		22
-04_01.DAT_010807	title_key	00CC94	TITLE.TXT_000610	最終章・ドラゴンの聖地		22
-04_01.DAT_010949	title_key	00CEB8	TITLE.TXT_000610	最終章・ドラゴンの聖地		22
+04_01.DAT_0102B3	title_key	00A1BC	TITLE.TXT_000C6A	最終章・ババリーニの大樹	Final Chapter: Babarini's Great Tree	24
+04_01.DAT_010764	title_key	00CBBE	TITLE.TXT_000610	最終章・ドラゴンの聖地	Final Chapter: Dragon Sanctuary	22
+04_01.DAT_0107B5	title_key	00CC29	TITLE.TXT_000610	最終章・ドラゴンの聖地	Final Chapter: Dragon Sanctuary	22
+04_01.DAT_010807	title_key	00CC94	TITLE.TXT_000610	最終章・ドラゴンの聖地	Final Chapter: Dragon Sanctuary	22
+04_01.DAT_010949	title_key	00CEB8	TITLE.TXT_000610	最終章・ドラゴンの聖地	Final Chapter: Dragon Sanctuary	22
 04_01.DAT_010AB0	render	0001C8		１人で{keep:01}回ってみる		19
 04_01.DAT_010AC7	render	0001E4		{keep:01}ボーボと{keep:01}回ってみる		24
 04_01.DAT_010AE3	render	0001F4		グ{keep:01}リッ{keep:01}ケン隊長を探す		26

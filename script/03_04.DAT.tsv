@@ -1,8 +1,8 @@
 id	kind	refs	dup	jp	en	bytes
-03_04.DAT_013708	title_key	00C94B	TITLE.TXT_000AE8	３章・ソウルラバーズ（１週目）		30
-03_04.DAT_01374B	title_key	00C96F	TITLE.TXT_000B08	３章・ソウルラバーズ（２週目）		30
-03_04.DAT_01378E	title_key	00C993	TITLE.TXT_000B28	３章・ソウルラバーズ（３週目）		30
-03_04.DAT_0137D1	title_key	00C9B7	TITLE.TXT_000B48	３章・ソウルラバーズ（４週目）		30
+03_04.DAT_013708	title_key	00C94B	TITLE.TXT_000AE8	３章・ソウルラバーズ（１週目）	Chapter 3: Soul Lovers (Week 1)	30
+03_04.DAT_01374B	title_key	00C96F	TITLE.TXT_000B08	３章・ソウルラバーズ（２週目）	Chapter 3: Soul Lovers (Week 2)	30
+03_04.DAT_01378E	title_key	00C993	TITLE.TXT_000B28	３章・ソウルラバーズ（３週目）	Chapter 3: Soul Lovers (Week 3)	30
+03_04.DAT_0137D1	title_key	00C9B7	TITLE.TXT_000B48	３章・ソウルラバーズ（４週目）	Chapter 3: Soul Lovers (Week 4)	30
 03_04.DAT_013F0C	render	000233		女主人：{nl}{pair}「{indent}{spacing:00}うちは{keep:01}ね、{speed:04}{tick}{speed:7F}一般の人には商売してないから{keep:01}ね。{speed:05}{tick}{speed:7F}{spacing:01}{nl}アルバイトも必要ない{keep:01}し、{speed:04}{tick}{speed:7F}商売の邪魔だ{keep:01}よ、{speed:04}{tick}{speed:7F}{nl}邪{keep:01}魔。{pause}さ{keep:01}あ、{speed:04}{tick}{speed:7F}{keep:01}帰っ{keep:01}た、{speed:04}{tick}{speed:7F}{keep:01}帰っ{keep:02}た！」{dedent}{wait}		222
 03_04.DAT_013FEE	render	0002C6		{keep:01}そん{keep:01}な、{speed:04}{tick}{speed:7F}追い返さなくてもいいだ{keep:01}ろ。{speed:05}{tick}{speed:7F}{nl}言われなく{keep:01}たって帰る{keep:01}さ。{wait}		93
 03_04.DAT_01404F	render	000393		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}あ、{speed:04}{tick}{speed:7F}お{keep:01}前」{dedent}{wait}		57

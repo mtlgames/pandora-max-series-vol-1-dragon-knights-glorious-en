@@ -110,6 +110,10 @@ def boxes():
         key = key.split("#")[0]
         first, low = found.get(key, (group, int(px)))
         found[key] = first, min(low, int(px))
+    # single fields whose family limit is too strict, with the evidence in the third column
+    for line in (ROOT / "tbl/limits_local.tsv").read_text(encoding="utf-8").splitlines()[1:]:
+        key, px, _ = line.split("\t")
+        found[key] = found[key][0], int(px)
     return found
 
 

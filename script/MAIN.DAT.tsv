@@ -1,72 +1,72 @@
 id	kind	refs	dup	jp	en	bytes
-MAIN.DAT_004568	render	0000DE		{speed:00}設定を変更しまし{keep:01}た。{nl}他の{keep:01}ゲーム{keep:01}データを{keep:01}ロードした場合{keep:01}も、{nl}この設定が優先されるので注意してくださ{keep:01}い。{wait}		125
-MAIN.DAT_0045E9	render	000284		{speed:00}{spacing:00}{leading:00}実験		13
-MAIN.DAT_0045FA	render	000294		{speed:00}{spacing:00}{leading:00}環境設定		17
-MAIN.DAT_00460F	render	0002A4		一章		4
-MAIN.DAT_004617	render	0002B4		二章		4
-MAIN.DAT_00461F	render	0002C4		三章		4
-MAIN.DAT_004627	render	0002D4		四章		4
-MAIN.DAT_00462F	render	0002E4		ス{keep:01}タッフ		11
-MAIN.DAT_00463E	render	0002F4		お店		4
-MAIN.DAT_004646	render	000304		{keep:01}ワールド{keep:01}マップ		20
-MAIN.DAT_00465E	render	000314		２Ｄ{keep:01}マップ：{keep:01}ダン{keep:02}ジョン		31
+MAIN.DAT_004568	render	0000DE		{speed:00}設定を変更しまし{keep:01}た。{nl}他の{keep:01}ゲーム{keep:01}データを{keep:01}ロードした場合{keep:01}も、{nl}この設定が優先されるので注意してくださ{keep:01}い。{wait}	The settings have been changed. Please note that they take priority even if you load other game data.	125
+MAIN.DAT_0045E9	render	000284		{speed:00}{spacing:00}{leading:00}実験	Experiment	13
+MAIN.DAT_0045FA	render	000294		{speed:00}{spacing:00}{leading:00}環境設定	Settings	17
+MAIN.DAT_00460F	render	0002A4		一章	Chapter 1	4
+MAIN.DAT_004617	render	0002B4		二章	Chapter 2	4
+MAIN.DAT_00461F	render	0002C4		三章	Chapter 3	4
+MAIN.DAT_004627	render	0002D4		四章	Chapter 4	4
+MAIN.DAT_00462F	render	0002E4		ス{keep:01}タッフ	Staff	11
+MAIN.DAT_00463E	render	0002F4		お店	Shops	4
+MAIN.DAT_004646	render	000304		{keep:01}ワールド{keep:01}マップ	World map	20
+MAIN.DAT_00465E	render	000314		２Ｄ{keep:01}マップ：{keep:01}ダン{keep:02}ジョン	2D map: dungeon	31
 MAIN.DAT_004681	render	000324		戻る		4
-MAIN.DAT_004689	render	0004D4		{spacing:00}{leading:00}購入		10
-MAIN.DAT_004697	render	0004E4		{spacing:00}{leading:00}購入２		12
-MAIN.DAT_0046A7	render	0004F4		{spacing:00}{leading:00}売却		10
-MAIN.DAT_0046B5	render	000534		{spacing:00}{leading:00}ＷＭ：ドラ{keep:01}ゴンの聖地{pair}（地空{keep:01}海）		44
-MAIN.DAT_0046E5	render	000544		ＷＭ：ドラ{keep:01}ゴンの聖地{pair}（地空海{keep:01}洞）		40
-MAIN.DAT_004711	render	000554		ＷＭ：ドラ{keep:01}ゴンの聖地{pair}（地空海洞{keep:01}バ）		42
-MAIN.DAT_00473F	render	000564		２章ハルキリアス{keep:01}ワールド{keep:01}マップ		36
-MAIN.DAT_004767	render	000574		３章ハルキリアス{keep:01}ワールド{keep:01}マップ		36
+MAIN.DAT_004689	render	0004D4		{spacing:00}{leading:00}購入	Buy	10
+MAIN.DAT_004697	render	0004E4		{spacing:00}{leading:00}購入２	Buy 2	12
+MAIN.DAT_0046A7	render	0004F4		{spacing:00}{leading:00}売却	Sell	10
+MAIN.DAT_0046B5	render	000534		{spacing:00}{leading:00}ＷＭ：ドラ{keep:01}ゴンの聖地{pair}（地空{keep:01}海）	WM: Dragon Sanctuary (3 areas)	44
+MAIN.DAT_0046E5	render	000544		ＷＭ：ドラ{keep:01}ゴンの聖地{pair}（地空海{keep:01}洞）	WM: Dragon Sanctuary (cave)	40
+MAIN.DAT_004711	render	000554		ＷＭ：ドラ{keep:01}ゴンの聖地{pair}（地空海洞{keep:01}バ）	WM: Dragon Sanctuary (cave + tree)	42
+MAIN.DAT_00473F	render	000564		２章ハルキリアス{keep:01}ワールド{keep:01}マップ	Chapter 2 Harkilias world map	36
+MAIN.DAT_004767	render	000574		３章ハルキリアス{keep:01}ワールド{keep:01}マップ	Chapter 3 Harkilias world map	36
 MAIN.DAT_00478F	render	000584		戻る		4
-MAIN.DAT_004797	render	0005C4		{spacing:00}{leading:00}塔		8
-MAIN.DAT_0047A3	render	0005D4		サハ{keep:01}ギンの洞窟		17
-MAIN.DAT_0047B8	render	0005E4		ドラ{keep:01}ゴンの聖域への洞窟		25
-MAIN.DAT_0047D5	render	0005F4		崖		2
-MAIN.DAT_0047DB	render	000604		森１		4
-MAIN.DAT_0047E3	render	000614		森２		4
-MAIN.DAT_0047EB	render	000624		{keep:01}ワープ遺跡		13
+MAIN.DAT_004797	render	0005C4		{spacing:00}{leading:00}塔	Tower	8
+MAIN.DAT_0047A3	render	0005D4		サハ{keep:01}ギンの洞窟	Sahagin Cave	17
+MAIN.DAT_0047B8	render	0005E4		ドラ{keep:01}ゴンの聖域への洞窟	Cave to the Dragon Sanctuary	25
+MAIN.DAT_0047D5	render	0005F4		崖	Cliff	2
+MAIN.DAT_0047DB	render	000604		森１	Forest 1	4
+MAIN.DAT_0047E3	render	000614		森２	Forest 2	4
+MAIN.DAT_0047EB	render	000624		{keep:01}ワープ遺跡	Warp ruins	13
 MAIN.DAT_0047FC	render	000634		戻る		4
-MAIN.DAT_004804	render	000674		{spacing:00}{leading:00}磨きアルバイト		20
-MAIN.DAT_00481C	render	000684		{spacing:00}{leading:00}３Ｄ迷路		14
-MAIN.DAT_00482E	render	000694		{spacing:00}{leading:00}斬１００		14
-MAIN.DAT_004840	render	0006A4		{spacing:00}{leading:00}注文		10
-MAIN.DAT_00484E	render	0006B4		難しい注文		10
+MAIN.DAT_004804	render	000674		{spacing:00}{leading:00}磨きアルバイト	Polishing job	20
+MAIN.DAT_00481C	render	000684		{spacing:00}{leading:00}３Ｄ迷路	3D maze	14
+MAIN.DAT_00482E	render	000694		{spacing:00}{leading:00}斬１００	Slash 100	14
+MAIN.DAT_004840	render	0006A4		{spacing:00}{leading:00}注文	Orders	10
+MAIN.DAT_00484E	render	0006B4		難しい注文	Hard orders	10
 MAIN.DAT_00485C	render	0006C4		ブ{keep:01}ラック{keep:02}ジャック		22
-MAIN.DAT_004876	render	0006D4		{keep:01}ポー{keep:01}カー		14
-MAIN.DAT_004888	render	0006E4		ス{keep:01}ロット		11
+MAIN.DAT_004876	render	0006D4		{keep:01}ポー{keep:01}カー	Poker	14
+MAIN.DAT_004888	render	0006E4		ス{keep:01}ロット	Slots	11
 MAIN.DAT_004897	render	0006F4		戻る		4
-MAIN.DAT_00489F	render	000734		{spacing:00}{leading:00}背景		10
-MAIN.DAT_0048AD	render	000744		近景１ダイク		12
-MAIN.DAT_0048BD	render	000754		近景２相手		10
-MAIN.DAT_0048CB	render	000764		相手設定		8
-MAIN.DAT_0048D7	render	000774		相性度{keep:01}アップ		15
+MAIN.DAT_00489F	render	000734		{spacing:00}{leading:00}背景	Background	10
+MAIN.DAT_0048AD	render	000744		近景１ダイク	Close view 1: Daik	12
+MAIN.DAT_0048BD	render	000754		近景２相手	Close view 2: partner	10
+MAIN.DAT_0048CB	render	000764		相手設定	Set partner	8
+MAIN.DAT_0048D7	render	000774		相性度{keep:01}アップ	Raise affinity	15
 MAIN.DAT_0048EA	render	000784		戻る		4
-MAIN.DAT_0048F2	render	000794		{keep:01}ティナに売る		15
-MAIN.DAT_004905	render	0010C5		{spacing:00}{leading:00}チコ		10
+MAIN.DAT_0048F2	render	000794		{keep:01}ティナに売る	Sell to Tina	15
+MAIN.DAT_004905	render	0010C5		{spacing:00}{leading:00}チコ	Chico	10
 MAIN.DAT_004913	render	0010D5		{keep:01}ボーボ		9
 MAIN.DAT_004920	render	0010E5		リリス		6
-MAIN.DAT_00492A	render	0010F5		{keep:01}パット		9
-MAIN.DAT_004937	render	001105		パトリシア		10
+MAIN.DAT_00492A	render	0010F5		{keep:01}パット	Pat	9
+MAIN.DAT_004937	render	001105		パトリシア	Patricia	10
 MAIN.DAT_004945	render	001115		マリ{keep:01}アン		11
-MAIN.DAT_004954	render	001125		{keep:01}ティナ		9
-MAIN.DAT_004961	render	001135		{keep:01}ポー{keep:01}チェ		14
-MAIN.DAT_004973	render	001145		一人		4
-MAIN.DAT_00497B	render	001AF0		{spacing:00}{leading:00}武器屋でバイト		20
-MAIN.DAT_004993	render	001B00		防具屋でバイト		14
-MAIN.DAT_0049A5	render	001B10		道具屋でバイト		14
-MAIN.DAT_0049B7	render	001B20		雑貨屋でバイト		14
-MAIN.DAT_0049C9	render	001B30		キカでバイト		12
-MAIN.DAT_0049D9	render	001B40		キカ２でバイト		14
-MAIN.DAT_0049EB	render	001B50		シレナでバイト		14
+MAIN.DAT_004954	render	001125		{keep:01}ティナ	Tina	9
+MAIN.DAT_004961	render	001135		{keep:01}ポー{keep:01}チェ	Porche	14
+MAIN.DAT_004973	render	001145		一人	Alone	4
+MAIN.DAT_00497B	render	001AF0		{spacing:00}{leading:00}武器屋でバイト	Job at the weapon shop	20
+MAIN.DAT_004993	render	001B00		防具屋でバイト	Job at the armor shop	14
+MAIN.DAT_0049A5	render	001B10		道具屋でバイト	Job at the item shop	14
+MAIN.DAT_0049B7	render	001B20		雑貨屋でバイト	Job at the general store	14
+MAIN.DAT_0049C9	render	001B30		キカでバイト	Job at Kika	12
+MAIN.DAT_0049D9	render	001B40		キカ２でバイト	Job at Kika 2	14
+MAIN.DAT_0049EB	render	001B50		シレナでバイト	Job at Sirena	14
 MAIN.DAT_0049FD	render	001B60		戻る		4
-MAIN.DAT_004A05	render	001FEC		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お疲れ様でし{keep:01}た、{speed:04}{tick}{speed:7F}{nl}{speed:05}{tick}{speed:7F}{keep:01}えー{keep:01}と、{speed:04}{tick}{speed:7F}注文を{nl}正しく取れたの{keep:01}が、{decimal:22}{keep:01}回、{speed:04}{tick}{speed:7F}{nl}		140
-MAIN.DAT_004A95	render	00200B		間違えたのが{decimal:22}回でし{keep:01}た」{dedent}{wait}		32
-MAIN.DAT_004AB9	render	002118		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}えー{keep:01}と、{speed:02}{tick}{speed:7F}注文を正しく取れたの{keep:01}が、{speed:03}{tick}{speed:7F}{nl}{decimal:22}{keep:01}回、{speed:03}{tick}{speed:7F}		104
-MAIN.DAT_004B25	render	002137		間違えたのが{decimal:22}回{keep:01}よ」{dedent}{wait}		28
-MAIN.DAT_004BA5	render	002E14		画像選択エ{keep:01}ラー{pause}		19
-MAIN.DAT_004BBC	render	002F14		画像選択エ{keep:01}ラー{pause}		19
+MAIN.DAT_004A05	render	001FEC		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お疲れ様でし{keep:01}た、{speed:04}{tick}{speed:7F}{nl}{speed:05}{tick}{speed:7F}{keep:01}えー{keep:01}と、{speed:04}{tick}{speed:7F}注文を{nl}正しく取れたの{keep:01}が、{decimal:22}{keep:01}回、{speed:04}{tick}{speed:7F}{nl}	Thank you for all your hard work. Let me see, you took [dec22] orders correctly,	140
+MAIN.DAT_004A95	render	00200B		間違えたのが{decimal:22}回でし{keep:01}た」{dedent}{wait}	and you got [dec22] wrong.	32
+MAIN.DAT_004AB9	render	002118		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}えー{keep:01}と、{speed:02}{tick}{speed:7F}注文を正しく取れたの{keep:01}が、{speed:03}{tick}{speed:7F}{nl}{decimal:22}{keep:01}回、{speed:03}{tick}{speed:7F}	Let me see. You took [dec22] orders correctly,	104
+MAIN.DAT_004B25	render	002137		間違えたのが{decimal:22}回{keep:01}よ」{dedent}{wait}	and got [dec22] wrong, you know.	28
+MAIN.DAT_004BA5	render	002E14		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+MAIN.DAT_004BBC	render	002F14		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MAIN.DAT_004BD3	render	003B57		{keep:01}セーブします{keep:01}か？		22
 MAIN.DAT_004BED	render	003B8B		する		4
 MAIN.DAT_004BF5	render	003B9B		しない		6

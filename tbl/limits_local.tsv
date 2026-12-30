@@ -1,0 +1,18 @@
+id	px	why
+MINI3D.BIN_000240	68	left and right labels are 71 px apart (xy:47), nothing right of the second for 82 px: work/marker/extra/maze_help/final.png
+MINI3D.BIN_0002F0	68	same string, idle state
+MINI3D.BIN_00034C	68	same string, left lit
+MINI3D.BIN_0003D8	68	same string, right lit
+SLPS_023.91_0003D8	108	full name on the status page, x50 to the HP label at x160: work/states/camp_status.png
+SLPS_023.91_000438	108	same field
+SLPS_023.91_000468	108	same field
+SLPS_023.91_000498	108	same field
+SLPS_023.91_0004C8	108	same field
+SLPS_023.91_000AEC	100	label at x148, its number starts at x258: work/states/camp_status.png
+SLPS_023.91_000C38	46	phase 7 moves the item names from x176 to x188: work/states/camp_equip.png
+SLPS_023.91_000CCC	46	phase 7 moves the item names from x176 to x188
+SLPS_023.91_000CDC	46	phase 7 moves the item names from x176 to x188
+SLPS_023.91_000C54	156	button help at x160 up to the right edge x316: work/states/camp_equip.png
+SLPS_023.91_000C84	176	item help at x140 up to the right edge x316
+SLPS_023.91_000E90	80	ends at x79, the HP label starts at x80
+BATTLE.BIN_011038	44	commands are 60 px apart (xy16 20, 5C, 98, D4) and the cursor needs 16

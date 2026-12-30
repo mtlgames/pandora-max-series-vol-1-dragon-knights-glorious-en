@@ -7,6 +7,6 @@ NAME.BIN_000D48	grid	000C78		ナニヌネノ　ァィゥェォ　パピプペポ
 NAME.BIN_000D7A	grid	000C7C		ハヒフヘホ　ャュョッー　！？!?・　　４５６７８９{nl}		50
 NAME.BIN_000DC3	name			{clear}{xy:0004}＿＿＿＿＿＿＿＿{xy:5A04}＿＿＿＿＿＿＿＿{xy:0000}{string}{xy:5A00}{string}		54
 NAME.BIN_000DFA	name			{clear}{xy:0004}＿＿＿＿＿＿＿＿{xy:0000}{string}		28
-NAME.BIN_000E17	name			無効な名前です。再入力してください。		36
-NAME.BIN_000E3C	name			よろしいですか？　{color:04}○{color:07}：はい　　{color:01}×{color:07}：いいえ		52
-NAME.BIN_000E71	name			{color:04}○{color:07}：入力　{color:01}×{color:07}：後退　{color:02}△{color:07}：挿入　{color:05}□{color:07}：削除{nl}{spacing:FF}ＳＴＡＲＴ{spacing:00}：決定　Ｌ１＆Ｒ１：カーソル		108
+NAME.BIN_000E17	name			無効な名前です。再入力してください。	That name can't be used. Please try again.	36
+NAME.BIN_000E3C	name			よろしいですか？　{color:04}○{color:07}：はい　　{color:01}×{color:07}：いいえ	Is this all right?  {color:04}○{color:07}: Yes    {color:01}×{color:07}: No	52
+NAME.BIN_000E71	name			{color:04}○{color:07}：入力　{color:01}×{color:07}：後退　{color:02}△{color:07}：挿入　{color:05}□{color:07}：削除{nl}{spacing:FF}ＳＴＡＲＴ{spacing:00}：決定　Ｌ１＆Ｒ１：カーソル	{color:04}○{color:07}: Enter  {color:01}×{color:07}: Back  {color:02}△{color:07}: Insert  {color:05}□{color:07}: Delete{nl}{spacing:FF}START{spacing:00}: Done  L1 & R1: Cursor	108

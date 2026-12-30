@@ -1,20 +1,20 @@
 id	kind	refs	dup	jp	en	bytes
-03_07.DAT_005688	title_key	00005E	TITLE.TXT_000936	２章・ソウルラバーズ（到着初日）		32
-03_07.DAT_0056CC	title_key	000082	TITLE.TXT_000958	２章・ソウルラバーズ（到着２日目）		34
-03_07.DAT_005712	title_key	0000A6	TITLE.TXT_00097C	２章・ソウルラバーズ（到着３日目）		34
-03_07.DAT_005758	title_key	0000CA	TITLE.TXT_0009A0	２章・ソウルラバーズ（到着４日目）		34
-03_07.DAT_00579E	title_key	000101	TITLE.TXT_000AE8	３章・ソウルラバーズ（１週目）		30
-03_07.DAT_0057E1	title_key	000125	TITLE.TXT_000B08	３章・ソウルラバーズ（２週目）		30
-03_07.DAT_005824	title_key	000149	TITLE.TXT_000B28	３章・ソウルラバーズ（３週目）		30
-03_07.DAT_005867	title_key	00016D	TITLE.TXT_000B48	３章・ソウルラバーズ（４週目）		30
-03_07.DAT_005962	title_key	0004FD	TITLE.TXT_000936	２章・ソウルラバーズ（到着初日）		32
-03_07.DAT_0059A6	title_key	000521	TITLE.TXT_000958	２章・ソウルラバーズ（到着２日目）		34
-03_07.DAT_0059EC	title_key	000545	TITLE.TXT_00097C	２章・ソウルラバーズ（到着３日目）		34
-03_07.DAT_005A32	title_key	000569	TITLE.TXT_0009A0	２章・ソウルラバーズ（到着４日目）		34
-03_07.DAT_005A78	title_key	000594	TITLE.TXT_000AE8	３章・ソウルラバーズ（１週目）		30
-03_07.DAT_005ABB	title_key	0005B8	TITLE.TXT_000B08	３章・ソウルラバーズ（２週目）		30
-03_07.DAT_005AFE	title_key	0005DC	TITLE.TXT_000B28	３章・ソウルラバーズ（３週目）		30
-03_07.DAT_005B41	title_key	000600	TITLE.TXT_000B48	３章・ソウルラバーズ（４週目）		30
+03_07.DAT_005688	title_key	00005E	TITLE.TXT_000936	２章・ソウルラバーズ（到着初日）	Chapter 2: Soul Lovers (Day 1)	32
+03_07.DAT_0056CC	title_key	000082	TITLE.TXT_000958	２章・ソウルラバーズ（到着２日目）	Chapter 2: Soul Lovers (Day 2)	34
+03_07.DAT_005712	title_key	0000A6	TITLE.TXT_00097C	２章・ソウルラバーズ（到着３日目）	Chapter 2: Soul Lovers (Day 3)	34
+03_07.DAT_005758	title_key	0000CA	TITLE.TXT_0009A0	２章・ソウルラバーズ（到着４日目）	Chapter 2: Soul Lovers (Day 4)	34
+03_07.DAT_00579E	title_key	000101	TITLE.TXT_000AE8	３章・ソウルラバーズ（１週目）	Chapter 3: Soul Lovers (Week 1)	30
+03_07.DAT_0057E1	title_key	000125	TITLE.TXT_000B08	３章・ソウルラバーズ（２週目）	Chapter 3: Soul Lovers (Week 2)	30
+03_07.DAT_005824	title_key	000149	TITLE.TXT_000B28	３章・ソウルラバーズ（３週目）	Chapter 3: Soul Lovers (Week 3)	30
+03_07.DAT_005867	title_key	00016D	TITLE.TXT_000B48	３章・ソウルラバーズ（４週目）	Chapter 3: Soul Lovers (Week 4)	30
+03_07.DAT_005962	title_key	0004FD	TITLE.TXT_000936	２章・ソウルラバーズ（到着初日）	Chapter 2: Soul Lovers (Day 1)	32
+03_07.DAT_0059A6	title_key	000521	TITLE.TXT_000958	２章・ソウルラバーズ（到着２日目）	Chapter 2: Soul Lovers (Day 2)	34
+03_07.DAT_0059EC	title_key	000545	TITLE.TXT_00097C	２章・ソウルラバーズ（到着３日目）	Chapter 2: Soul Lovers (Day 3)	34
+03_07.DAT_005A32	title_key	000569	TITLE.TXT_0009A0	２章・ソウルラバーズ（到着４日目）	Chapter 2: Soul Lovers (Day 4)	34
+03_07.DAT_005A78	title_key	000594	TITLE.TXT_000AE8	３章・ソウルラバーズ（１週目）	Chapter 3: Soul Lovers (Week 1)	30
+03_07.DAT_005ABB	title_key	0005B8	TITLE.TXT_000B08	３章・ソウルラバーズ（２週目）	Chapter 3: Soul Lovers (Week 2)	30
+03_07.DAT_005AFE	title_key	0005DC	TITLE.TXT_000B28	３章・ソウルラバーズ（３週目）	Chapter 3: Soul Lovers (Week 3)	30
+03_07.DAT_005B41	title_key	000600	TITLE.TXT_000B48	３章・ソウルラバーズ（４週目）	Chapter 3: Soul Lovers (Week 4)	30
 03_07.DAT_0064DC	render	0002A7		{keep:01}チャ{keep:01}ランポ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}よーこ{keep:01}そ、{speed:03}{tick}{speed:7F}い{keep:01}らっ{keep:01}しゃいな{keep:05}のーーーー！{speed:04}{tick}{speed:7F}{nl}ここ{keep:01}は、{speed:03}{tick}{speed:7F}カグ{keep:01}ランテスで最大規模を誇る{speed:03}{tick}{speed:7F}{nl}{pair}『{indent}ドラ{keep:01}ゴンナイツ・{keep:02}ファンクラ{keep:01}ブ』{dedent}な{keep:02}のー！{page}名前は{speed:02}{tick}{speed:7F}{pair}『{indent}ソウルラ{keep:01}バーズ』{keep:01}{dedent}、{speed:03}{tick}{speed:7F}{keep:01}とっても{keep:01}カッコ{nl}イイな{keep:03}のーー！　{speed:05}{tick}{speed:7F}そし{keep:01}て、{speed:03}{tick}{speed:7F}あたしの名前は{speed:02}{tick}{speed:7F}{nl}{keep:01}チャ{keep:01}ランポな{keep:05}のーーーー！　{speed:05}{tick}{speed:7F}それ{keep:01}で、{speed:03}{tick}{speed:7F}この{nl}{keep:02}ファンクラブの会長{keep:01}さんな{keep:05}のーーーー！{page}だから{speed:02}{tick}{speed:7F}知りたい情報を{speed:02}{tick}{speed:7F}選ぶのな{keep:03}のー！」{dedent}{wait}		543
 03_07.DAT_0066FF	render	0002F0		{leading:05}ドラ{keep:01}ゴンナイツの歴史		26
 03_07.DAT_00671D	render	000300		ドラ{keep:01}ゴンナイツの体制		23

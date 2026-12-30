@@ -1,17 +1,17 @@
 id	kind	refs	dup	jp	en	bytes
-POKER.BIN_000184	casino			ＢＥＴ		6
-POKER.BIN_00018C	casino			ＥＸＩＴ		8
-POKER.BIN_000198	casino			ＦＵＬＬ		8
-POKER.BIN_0001A4	casino			ＤＲＡＷ		8
-POKER.BIN_0001B0	casino			ＨＯＬＤ		8
-POKER.BIN_0001D0	casino			ＬＯＳＥ		8
-POKER.BIN_0001DC	casino			ＢＩＧ＆ＳＭＡＬＬ		18
-POKER.BIN_0001F0	casino			ＲＥＤ＆ＢＬＡＣＫ		18
-POKER.BIN_000204	casino			ＰＡＹＯＵＴ		12
-POKER.BIN_000214	casino			ＢＩＧ		6
-POKER.BIN_00021C	casino			ＳＭＡＬＬ		10
-POKER.BIN_000228	casino			ＷＩＮ		6
-POKER.BIN_000230	casino			ＴＲＹ		6
-POKER.BIN_000238	casino			ＰＡＹ		6
-POKER.BIN_00025C	casino			ＲＥＤ		6
-POKER.BIN_000264	casino			ＢＬＡＣＫ		10
+POKER.BIN_000184	casino			ＢＥＴ	BET	6
+POKER.BIN_00018C	casino			ＥＸＩＴ	EXIT	8
+POKER.BIN_000198	casino			ＦＵＬＬ	FULL	8
+POKER.BIN_0001A4	casino			ＤＲＡＷ	DRAW	8
+POKER.BIN_0001B0	casino			ＨＯＬＤ	HOLD	8
+POKER.BIN_0001D0	casino			ＬＯＳＥ	LOSE	8
+POKER.BIN_0001DC	casino			ＢＩＧ＆ＳＭＡＬＬ	BIG & SMALL	18
+POKER.BIN_0001F0	casino			ＲＥＤ＆ＢＬＡＣＫ	RED & BLACK	18
+POKER.BIN_000204	casino			ＰＡＹＯＵＴ	PAYOUT	12
+POKER.BIN_000214	casino			ＢＩＧ	BIG	6
+POKER.BIN_00021C	casino			ＳＭＡＬＬ	SMALL	10
+POKER.BIN_000228	casino			ＷＩＮ	WIN	6
+POKER.BIN_000230	casino			ＴＲＹ	TRY	6
+POKER.BIN_000238	casino			ＰＡＹ	PAY	6
+POKER.BIN_00025C	casino			ＲＥＤ	RED	6
+POKER.BIN_000264	casino			ＢＬＡＣＫ	BLACK	10

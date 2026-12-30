@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
-03_08.DAT_008BE3	title_key	0008EA	TITLE.TXT_000CEA	３章・筆記試験前夜		18
-03_08.DAT_008EA8	title_key	0019D6	TITLE.TXT_000504	３章・完		8
+03_08.DAT_008BE3	title_key	0008EA	TITLE.TXT_000CEA	３章・筆記試験前夜	Chapter 3: Night Before the Written Exam	18
+03_08.DAT_008EA8	title_key	0019D6	TITLE.TXT_000504	３章・完	Chapter 3: End	8
 03_08.DAT_00AAAC	render	0003D9		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}寝言いうと{keep:01}らん{keep:01}と、{speed:02}{tick}{speed:7F}{keep:01}さっさと起き{keep:01}ろ、{speed:04}{tick}{speed:7F}{nl}このボ{keep:01}ケ！　{speed:05}{tick}{speed:7F}遅刻した{keep:01}ら、{speed:03}{tick}{speed:7F}腕立て１００回{nl}や{keep:01}で。{speed:05}{tick}{speed:7F}{keep:01}さっさと支度{keep:01}せー{keep:02}や！」{dedent}{wait}		200
 03_08.DAT_00AB78	render	0003F9		も{keep:01}う、{speed:04}{tick}{speed:7F}{keep:01}そんな時間{keep:01}か。{speed:05}{tick}{speed:7F}僕は飛び起きる{keep:01}と、{speed:04}{tick}{speed:7F}{nl}急いで支度を済ま{keep:01}せ、{speed:04}{tick}{speed:7F}朝礼に向{keep:01}かっ{keep:01}た。{wait}		131
 03_08.DAT_00ABFF	render	0005E2		{keep:01}タートス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}諸{keep:01}君、{speed:04}{tick}{speed:7F}お早{keep:01}う。{speed:05}{tick}{speed:7F}先週{keep:01}末、{speed:04}{tick}{speed:7F}めでたく研修生{nl}が２００名を{keep:01}切っ{keep:01}た。{speed:05}{tick}{speed:7F}今年{keep:01}は、{speed:04}{tick}{speed:7F}脱落者が{nl}異常に多{keep:01}い。{speed:05}{tick}{speed:7F}昨年の３倍の{keep:01}ペース{keep:01}だ。{page}いか{keep:01}に、{speed:03}{tick}{speed:7F}お前たちがクズで腰抜けかが{nl}わかるというものだ{keep:01}な。{speed:05}{tick}{speed:7F}我々{keep:01}も、{speed:04}{tick}{speed:7F}{keep:01}そんな{nl}腰抜けたちにたらたらと付き{keep:01}合っている{nl}暇はな{keep:01}い。{pause}{keep:01}よっ{keep:01}て、{speed:04}{tick}{speed:7F}さらに腰抜けに現実{nl}の厳しさを{keep:01}知ってもらうた{keep:01}め、{speed:04}{tick}{speed:7F}今週から{nl}カリ{keep:01}キュラムを基礎訓練より実地訓練へ{nl}と移すことにし{keep:01}た」{dedent}{wait}		542

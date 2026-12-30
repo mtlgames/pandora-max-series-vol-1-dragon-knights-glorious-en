@@ -1,15 +1,15 @@
 id	kind	refs	dup	jp	en	bytes
-HARUKI_3.WDT_003D30	render	000F5C		画像選択エ{keep:01}ラー{pause}		19
-HARUKI_3.WDT_003D47	render	00105C		画像選択エ{keep:01}ラー{pause}		19
+HARUKI_3.WDT_003D30	render	000F5C		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+HARUKI_3.WDT_003D47	render	00105C		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 HARUKI_3.WDT_003D5E	render	001C9F		{keep:01}セーブします{keep:01}か？		22
 HARUKI_3.WDT_003D78	render	001CD3		する		4
 HARUKI_3.WDT_003D80	render	001CE3		しない		6
-HARUKI_3.WDT_003D96	render	001DDD		{speed:00}サラ{keep:01}シュ{keep:01}タン城		23
-HARUKI_3.WDT_003DB1	render	001EEB		{speed:00}カ{keep:01}ノン園御屋敷街		22
-HARUKI_3.WDT_003DCB	render	001FFA		{speed:00}{keep:01}デュ{keep:01}ポン大公園		23
-HARUKI_3.WDT_003DE6	render	00210A		{speed:00}{keep:01}ディルコ商店街		20
-HARUKI_3.WDT_003DFE	render	00221C		{speed:00}ドラ{keep:01}ゴンナイツ宿舎		24
-HARUKI_3.WDT_003E1A	render	00232F		{speed:00}{keep:01}ザー{keep:01}レン住宅街		23
-HARUKI_3.WDT_003E35	render	002445		{speed:00}{keep:01}ロンゴ海商店街		20
-HARUKI_3.WDT_003E4D	render	002559		{speed:00}アルル商店街		15
-HARUKI_3.WDT_003E60	render	00266E		{speed:00}ハルキリアス港		17
+HARUKI_3.WDT_003D96	render	001DDD		{speed:00}サラ{keep:01}シュ{keep:01}タン城	Sarashtan Castle	23
+HARUKI_3.WDT_003DB1	render	001EEB		{speed:00}カ{keep:01}ノン園御屋敷街	Canon Garden Estates	22
+HARUKI_3.WDT_003DCB	render	001FFA		{speed:00}{keep:01}デュ{keep:01}ポン大公園	Dupont Grand Park	23
+HARUKI_3.WDT_003DE6	render	00210A		{speed:00}{keep:01}ディルコ商店街	Dilco Shopping Street	20
+HARUKI_3.WDT_003DFE	render	00221C		{speed:00}ドラ{keep:01}ゴンナイツ宿舎	Dragon Knights Dormitory	24
+HARUKI_3.WDT_003E1A	render	00232F		{speed:00}{keep:01}ザー{keep:01}レン住宅街	Zahlen Residential District	23
+HARUKI_3.WDT_003E35	render	002445		{speed:00}{keep:01}ロンゴ海商店街	Longo Sea Shopping Street	20
+HARUKI_3.WDT_003E4D	render	002559		{speed:00}アルル商店街	Arles Shopping Street	15
+HARUKI_3.WDT_003E60	render	00266E		{speed:00}ハルキリアス港	Harkilias Harbor	17

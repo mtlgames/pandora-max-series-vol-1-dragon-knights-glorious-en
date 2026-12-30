@@ -1,8 +1,8 @@
 id	kind	refs	dup	jp	en	bytes
-01_02.DAT_00BD54	title_key	000F07	TITLE.TXT_000024	１章・旅立ち！		14
-01_02.DAT_00C7FB	title_key	004F5F	TITLE.TXT_00005C	１章・グーリコを追って		22
-01_02.DAT_00CDF7	title_key	007BA2	TITLE.TXT_000C48	１章・完		8
-01_02.DAT_00D216	title_key	00909C	TITLE.TXT_00083C	１章・親友グーリコ		18
+01_02.DAT_00BD54	title_key	000F07	TITLE.TXT_000024	１章・旅立ち！	Chapter 1: Setting Out!	14
+01_02.DAT_00C7FB	title_key	004F5F	TITLE.TXT_00005C	１章・グーリコを追って	Chapter 1: Chasing Gooriko	22
+01_02.DAT_00CDF7	title_key	007BA2	TITLE.TXT_000C48	１章・完	Chapter 1: End	8
+01_02.DAT_00D216	title_key	00909C	TITLE.TXT_00083C	１章・親友グーリコ	Chapter 1: My Best Friend Gooriko	18
 01_02.DAT_00D6A0	render	000CAD		剣		2
 01_02.DAT_00D6A6	render	000CBA		鎧		2
 01_02.DAT_00D6AC	render	000CC7		金貨		4

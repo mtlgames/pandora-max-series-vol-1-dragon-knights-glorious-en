@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
-MF059.DAT_002FE7	title_key	000277	TITLE.TXT_000C52	３章・ガムリンの森・泉		22
-MF059.DAT_00301E	title_key	0002CF	TITLE.TXT_000C52	３章・ガムリンの森・泉		22
+MF059.DAT_002FE7	title_key	000277	TITLE.TXT_000C52	３章・ガムリンの森・泉	Chapter 3: Gamlin Forest: The Spring	22
+MF059.DAT_00301E	title_key	0002CF	TITLE.TXT_000C52	３章・ガムリンの森・泉	Chapter 3: Gamlin Forest: The Spring	22
 MF059.DAT_00334C	render	000188		泉があ{keep:01}る。{speed:05}{tick}{speed:7F}{keep:01}飲んでみる{keep:01}か？{wait}		43
 MF059.DAT_00337B	render	0001C3		飲む		4
 MF059.DAT_003383	render	0001D3		飲まない		8

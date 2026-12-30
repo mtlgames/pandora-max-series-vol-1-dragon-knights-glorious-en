@@ -64,13 +64,13 @@ TAKARA.DAT_00B231	render	001151		{color:06}星の鍵{color:7F}　		14
 TAKARA.DAT_00B243	render	00115C		を{nl}{keep:01}持ってい{keep:01}る。{nl}		24
 TAKARA.DAT_00B25F	render	001189		この中のどれが正しいかは分からな{keep:01}い。{nl}も{keep:01}し、間{keep:01}違った鍵を{keep:01}使ってしまう{keep:01}と、{nl}宝箱は無く{keep:01}なっ{keep:01}ちゃう{keep:01}ぞ。{page}{keep:03}うーん、どの鍵を使おう{keep:01}か？{wait}		158
 TAKARA.DAT_00B301	render	00119B		{keep:03}うーん、どの鍵を使おう{keep:01}か？{wait}		34
-TAKARA.DAT_00B327	render	0012F7		太陽の鍵		8
-TAKARA.DAT_00B333	render	00132A		月の鍵		6
-TAKARA.DAT_00B33D	render	00135D		星の鍵		6
+TAKARA.DAT_00B327	render	0012F7		太陽の鍵	Sun Key	8
+TAKARA.DAT_00B333	render	00132A		月の鍵	Moon Key	6
+TAKARA.DAT_00B33D	render	00135D		星の鍵	Star Key	6
 TAKARA.DAT_00B347	render	00136D		{keep:01}やっぱりやめる		17
 TAKARA.DAT_00B35C	render	001394		{leading:05}太陽の鍵		11
-TAKARA.DAT_00B36B	render	0013A4		月の鍵		6
-TAKARA.DAT_00B375	render	0013B4		星の鍵		6
+TAKARA.DAT_00B36B	render	0013A4		月の鍵	Moon Key	6
+TAKARA.DAT_00B375	render	0013B4		星の鍵	Star Key	6
 TAKARA.DAT_00B37F	render	0013C4		{keep:01}やっぱりやめる		17
 TAKARA.DAT_00B394	render	00144F		{keep:01}今、僕が{keep:01}持っている鍵{keep:01}は、{nl}		35
 TAKARA.DAT_00B3BB	render	00148C		{color:06}太陽の鍵{color:7F}		14

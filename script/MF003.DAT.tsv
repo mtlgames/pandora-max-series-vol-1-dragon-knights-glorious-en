@@ -1,5 +1,5 @@
 id	kind	refs	dup	jp	en	bytes
-MF003.DAT_002F89	title_key	00041E	TITLE.TXT_00008C	１章・サハギンの洞窟内		22
+MF003.DAT_002F89	title_key	00041E	TITLE.TXT_00008C	１章・サハギンの洞窟内	Chapter 1: Inside the Sahagin Cave	22
 MF003.DAT_0032BC	render	000156		壁か{keep:01}ら、{speed:03}{tick}{speed:7F}赤い色をした水がしみ出してきて{nl}{spacing:00}い{keep:01}る。{pause}{keep:03}うーん、{speed:04}{tick}{speed:7F}あまりおいしそうな色とはいえ{nl}ないけれ{keep:01}ど、{speed:03}{tick}{speed:7F}飲めないこともなさそうだ{keep:01}な。{spacing:01}{page}どうしよ{keep:01}う？{speed:05}{tick}{speed:7F}　{keep:01}飲んでみよう{keep:01}か？{wait}		222
 MF003.DAT_00339E	render	000191		{keep:01}飲んでみる		13
 MF003.DAT_0033AF	render	0001A1		飲まない		8

@@ -95,6 +95,21 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | イタチ男 | Weasel Man | - | | |
 | 越前 | Echizen | - | debug party name | |
 | 高宮 | Takamiya | - | debug party name | |
+| ゲンタツ | Gentatsu | - |  | |
+| デュケン | Duquesne | - |  | |
+| ナバント | Navant | - |  | |
+| ランバルディ | Lambardi | - |  | |
+| ハッサウェイ | Hathaway | - |  | |
+| バックファイア | Backfire | - |  | |
+| ジャド | Jad | - |  | |
+| ブライトン | Brighton | - |  | |
+| カーニー | Carney | - |  | |
+| パトランジェ | Patrange | - |  | |
+| ドバキントン | Dobakinton | - |  | |
+| ボータム | Botam | - | Bobo's son, and the name Bobo gives his dragon | |
+| シベール | Sybel | - | m, carpenter, the old woman's son | |
+| ゴッド・ボーイ | God Boy | - | Guilty's nickname | |
+| バーバンズ | Barbans | - | vikings | |
 
 ## Places and organisations
 | JP | EN | max | notes | Avoid |
@@ -146,6 +161,22 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | アカルシア | Acarcia | - | | |
 | アルル | Arles | - | | |
 | クライパス | Cripath | - | | |
+| カーレイル | Kareil | - | kingdom | |
+| ロンゴ海 | Longo Sea | - | ロンゴ海商店街 = Longo Sea Shopping Street | |
+| アルル商店街 | Arles Shopping Street | - |  | |
+| ハルキリアス港 | Harkilias Harbor | - |  | |
+| 第一兵舎 | First Barracks | - |  | |
+| 第二兵舎 | Second Barracks | - |  | |
+| 地竜エリア | Earth Dragon Area | - |  | |
+| 空竜エリア | Sky Dragon Area | - |  | |
+| 海竜エリア | Sea Dragon Area | - |  | |
+| ガムリン | Gamlin | - | ガムリンの森 = Gamlin Forest | |
+| バレッケス | Barrekes | - | バレッケスの塔 = Tower of Barrekes | |
+| ヴィゴ | Vigo | - | ヴィゴの岸壁 = Vigo Cliffs | |
+| キロックリフ | Kirocliff | - | キロックリフの森 = Kirocliff Forest | |
+| ババリーニの大樹 | Babarini's Great Tree | - |  | |
+| 猫目亭 | Cat's Eye Inn | - |  | |
+| ニューヨーク | New York | - |  | |
 
 ## Dragons and monsters
 | JP | EN | max | notes | Avoid |
@@ -172,6 +203,13 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | マウンテンラット | Mountain Rat | - | | |
 | ケープ・サラマンダー / ケープサラマンダー | Cape Salamander | - | | |
 | スネーキーフィッシュ | Snaky Fish | - | | |
+| ガイア | Gaia | - | Glicken's dragon | |
+| プロメテウス | Prometheus | - | Rubengartz's dragon | |
+| ギャモン | Gammon | - | Guilty's dragon | |
+| ジェノサイダー | Genocider | - | Chico's dragon | |
+| ウェブスパイダー | Web Spider | - |  | |
+| ゴブリン | goblin | - |  | |
+| スライム | slime | - |  | |
 
 ## Terms
 | JP | EN | max | notes | Avoid |
@@ -198,7 +236,7 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | ウィンドウィップ | Wind Whip | - | item | |
 | 天使の鎧 | Angel Armor | - | item | |
 | 天使の羽 | Angel Feather | - | item | |
-| ハナマル認定証 | Gold Star Certificate | - | item | |
+| ハナマル認定証 | Gold Star Award | - | item | |
 | 銀色のドクロ | Silver Skull | - | item | |
 | 登攀セット | Climbing Set | - | item | |
 | 魔女の助け | Witch's Aid | - | item | |
@@ -209,10 +247,46 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | ジョセフの詩集 | Joseph's Poems | - | item | |
 | 浮き輪 | Swim Ring | - | item | |
 | 迷路マスター勲章 | Maze Master Medal | - | item | |
-| メダル収集認定証 | Medal Collector Certificate | - | item | |
+| メダル収集認定証 | Medal Hunter Award | - | item | |
 | 紋章の盾 | Crest Shield | - | item | |
 | ボーンアーマー | Bone Armor | - | item | |
 | コブリュモレペゴイ | Kobryumorepegoi | - | absurd liquor name | |
 | タイム・トライアル | Time Trial | - | maze mode | |
+| 画像選択エラー | Image selection error | - | debug message | |
+| 知力 | Wisdom | - | stat; 知能 too | |
+| 横斬り | Horizontal Slash | - | lower case in descriptions | |
+| 縦斬り | Vertical Slash | - |  | |
+| 迷路早解き認定証 | Maze Speed Award | - | item | |
+| チャクラム | Chakram | - | item | |
+| スターソード | Star Sword | - | item | |
+| ゴウジャスソード | Gorgeous Sword | - | item | |
+| バトルアックス | Battle Axe | - | item | |
+| 英雄のマント | Hero's Cloak | - | item | |
+| ヘビーアーマー | Heavy Armor | - | item | |
+| ドラゴンアーマー | Dragon Armor | - | item | |
+| 癒しの実 | Healing Fruit | - | item | |
+| ガードポーション | Guard Potion | - | item | |
+| アタックペッパー | Attack Pepper | - | item | |
+| 熱き血潮 | Burning Blood | - | item | |
+| 太陽の鍵 | Sun Key | - | item | |
+| 星の鍵 | Star Key | - | item | |
+| 月の鍵 | Moon Key | - | item | |
+| スネの芽 | Shin Sprout | - | item | |
+| アシの花 | Foot Flower | - | item | |
+| ミミの実 | Ear Fruit | - | item | |
+| コシの種 | Hip Seed | - | item | |
+| ハンカチの切れ端 | Handkerchief Scrap / scrap of | - | item; "scrap of ... handkerchief" in running text | |
+| 魔法の木の枝 | Magic Tree Branch | - | item | |
+| 地底湖のブローチ | Cave Lake Brooch | - | item | |
+| アカルシアの宝石 | Acarcia Gem | - | item | |
+| アカルシアの涙 | Tear of Acarcia | - | item | |
+| ポッタリキュール | Pottaliqueur | - | a liqueur | |
+| ピノッチ | pinotch | - | a vegetable | |
+| サワーン | sawarn | - | a fish | |
+| スーパーレディ伝説 | Super Lady Legend | - | Lilith's own legend | |
+| ダルマオヤジ | Daruma geezer | - | Lilith's name for Bobo | |
+| モットー | motto | - |  | |
+| スタンドプレイ | grandstanding | - |  | |
+| 親衛隊 | Bodyguard | - | Billy's gang | |
 
 ## Decisions from earlier batches

@@ -1,8 +1,8 @@
 id	kind	refs	dup	jp	en	bytes
-02_02.DAT_00F99A	title_key	0064FF	TITLE.TXT_0002DC	２章・ブルーグラス（到着初日）		30
-02_02.DAT_00F9DC	title_key	006523	TITLE.TXT_000C84	２章・ブルーグラス（到着２日目）		32
-02_02.DAT_00FA20	title_key	006547	TITLE.TXT_000CA6	２章・ブルーグラス（到着３日目）		32
-02_02.DAT_00FA64	title_key	00656B	TITLE.TXT_000CC8	２章・ブルーグラス（到着４日目）		32
+02_02.DAT_00F99A	title_key	0064FF	TITLE.TXT_0002DC	２章・ブルーグラス（到着初日）	Chapter 2: Blue Grass (Day 1)	30
+02_02.DAT_00F9DC	title_key	006523	TITLE.TXT_000C84	２章・ブルーグラス（到着２日目）	Chapter 2: Blue Grass (Day 2)	32
+02_02.DAT_00FA20	title_key	006547	TITLE.TXT_000CA6	２章・ブルーグラス（到着３日目）	Chapter 2: Blue Grass (Day 3)	32
+02_02.DAT_00FA64	title_key	00656B	TITLE.TXT_000CC8	２章・ブルーグラス（到着４日目）	Chapter 2: Blue Grass (Day 4)	32
 02_02.DAT_010958	render	000136		ここ{keep:01}は、{speed:03}{tick}{speed:7F}アルル商店街{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}大きな商店街というより{keep:01}は、{speed:04}{tick}{speed:7F}住宅街に{nl}小さな商店街が点在している感じ{keep:01}だ。{page}それも{keep:01}あってか{speed:02}{tick}{speed:7F}{keep:01}ディルコ商店街に比{keep:01}べ、{speed:04}{tick}{speed:7F}{nl}どちらかというと{speed:03}{tick}{speed:7F}庶民的な店がそ{keep:01}ろって{nl}い{keep:01}る。{speed:05}{tick}{speed:7F}値段も安そうな店が多{keep:01}い。{wait}ここの目玉{keep:01}は、{speed:04}{tick}{speed:7F}{keep:01}なんと{keep:01}いってもカジノ{nl}だろ{keep:01}う。{speed:05}{tick}{speed:7F}{keep:01}ボーヘイムの村にはな{keep:01}かった{keep:01}し、{speed:04}{tick}{speed:7F}{nl}１度覗いてみたいな{keep:01}あ。{page}で{keep:01}も、{speed:03}{tick}{speed:7F}{keep:01}あんまり熱くなる{keep:01}と、{speed:04}{tick}{speed:7F}一文無しに{nl}{keep:01}なってしまうから{speed:03}{tick}{speed:7F}気をつけなく{keep:01}ちゃ{keep:01}な。{wait}それに{speed:02}{tick}{speed:7F}宿屋も探さな{keep:01}きゃならない{keep:01}し、{speed:04}{tick}{speed:7F}{nl}情報収集なら{speed:02}{tick}{speed:7F}酒場にも足を{nl}{keep:01}運んだほうがいいだろ{keep:01}う。{speed:05}{tick}{speed:7F}とにか{keep:01}く、{speed:03}{tick}{speed:7F}{nl}いろいろと顔を出してみようか{keep:01}な。{wait}さ{keep:01}て、どこへ行こう{keep:01}か？{wait}		778
 02_02.DAT_010C66	render	00017D		{leading:05}酒場{pair}『{indent}ブ{keep:01}ルー・グラ{keep:01}ス』{dedent}		37
 02_02.DAT_010C8F	render	00018D		宿屋・猫目亭		12

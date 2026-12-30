@@ -1,14 +1,14 @@
 id	kind	refs	dup	jp	en	bytes
-04_02.DAT_00C7E0	title_key	0003D2	TITLE.TXT_000628	最終章・凱旋		12
-04_02.DAT_00C852	title_key	000771	TITLE.TXT_000662	最終章・竜を駆る男たち（エンディング１１）		42
-04_02.DAT_00C8E3	title_key	000939	TITLE.TXT_00068E	最終章・さらばパトリシア（エンディング０７）		44
-04_02.DAT_00C9BA	title_key	000C6E	TITLE.TXT_0006BC	最終章・パトリシアの勇者（エンディング２４）		44
-04_02.DAT_00CB23	title_key	0011D0	TITLE.TXT_0006EA	最終章・リリスを待つ日々（エンディング１９）		44
-04_02.DAT_00CBE2	title_key	001493	TITLE.TXT_000718	最終章・ポーチェの笑顔に（エンディング０４）		44
-04_02.DAT_00CC75	title_key	0015F3	TITLE.TXT_000746	最終章・マリアンとの家庭（エンディング１２）		44
-04_02.DAT_00CD08	title_key	001753	TITLE.TXT_000774	最終章・ティナの熱烈求愛（エンディング２５）		44
-04_02.DAT_00CF68	title_key	002302	TITLE.TXT_000628	最終章・凱旋		12
-04_02.DAT_00CFA8	title_key	0023FF	TITLE.TXT_000C1C	最終章・日曜日の朝		18
+04_02.DAT_00C7E0	title_key	0003D2	TITLE.TXT_000628	最終章・凱旋	Final Chapter: Triumphant Return	12
+04_02.DAT_00C852	title_key	000771	TITLE.TXT_000662	最終章・竜を駆る男たち（エンディング１１）	Final Chapter: Men on Dragonback (Ending 11)	42
+04_02.DAT_00C8E3	title_key	000939	TITLE.TXT_00068E	最終章・さらばパトリシア（エンディング０７）	Final Chapter: Goodbye, Patricia (Ending 07)	44
+04_02.DAT_00C9BA	title_key	000C6E	TITLE.TXT_0006BC	最終章・パトリシアの勇者（エンディング２４）	Final Chapter: Patricia's Hero (Ending 24)	44
+04_02.DAT_00CB23	title_key	0011D0	TITLE.TXT_0006EA	最終章・リリスを待つ日々（エンディング１９）	Final Chapter: Waiting for Lilith (Ending 19)	44
+04_02.DAT_00CBE2	title_key	001493	TITLE.TXT_000718	最終章・ポーチェの笑顔に（エンディング０４）	Final Chapter: To Porche's Smile (Ending 04)	44
+04_02.DAT_00CC75	title_key	0015F3	TITLE.TXT_000746	最終章・マリアンとの家庭（エンディング１２）	Final Chapter: Home with Marian (Ending 12)	44
+04_02.DAT_00CD08	title_key	001753	TITLE.TXT_000774	最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina's Fiery Love (Ending 25)	44
+04_02.DAT_00CF68	title_key	002302	TITLE.TXT_000628	最終章・凱旋	Final Chapter: Triumphant Return	12
+04_02.DAT_00CFA8	title_key	0023FF	TITLE.TXT_000C1C	最終章・日曜日の朝	Final Chapter: Sunday Morning	18
 04_02.DAT_00E4B4	render	000054		バムル：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}…そう{keep:01}か。{speed:05}{tick}{speed:7F}ホルスの教えを守るべきだと{nl}いうのだ{keep:01}な。{page}それでいいのだ{keep:02}な？」{dedent}{wait}		117
 04_02.DAT_00E52D	render	000083		{color:06}{given:00}：{color:07}{nl}{pair}「{indent}は{keep:01}い」{dedent}{wait}		32
 04_02.DAT_00E551	render	0000A3		僕{keep:01}は、{speed:04}{tick}{speed:7F}ドラ{keep:01}ゴンナイツになぜ女性がいない{nl}の{keep:01}か、{speed:04}{tick}{speed:7F}これで納得でき{keep:01}た。{page}やはりホルス王子{keep:01}は、{speed:02}{tick}{speed:7F}すごい人{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}{spacing:00}守るべきものを戦わせてし{keep:01}まって{keep:01}は、{speed:04}{tick}{speed:7F}まるで{spacing:01}{nl}意味がな{keep:01}い。{wait}僕{keep:01}は、{speed:04}{tick}{speed:7F}リリスと{keep:01}パッ{keep:01}ト、{speed:04}{tick}{speed:7F}そして{speed:04}{tick}{speed:7F}その場にいた{nl}人々に{speed:02}{tick}{speed:7F}なぜドラ{keep:01}ゴンナイツに女性がいない{nl}のか説明し{keep:01}た。{page}{spacing:00}そし{keep:01}て、{speed:04}{tick}{speed:7F}ホルス王子の本当の意思を伝え{keep:01}た。{wait}{spacing:01}		436

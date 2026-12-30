@@ -1,13 +1,13 @@
 id	kind	refs	dup	jp	en	bytes
-03_01.DAT_015174	title_key	00029D	TITLE.TXT_0009EC	３章・日曜日の晩（１週目）		26
-03_01.DAT_0151AE	title_key	0002C1	TITLE.TXT_000A08	３章・日曜日の晩（２週目）		26
-03_01.DAT_0151E8	title_key	0002E5	TITLE.TXT_000A24	３章・日曜日の晩（３週目）		26
-03_01.DAT_015222	title_key	000309	TITLE.TXT_000A40	３章・日曜日の晩（４週目）		26
-03_01.DAT_015DBE	title_key	004BE0	TITLE.TXT_000498	３章・ガムリンの森		18
-03_01.DAT_016541	title_key	007A00	TITLE.TXT_0004AC	３章・バレッケスの塔		20
-03_01.DAT_016806	title_key	0086B7	TITLE.TXT_0004C2	３章・ヴィゴの岸壁		18
-03_01.DAT_017004	title_key	00ACB2	TITLE.TXT_0004D6	３章・タッタリア遺跡		20
-03_01.DAT_0173F1	title_key	00BE1A	TITLE.TXT_0004EC	３章・キロックリフの森		22
+03_01.DAT_015174	title_key	00029D	TITLE.TXT_0009EC	３章・日曜日の晩（１週目）	Chapter 3: Sunday Evening (Week 1)	26
+03_01.DAT_0151AE	title_key	0002C1	TITLE.TXT_000A08	３章・日曜日の晩（２週目）	Chapter 3: Sunday Evening (Week 2)	26
+03_01.DAT_0151E8	title_key	0002E5	TITLE.TXT_000A24	３章・日曜日の晩（３週目）	Chapter 3: Sunday Evening (Week 3)	26
+03_01.DAT_015222	title_key	000309	TITLE.TXT_000A40	３章・日曜日の晩（４週目）	Chapter 3: Sunday Evening (Week 4)	26
+03_01.DAT_015DBE	title_key	004BE0	TITLE.TXT_000498	３章・ガムリンの森	Chapter 3: Gamlin Forest	18
+03_01.DAT_016541	title_key	007A00	TITLE.TXT_0004AC	３章・バレッケスの塔	Chapter 3: Tower of Barrekes	20
+03_01.DAT_016806	title_key	0086B7	TITLE.TXT_0004C2	３章・ヴィゴの岸壁	Chapter 3: Vigo Cliffs	18
+03_01.DAT_017004	title_key	00ACB2	TITLE.TXT_0004D6	３章・タッタリア遺跡	Chapter 3: Tattaria Ruins	20
+03_01.DAT_0173F1	title_key	00BE1A	TITLE.TXT_0004EC	３章・キロックリフの森	Chapter 3: Kirocliff Forest	22
 03_01.DAT_0186A4	render	0003F9		いつの間に{keep:01}か、{speed:03}{tick}{speed:7F}外は薄暗く{keep:01}なってい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}今日も１日が終{keep:01}わっ{keep:01}た。{speed:05}{tick}{speed:7F}明日は月曜{keep:01}日。{speed:05}{tick}{speed:7F}{nl}ま{keep:01}た、{speed:02}{tick}{speed:7F}訓練が始ま{keep:01}る。{speed:05}{tick}{speed:7F}{nl}{keep:01}ゆっくりと{keep:01}休んで疲れを癒しておこ{keep:01}う。{wait}		217
 03_01.DAT_018781	render	000559		やは{keep:01}り、{speed:04}{tick}{speed:7F}毎日の訓練は単調{keep:01}だ。{speed:05}{tick}{speed:7F}月曜日から{nl}木曜日ま{keep:01}で、{speed:04}{tick}{speed:7F}同じ訓練が規則正しく行われ{nl}て{keep:01}いっ{keep:01}た。{speed:05}{tick}{speed:7F}しか{keep:01}し、{speed:04}{tick}{speed:7F}ここまで勝ち{keep:01}残った者{nl}{keep:01}は、{speed:03}{tick}{speed:7F}これしきの訓練ではもう音を上げること{nl}はな{keep:01}い。{page}僕たちの心{keep:01}は、{speed:04}{tick}{speed:7F}早くも週末の筆記試験と{nl}実地訓練に{keep:01}飛んでい{keep:01}た。{wait}そし{keep:01}て、{speed:04}{tick}{speed:7F}木曜の夜が{keep:01}やってき{keep:01}た。{speed:05}{tick}{speed:7F}また{nl}筆記試験の代表者２名{keep:01}と、{speed:04}{tick}{speed:7F}バトル{keep:02}フィールド{nl}の代表者４名を決めるときが{keep:01}やってき{keep:01}た。{wait}		489
 03_01.DAT_01896E	render	00071E		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ま{keep:01}ず、{speed:04}{tick}{speed:7F}明日の筆記試験{keep:01}は、{speed:03}{tick}{speed:7F}俺以外に誰が{nl}出{keep:02}る？」{dedent}		100

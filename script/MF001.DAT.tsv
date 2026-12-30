@@ -1,5 +1,5 @@
 id	kind	refs	dup	jp	en	bytes
-MF001.DAT_003309	title_key	000738	TITLE.TXT_00008C	１章・サハギンの洞窟内		22
+MF001.DAT_003309	title_key	000738	TITLE.TXT_00008C	１章・サハギンの洞窟内	Chapter 1: Inside the Sahagin Cave	22
 MF001.DAT_003680	render	0001C4		地面をよく見る{keep:01}と、{speed:03}{tick}{speed:7F}石ころがたく{keep:01}さん落ちて{nl}い{keep:01}る。{speed:05}{tick}{speed:7F}石ころで{keep:01}も、ないよりはまし{keep:01}だ。{page}		111
 MF001.DAT_0036F3	render	000242		僕{keep:01}は、{speed:03}{tick}{speed:7F}持てるだけの石ころを{keep:01}拾っ{keep:01}た。{wait}		53
 MF001.DAT_00372C	render	00027E		{color:06}{pair}「{indent}{decimal:22}個の{keep:01}石」{dedent}{color:7F}を{keep:01}拾った		39

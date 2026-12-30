@@ -1,124 +1,124 @@
 id	kind	refs	dup	jp	en	bytes
-06_00.DAT_003B98	render	00002D		{color:06}環境設{keep:01}定{color:07}っス{page}		23
-06_00.DAT_003BB3	render	000046		{spacing:00}{leading:00}所持金相性度を設定する		28
-06_00.DAT_003BD3	render	000056		名前変更		8
-06_00.DAT_003BDF	render	000066		全員相性度{keep:01}アップ		19
-06_00.DAT_003BF6	render	000076		相手設定		8
-06_00.DAT_003C02	render	000086		絵描きどころ１５枚		18
-06_00.DAT_003C18	render	000096		アイテム５０個		14
-06_00.DAT_003C2A	render	0000A6		スキル変化		10
-06_00.DAT_003C38	render	0000B6		い{keep:01}ろんなフラグを…		21
-06_00.DAT_003C51	render	0000C6		ＨＰとＴＰを…		14
-06_00.DAT_003C63	render	0000D6		{keep:01}キャラク{keep:01}ターの初期化		26
-06_00.DAT_003C81	render	0000E6		環境設定を終了する		18
-06_00.DAT_003C97	render	00011F		{spacing:00}{leading:00}所持金を設定する		22
-06_00.DAT_003CB1	render	00012F		所持金を初期化する		18
-06_00.DAT_003CC7	render	00013F		相性度を設定する		16
-06_00.DAT_003CDB	render	00014F		相性度を初期化する		18
+06_00.DAT_003B98	render	00002D		{color:06}環境設{keep:01}定{color:07}っス{page}	Here's the [c6]settings[/c], boss.	23
+06_00.DAT_003BB3	render	000046		{spacing:00}{leading:00}所持金相性度を設定する	Set money and affinity	28
+06_00.DAT_003BD3	render	000056		名前変更	Change names	8
+06_00.DAT_003BDF	render	000066		全員相性度{keep:01}アップ	Raise everyone's affinity	19
+06_00.DAT_003BF6	render	000076		相手設定	Set partner	8
+06_00.DAT_003C02	render	000086		絵描きどころ１５枚	Painting spot: 15 pictures	18
+06_00.DAT_003C18	render	000096		アイテム５０個	50 items	14
+06_00.DAT_003C2A	render	0000A6		スキル変化	Change skills	10
+06_00.DAT_003C38	render	0000B6		い{keep:01}ろんなフラグを…	Various flags...	21
+06_00.DAT_003C51	render	0000C6		ＨＰとＴＰを…	HP and TP...	14
+06_00.DAT_003C63	render	0000D6		{keep:01}キャラク{keep:01}ターの初期化	Reset characters	26
+06_00.DAT_003C81	render	0000E6		環境設定を終了する	Exit settings	18
+06_00.DAT_003C97	render	00011F		{spacing:00}{leading:00}所持金を設定する	Set money	22
+06_00.DAT_003CB1	render	00012F		所持金を初期化する	Reset money	18
+06_00.DAT_003CC7	render	00013F		相性度を設定する	Set affinity	16
+06_00.DAT_003CDB	render	00014F		相性度を初期化する	Reset affinity	18
 06_00.DAT_003CF1	render	00015F		戻る		4
-06_00.DAT_003CF9	render	0001A5		{spacing:00}{leading:00}３章{keep:01}デート		19
-06_00.DAT_003D10	render	0001B5		{keep:01}パー{keep:02}ティー		16
-06_00.DAT_003D24	render	0001C5		経験値{keep:01}アップ		15
-06_00.DAT_003D37	render	0001D5		環境設定を終了する		18
-06_00.DAT_003D4D	render	00021B		{spacing:00}{leading:00}チコ		10
+06_00.DAT_003CF9	render	0001A5		{spacing:00}{leading:00}３章{keep:01}デート	Chapter 3 date	19
+06_00.DAT_003D10	render	0001B5		{keep:01}パー{keep:02}ティー	Party	16
+06_00.DAT_003D24	render	0001C5		経験値{keep:01}アップ	Raise experience	15
+06_00.DAT_003D37	render	0001D5		環境設定を終了する	Exit settings	18
+06_00.DAT_003D4D	render	00021B		{spacing:00}{leading:00}チコ	Chico	10
 06_00.DAT_003D5B	render	00022B		{keep:01}ボーボ		9
 06_00.DAT_003D68	render	00023B		リリス		6
-06_00.DAT_003D72	render	00024B		{keep:01}パット		9
-06_00.DAT_003D7F	render	00025B		パトリシア		10
+06_00.DAT_003D72	render	00024B		{keep:01}パット	Pat	9
+06_00.DAT_003D7F	render	00025B		パトリシア	Patricia	10
 06_00.DAT_003D8D	render	00026B		マリ{keep:01}アン		11
-06_00.DAT_003D9C	render	00027B		{keep:01}ティナ		9
-06_00.DAT_003DA9	render	00028B		{keep:01}ポー{keep:01}チェ		14
-06_00.DAT_003DBB	render	00029B		一人		4
-06_00.DAT_003DC3	render	0002AB		相手設定		8
-06_00.DAT_003DCF	render	0002D2		{spacing:00}{leading:00}プリルの名前		18
-06_00.DAT_003DE5	render	0002E2		ダイクの名前		12
+06_00.DAT_003D9C	render	00027B		{keep:01}ティナ	Tina	9
+06_00.DAT_003DA9	render	00028B		{keep:01}ポー{keep:01}チェ	Porche	14
+06_00.DAT_003DBB	render	00029B		一人	Alone	4
+06_00.DAT_003DC3	render	0002AB		相手設定	Set partner	8
+06_00.DAT_003DCF	render	0002D2		{spacing:00}{leading:00}プリルの名前	Prill's name	18
+06_00.DAT_003DE5	render	0002E2		ダイクの名前	Daik's name	12
 06_00.DAT_003DF5	render	0002F2		戻る		4
-06_00.DAT_003DFD	render	0003B0		{spacing:00}{leading:00}一人		10
-06_00.DAT_003E0B	render	0003C0		チコ以外		8
-06_00.DAT_003E17	render	0003D0		{keep:01}ボーボ以外		13
-06_00.DAT_003E28	render	0003E0		リリス以外		10
-06_00.DAT_003E36	render	0003F0		{keep:01}パット以外		13
-06_00.DAT_003E47	render	000400		相手設定		8
-06_00.DAT_003E53	render	000505		{color:06}経験値{color:7F}を{color:06}＋５００{color:7F}します{wait}		36
-06_00.DAT_003E7B	render	00053D		{spacing:00}{leading:00}{keep:01}みんな		15
-06_00.DAT_003E8E	render	00054D		ダイク		6
+06_00.DAT_003DFD	render	0003B0		{spacing:00}{leading:00}一人	Alone	10
+06_00.DAT_003E0B	render	0003C0		チコ以外	All but Chico	8
+06_00.DAT_003E17	render	0003D0		{keep:01}ボーボ以外	All but Bobo	13
+06_00.DAT_003E28	render	0003E0		リリス以外	All but Lilith	10
+06_00.DAT_003E36	render	0003F0		{keep:01}パット以外	All but Pat	13
+06_00.DAT_003E47	render	000400		相手設定	Set partner	8
+06_00.DAT_003E53	render	000505		{color:06}経験値{color:7F}を{color:06}＋５００{color:7F}します{wait}	Adding [c6]+500[/c] [c6]experience[/c].	36
+06_00.DAT_003E7B	render	00053D		{spacing:00}{leading:00}{keep:01}みんな	Everyone	15
+06_00.DAT_003E8E	render	00054D		ダイク	Daik	6
 06_00.DAT_003E98	render	00055D		チコ		4
 06_00.DAT_003EA0	render	00056D		{keep:01}ボーボ		9
 06_00.DAT_003EAD	render	00057D		リリス		6
-06_00.DAT_003EB7	render	00058D		{keep:01}パット		9
-06_00.DAT_003EC4	render	00059D		相手設定		8
-06_00.DAT_003ED0	render	0006F1		１００Ｇ{keep:01}アッ{keep:01}プ！		22
-06_00.DAT_003EEA	render	000701		１０００Ｇ{keep:01}アッ{keep:01}プ！		24
-06_00.DAT_003F06	render	000711		１００００Ｇ{keep:01}アッ{keep:01}プ！		26
+06_00.DAT_003EB7	render	00058D		{keep:01}パット	Pat	9
+06_00.DAT_003EC4	render	00059D		相手設定	Set partner	8
+06_00.DAT_003ED0	render	0006F1		１００Ｇ{keep:01}アッ{keep:01}プ！	Up 100 G!	22
+06_00.DAT_003EEA	render	000701		１０００Ｇ{keep:01}アッ{keep:01}プ！	Up 1000 G!	24
+06_00.DAT_003F06	render	000711		１００００Ｇ{keep:01}アッ{keep:01}プ！	Up 10000 G!	26
 06_00.DAT_003F24	render	000721		戻る		4
-06_00.DAT_003F2C	render	00078C		プリルとの相性＋１０		20
-06_00.DAT_003F44	render	00079C		チコとの相性＋１０		18
-06_00.DAT_003F5A	render	0007AC		{keep:01}ボーボとの相性＋１０		23
-06_00.DAT_003F75	render	0007BC		{keep:01}パットとの相性＋１０		23
-06_00.DAT_003F90	render	0007CC		リリスとの相性＋１０		20
-06_00.DAT_003FA8	render	0007DC		{keep:01}ポー{keep:01}チェとの相性＋１０		28
-06_00.DAT_003FC8	render	0007EC		マリ{keep:01}アンとの相性＋１０		25
-06_00.DAT_003FE5	render	0007FC		その他		6
-06_00.DAT_003FEF	render	000823		{keep:01}ティナとの相性＋１０		23
-06_00.DAT_00400A	render	000833		相性度を下げる		14
+06_00.DAT_003F2C	render	00078C		プリルとの相性＋１０	Affinity with Prill +10	20
+06_00.DAT_003F44	render	00079C		チコとの相性＋１０	Affinity with Chico +10	18
+06_00.DAT_003F5A	render	0007AC		{keep:01}ボーボとの相性＋１０	Affinity with Bobo +10	23
+06_00.DAT_003F75	render	0007BC		{keep:01}パットとの相性＋１０	Affinity with Pat +10	23
+06_00.DAT_003F90	render	0007CC		リリスとの相性＋１０	Affinity with Lilith +10	20
+06_00.DAT_003FA8	render	0007DC		{keep:01}ポー{keep:01}チェとの相性＋１０	Affinity with Porche +10	28
+06_00.DAT_003FC8	render	0007EC		マリ{keep:01}アンとの相性＋１０	Affinity with Marian +10	25
+06_00.DAT_003FE5	render	0007FC		その他	Other	6
+06_00.DAT_003FEF	render	000823		{keep:01}ティナとの相性＋１０	Affinity with Tina +10	23
+06_00.DAT_00400A	render	000833		相性度を下げる	Lower affinity	14
 06_00.DAT_00401C	render	000843		戻る		4
-06_00.DAT_004024	render	00091A		プリルとの相{keep:01}性－１０		23
-06_00.DAT_00403F	render	00092A		チコとの相{keep:01}性－１０		21
-06_00.DAT_004058	render	00093A		{keep:01}ボーボとの相{keep:01}性－１０		26
-06_00.DAT_004076	render	00094A		{keep:01}パットとの相{keep:01}性－１０		26
-06_00.DAT_004094	render	00095A		リリスとの相{keep:01}性－１０		23
-06_00.DAT_0040AF	render	00096A		{keep:01}ポー{keep:01}チェとの相{keep:01}性－１０		31
-06_00.DAT_0040D2	render	00097A		マリ{keep:01}アンとの相{keep:01}性－１０		28
-06_00.DAT_0040F2	render	00098A		その他		6
-06_00.DAT_0040FC	render	0009B1		{keep:01}ティナとの相{keep:01}性－１０		26
+06_00.DAT_004024	render	00091A		プリルとの相{keep:01}性－１０	Affinity with Prill -10	23
+06_00.DAT_00403F	render	00092A		チコとの相{keep:01}性－１０	Affinity with Chico -10	21
+06_00.DAT_004058	render	00093A		{keep:01}ボーボとの相{keep:01}性－１０	Affinity with Bobo -10	26
+06_00.DAT_004076	render	00094A		{keep:01}パットとの相{keep:01}性－１０	Affinity with Pat -10	26
+06_00.DAT_004094	render	00095A		リリスとの相{keep:01}性－１０	Affinity with Lilith -10	23
+06_00.DAT_0040AF	render	00096A		{keep:01}ポー{keep:01}チェとの相{keep:01}性－１０	Affinity with Porche -10	31
+06_00.DAT_0040D2	render	00097A		マリ{keep:01}アンとの相{keep:01}性－１０	Affinity with Marian -10	28
+06_00.DAT_0040F2	render	00098A		その他	Other	6
+06_00.DAT_0040FC	render	0009B1		{keep:01}ティナとの相{keep:01}性－１０	Affinity with Tina -10	26
 06_00.DAT_00411A	render	0009C1		戻る		4
-06_00.DAT_004122	render	00107E		{spacing:00}{leading:00}登るスキル{keep:01}アップ		25
-06_00.DAT_00413F	render	00108E		泳ぐスキル{keep:01}アップ		19
-06_00.DAT_004156	render	00109E		判断力スキル{keep:01}アップ		21
-06_00.DAT_00416F	render	0010AE		器用さスキル{keep:01}アップ		21
-06_00.DAT_004188	render	0010BE		話術スキル{keep:01}アップ		19
-06_00.DAT_00419F	render	0010CE		減らす		6
+06_00.DAT_004122	render	00107E		{spacing:00}{leading:00}登るスキル{keep:01}アップ	Climbing skill up	25
+06_00.DAT_00413F	render	00108E		泳ぐスキル{keep:01}アップ	Swimming skill up	19
+06_00.DAT_004156	render	00109E		判断力スキル{keep:01}アップ	Judgment skill up	21
+06_00.DAT_00416F	render	0010AE		器用さスキル{keep:01}アップ	Dexterity skill up	21
+06_00.DAT_004188	render	0010BE		話術スキル{keep:01}アップ	Speech skill up	19
+06_00.DAT_00419F	render	0010CE		減らす	Decrease	6
 06_00.DAT_0041A9	render	0010DE		戻る		4
-06_00.DAT_0041B1	render	001173		{spacing:00}{leading:00}登るスキルダ{keep:01}ウン		25
-06_00.DAT_0041CE	render	001183		泳ぐスキルダ{keep:01}ウン		19
-06_00.DAT_0041E5	render	001193		判断力スキルダ{keep:01}ウン		21
-06_00.DAT_0041FE	render	0011A3		器用さスキルダ{keep:01}ウン		21
-06_00.DAT_004217	render	0011B3		話術スキルダ{keep:01}ウン		19
-06_00.DAT_00422E	render	0011C3		増やす		6
+06_00.DAT_0041B1	render	001173		{spacing:00}{leading:00}登るスキルダ{keep:01}ウン	Climbing skill down	25
+06_00.DAT_0041CE	render	001183		泳ぐスキルダ{keep:01}ウン	Swimming skill down	19
+06_00.DAT_0041E5	render	001193		判断力スキルダ{keep:01}ウン	Judgment skill down	21
+06_00.DAT_0041FE	render	0011A3		器用さスキルダ{keep:01}ウン	Dexterity skill down	21
+06_00.DAT_004217	render	0011B3		話術スキルダ{keep:01}ウン	Speech skill down	19
+06_00.DAT_00422E	render	0011C3		増やす	Increase	6
 06_00.DAT_004238	render	0011D3		戻る		4
-06_00.DAT_004240	render	001A53		{spacing:00}{leading:00}立てる		12
-06_00.DAT_004250	render	001A63		環境設定を終了する		18
-06_00.DAT_004266	render	001A8A		{spacing:00}{leading:00}{keep:01}ポー{keep:01}チェベスト{keep:01}エンドＯＮ		39
-06_00.DAT_004291	render	001A9A		{keep:01}みんなでベスト{keep:01}エンドＯＮ		30
-06_00.DAT_0042B3	render	001AAA		２章で人に{keep:01}会ったフラグ		25
-06_00.DAT_0042D0	render	001ABA		１章用のフラグ		14
-06_00.DAT_0042E2	render	001ACA		環境設定を終了する		18
-06_00.DAT_0042F8	render	001B0D		{spacing:00}{leading:00}マリ{keep:01}アンのフラグＯＮ		29
-06_00.DAT_004319	render	001B1D		{keep:01}ティナのフラグＯＮ		21
-06_00.DAT_004332	render	001B2D		ため息ばかりついている男のフラグＯＮ		36
+06_00.DAT_004240	render	001A53		{spacing:00}{leading:00}立てる	Set flags	12
+06_00.DAT_004250	render	001A63		環境設定を終了する	Exit settings	18
+06_00.DAT_004266	render	001A8A		{spacing:00}{leading:00}{keep:01}ポー{keep:01}チェベスト{keep:01}エンドＯＮ	Porche best ending ON	39
+06_00.DAT_004291	render	001A9A		{keep:01}みんなでベスト{keep:01}エンドＯＮ	Everyone together best ending ON	30
+06_00.DAT_0042B3	render	001AAA		２章で人に{keep:01}会ったフラグ	Flags for people met in chapter 2	25
+06_00.DAT_0042D0	render	001ABA		１章用のフラグ	Flags for chapter 1	14
+06_00.DAT_0042E2	render	001ACA		環境設定を終了する	Exit settings	18
+06_00.DAT_0042F8	render	001B0D		{spacing:00}{leading:00}マリ{keep:01}アンのフラグＯＮ	Marian's flag ON	29
+06_00.DAT_004319	render	001B1D		{keep:01}ティナのフラグＯＮ	Tina's flag ON	21
+06_00.DAT_004332	render	001B2D		ため息ばかりついている男のフラグＯＮ	Ever-sighing man's flag ON	36
 06_00.DAT_00435A	render	001B3D		戻る		4
-06_00.DAT_004362	render	001B93		{spacing:00}{leading:00}{keep:02}チュートリアル済み		27
-06_00.DAT_004381	render	001BA3		ラ{keep:01}ビット{keep:02}チュート済み		26
+06_00.DAT_004362	render	001B93		{spacing:00}{leading:00}{keep:02}チュートリアル済み	Tutorial done	27
+06_00.DAT_004381	render	001BA3		ラ{keep:01}ビット{keep:02}チュート済み	Rabbit tutorial done	26
 06_00.DAT_00439F	render	001BB3		戻る		4
-06_00.DAT_0043A7	render	001BF4		{spacing:00}{leading:00}ＨＰとＴＰを減らす		24
-06_00.DAT_0043C3	render	001C04		ＨＰとＴＰを全回復		18
+06_00.DAT_0043A7	render	001BF4		{spacing:00}{leading:00}ＨＰとＴＰを減らす	Decrease HP and TP	24
+06_00.DAT_0043C3	render	001C04		ＨＰとＴＰを全回復	Fully restore HP and TP	18
 06_00.DAT_0043D9	render	001C14		戻る		4
-06_00.DAT_0043E1	render	001C3B		{spacing:00}{leading:00}全員減らす		16
-06_00.DAT_0043F5	render	001C4B		ダイク		6
+06_00.DAT_0043E1	render	001C3B		{spacing:00}{leading:00}全員減らす	Decrease for everyone	16
+06_00.DAT_0043F5	render	001C4B		ダイク	Daik	6
 06_00.DAT_0043FF	render	001C5B		チコ		4
 06_00.DAT_004407	render	001C6B		{keep:01}ボーボ		9
 06_00.DAT_004414	render	001C7B		リリス		6
-06_00.DAT_00441E	render	001C8B		{keep:01}パット		9
+06_00.DAT_00441E	render	001C8B		{keep:01}パット	Pat	9
 06_00.DAT_00442B	render	001C9B		戻る		4
-06_00.DAT_004433	render	001E18		{spacing:00}{leading:00}全員ＭＡＸ		16
-06_00.DAT_004447	render	001E28		ダイク		6
+06_00.DAT_004433	render	001E18		{spacing:00}{leading:00}全員ＭＡＸ	Everyone to MAX	16
+06_00.DAT_004447	render	001E28		ダイク	Daik	6
 06_00.DAT_004451	render	001E38		チコ		4
 06_00.DAT_004459	render	001E48		{keep:01}ボーボ		9
 06_00.DAT_004466	render	001E58		リリス		6
-06_00.DAT_004470	render	001E68		{keep:01}パット		9
+06_00.DAT_004470	render	001E68		{keep:01}パット	Pat	9
 06_00.DAT_00447D	render	001E78		戻る		4
-06_00.DAT_0044E5	render	002C90		画像選択エ{keep:01}ラー{pause}		19
-06_00.DAT_0044FC	render	002D90		画像選択エ{keep:01}ラー{pause}		19
+06_00.DAT_0044E5	render	002C90		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+06_00.DAT_0044FC	render	002D90		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 06_00.DAT_004513	render	0039D3		{keep:01}セーブします{keep:01}か？		22
 06_00.DAT_00452D	render	003A07		する		4
 06_00.DAT_004535	render	003A17		しない		6
