@@ -38,7 +38,7 @@ MAIN.DAT_004876	render	0006D4		{keep:01}ポー{keep:01}カー	Poker	14
 MAIN.DAT_004888	render	0006E4		ス{keep:01}ロット	Slots	11
 MAIN.DAT_004897	render	0006F4		戻る	Back	4
 MAIN.DAT_00489F	render	000734		{spacing:00}{leading:00}背景	Background	10
-MAIN.DAT_0048AD	render	000744		近景１ダイク	Foreground 1: Daik	12
+MAIN.DAT_0048AD	render	000744		近景１ダイク	Foreground 1: [Daik]	12
 MAIN.DAT_0048BD	render	000754		近景２相手	Foreground 2: Partner	10
 MAIN.DAT_0048CB	render	000764		相手設定	Set partner	8
 MAIN.DAT_0048D7	render	000774		相性度{keep:01}アップ	Raise affinity	15

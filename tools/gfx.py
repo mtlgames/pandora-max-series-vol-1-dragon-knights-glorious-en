@@ -276,10 +276,12 @@ def check(group):
         outside = ImageChops.difference(jp.convert("RGB"), shown.convert("RGB"))
         if not outside.getbbox():
             bad.append(f"{name}: same as the original")
-        for x, y, w, h in rects(row, jp.size):
-            outside.paste(0, (x, y, x+w, y+h))
-        if outside.getbbox():
-            bad.append(f"{name}: pixels changed outside the rects, in {outside.getbbox()}")
+        redrawn = ImageChops.difference(jp.convert("RGB"), en.convert("RGB"))  # the palette can hide a small change
+        for picture, changed in (("encoded", outside), ("PNG", redrawn)):
+            for x, y, w, h in rects(row, jp.size):
+                changed.paste(0, (x, y, x+w, y+h))
+            if changed.getbbox():
+                bad.append(f"{name}: {picture} pixels changed outside the rects, in {changed.getbbox()}")
     return bad
 
 

@@ -3,14 +3,14 @@ SISYA_Y.DAT_005A77	render	00014D		それ{keep:01}は、現実と悪夢が交錯�
 SISYA_Y.DAT_005AB1	render	000163		それ{keep:01}は、覆いかぶさる闇そのもの{keep:01}だった…	It was darkness itself, closing in...	44
 SISYA_Y.DAT_005B05	render	0002B2		深い森の中をさまよう男女７{keep:01}人。	7 men and women wander a deep forest.	33
 SISYA_Y.DAT_005B42	render	0002DE		彼らのいるこの森{keep:01}は、	They say no one who enters	23
-SISYA_Y.DAT_005B75	render	00030A		一度入ると出られないと噂される	the place they call the	30
+SISYA_Y.DAT_005B75	render	00030A		一度入ると出られないと噂される	this place they call the	30
 SISYA_Y.DAT_005BAF	render	000336		　　　　　と呼ばれる場所{keep:01}だっ{keep:01}た。	ever makes it out.	38
 SISYA_Y.DAT_005C08	render	00055B		しか{keep:01}し、一行{keep:01}は、	But deep inside the	22
 SISYA_Y.DAT_005C3A	render	000587		の中{keep:01}で、一軒の屋敷を発見す{keep:01}る。	they discover a lone mansion.	36
 SISYA_Y.DAT_005C7A	render	0005B3		その住人らしき老人に促されるま{keep:01}ま、	An old man who seems to live there	37
 SISYA_Y.DAT_005CBB	render	0005DF		屋敷に立ち{keep:01}入った彼らが見たものは…	urges them inside. What they see is...	37
 SISYA_Y.DAT_005D02	render	00087A		一行を襲う恐怖の{keep:01}影！	A shadow of terror attacks the party!	23
-SISYA_Y.DAT_005D35	render	0008A6		同行者を次々と手にかけるこの影と{keep:01}は？	What is it that kills them one by one?	39
+SISYA_Y.DAT_005D35	render	0008A6		同行者を次々と手にかけるこの影と{keep:01}は？	What is this shadow killing them one by one?	39
 SISYA_Y.DAT_005D78	render	0008D2		　　　異常な殺人鬼なの{keep:01}か？	A deranged killer?	29
 SISYA_Y.DAT_005DB1	render	0008FE		　　　　　　　森に潜む魔性の存在{keep:01}か!?	Or something evil lurking in the woods!?	39
 SISYA_Y.DAT_005DFA	render	000B3D		館からの脱出は可能{keep:01}か？	Can they escape the mansion?	25
@@ -19,8 +19,8 @@ SISYA_Y.DAT_005E6A	render	000B95		　太古の怨念渦巻く森{keep:01}に、�
 SISYA_Y.DAT_005EAD	render	000BC1		　　　　舞台{keep:01}が、{keep:01}今、幕を開ける…{keep:01}…。	the curtain rises on a tale of terror and fantasy...	45
 SISYA_Y.DAT_005F16	render	00220F		妖しい洋館を舞台{keep:01}に、惨劇の宴が始{keep:01}まっ{keep:01}た。果	In an eerie mansion, a feast of tragedy	51
 SISYA_Y.DAT_005F4D	render	00221A		たして迫りくる魔の手を振り払い生き残るの	begins. Who can escape evil's clutches	40
-SISYA_Y.DAT_005F79	render	002225		は誰{keep:01}だ。{pair}『{indent}学校で{keep:01}あった怖い{keep:01}話』{dedent}のス{keep:01}タッフ{keep:01}が、	and survive? By the staff of 'Scary Tales	65
-SISYA_Y.DAT_005FBE	render	002230		正統派ホ{keep:01}ラーの面白さを余すことなく追求し	at School', a game for the PlayStation	43
+SISYA_Y.DAT_005F79	render	002225		は誰{keep:01}だ。{pair}『{indent}学校で{keep:01}あった怖い{keep:01}話』{dedent}のス{keep:01}タッフ{keep:01}が、	and survive? From the team behind 'Scary Tales	65
+SISYA_Y.DAT_005FBE	render	002230		正統派ホ{keep:01}ラーの面白さを余すことなく追求し	at School' comes a PlayStation game	43
 SISYA_Y.DAT_005FED	render	00223B		{keep:01}た、プレイス{keep:01}テー{keep:02}ション用ソフト…	with all the thrills of true horror...	41
 SISYA_Y.DAT_006042	render	002707		－	-	2
 SISYA_Y.DAT_006052	render	00271D		{font:FF}ウツシヨ{font:7F}	This World	14

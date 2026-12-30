@@ -16,6 +16,7 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 - Item notices keep one pattern each: 「X」を手に入れた = `Got "X"!`, 「X」をもらった = `Received "X".`, 「X」を買った = `Bought "X".`,
   「３０ゴールド」払った = `Paid "30 gold".`
 - Numbers in digits. Money: "30 gold" (no plural, lower case).
+- Settled reading, 02_03.DAT_03034B (俺も、お前と同じことをしたよ): Pat would have done the same. Pat never fought the jailer.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
@@ -34,7 +35,7 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | ボーボ | Bobo | - | | Bōbo, Boubo |
 | リリス・ランバルディ | Lilith Lambardi | - | f, 15 | |
 | リリス | Lilith | - | | Lilis, Lillith |
-| バムル | Bamul | - | Kaiser Dragon, 800 years old, female (carries a young one) | Bamuru, Balmung |
+| バムル | Bamul | - | Kaiser Dragon, has lived 1000 years (her promise to Horus was 800 years ago), female (carries a young one) | Bamuru, Balmung |
 | ビリー・シュワンツ | Billy Schwantz | - | m | |
 | マイケル・シュワンツ | Michael Schwantz | - | m, Billy's elder brother | |
 | シュワンツ | Schwantz | - | | |

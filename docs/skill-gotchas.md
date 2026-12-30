@@ -11,3 +11,6 @@ One line each: reference file it belongs in, then the fact. A retro greps this a
 - `platform-ps1.md`: trace the font pointer at draw time. Slots FF and FE are negative indices into resident fonts, and the maze replaces slot zero from ETC.MAG after its opening animation.
 - `pipeline.md`: ADVMAIN copies a two-byte shop separator into a formatted list. Padding a one-byte replacement with NUL cut off every quantity and all prices after the first.
 - `emulator-qa.md`: a viewer that bypasses the game's input handler can resume at the previous page's pen. Trace the first and last glyph of each line and issue an explicit clear for the page stress test.
+- `pipeline.md`: a key-press command that keeps the line going ({pause}) must hand the wrap the pixels already used, and its leading space. Lint passed 685 over-width lines because the wrap measured its own pieces; measure the finished markup, cut where the engine starts a line.
+- `translation.md`: `qa_gate.py init` keeps passes in `manifest.tsv.ok` by content hash, so one wrong blanket `fixed` file keeps passing unchanged chapters. Redo a story round with `--new-round`.
+- `graphics.md`: compare the redrawn PNG with the original outside the rects, not only the encoded image: the palette hid seven changed pixels.

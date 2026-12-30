@@ -6,7 +6,9 @@ prompt: rulings and names, voice table, synopsis, then the chapter as `>> id | s
 The script branches: a run of lines after a choice may be an alternative to the run before it, and dates repeat with
 different partners. Don't read alternatives as one sequence.
 Tokens: `[Daik]` `[Thompson]` `[Prill]` `[Bamul]` are names the game fills in; `[wait]` `[pause]` `[page]` key presses;
-`[n]` line break; `[c6]..[/c]` colour; `[str]` `[num..]` values; `[@X]` a speaker label the build translates. Quote
+`[n]` line break; `[c6]..[/c]` colour; `[str]` `[num..]` values; `[@X]` a speaker label the build translates.
+Save titles (`Chapter N: ...`, in TITLE.TXT and SLPS_023.91) must fit 44 letters and 288 pixels, choices about 38 letters:
+don't report wording that only a longer line could fix, and keep a suggested title or choice inside that. Quote
 marks round spoken lines, speaker names, wrapping and paging are added by the build.
 
 ## Judge, across the whole chapter

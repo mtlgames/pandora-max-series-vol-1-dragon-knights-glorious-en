@@ -31,7 +31,7 @@ id	kind	refs	dup	jp	en	bytes
 06_00.DAT_003DBB	render	00029B		一人	Alone	4
 06_00.DAT_003DC3	render	0002AB		相手設定	Set partner	8
 06_00.DAT_003DCF	render	0002D2		{spacing:00}{leading:00}プリルの名前	Prill's name	18
-06_00.DAT_003DE5	render	0002E2		ダイクの名前	Daik's name	12
+06_00.DAT_003DE5	render	0002E2		ダイクの名前	[Daik]'s name	12
 06_00.DAT_003DF5	render	0002F2		戻る	Back	4
 06_00.DAT_003DFD	render	0003B0		{spacing:00}{leading:00}一人	Alone	10
 06_00.DAT_003E0B	render	0003C0		チコ以外	All but Chico	8
@@ -41,7 +41,7 @@ id	kind	refs	dup	jp	en	bytes
 06_00.DAT_003E47	render	000400		相手設定	Set partner	8
 06_00.DAT_003E53	render	000505		{color:06}経験値{color:7F}を{color:06}＋５００{color:7F}します{wait}	[c6]Experience[/c] [c6]+500[/c].	36
 06_00.DAT_003E7B	render	00053D		{spacing:00}{leading:00}{keep:01}みんな	Everyone	15
-06_00.DAT_003E8E	render	00054D		ダイク	Daik	6
+06_00.DAT_003E8E	render	00054D		ダイク	[Daik]	6
 06_00.DAT_003E98	render	00055D		チコ	Chico	4
 06_00.DAT_003EA0	render	00056D		{keep:01}ボーボ	Bobo	9
 06_00.DAT_003EAD	render	00057D		リリス	Lilith	6
@@ -104,14 +104,14 @@ id	kind	refs	dup	jp	en	bytes
 06_00.DAT_0043C3	render	001C04		ＨＰとＴＰを全回復	Fully restore HP and TP	18
 06_00.DAT_0043D9	render	001C14		戻る	Back	4
 06_00.DAT_0043E1	render	001C3B		{spacing:00}{leading:00}全員減らす	Decrease for everyone	16
-06_00.DAT_0043F5	render	001C4B		ダイク	Daik	6
+06_00.DAT_0043F5	render	001C4B		ダイク	[Daik]	6
 06_00.DAT_0043FF	render	001C5B		チコ	Chico	4
 06_00.DAT_004407	render	001C6B		{keep:01}ボーボ	Bobo	9
 06_00.DAT_004414	render	001C7B		リリス	Lilith	6
 06_00.DAT_00441E	render	001C8B		{keep:01}パット	Pat	9
 06_00.DAT_00442B	render	001C9B		戻る	Back	4
 06_00.DAT_004433	render	001E18		{spacing:00}{leading:00}全員ＭＡＸ	Everyone to MAX	16
-06_00.DAT_004447	render	001E28		ダイク	Daik	6
+06_00.DAT_004447	render	001E28		ダイク	[Daik]	6
 06_00.DAT_004451	render	001E38		チコ	Chico	4
 06_00.DAT_004459	render	001E48		{keep:01}ボーボ	Bobo	9
 06_00.DAT_004466	render	001E58		リリス	Lilith	6

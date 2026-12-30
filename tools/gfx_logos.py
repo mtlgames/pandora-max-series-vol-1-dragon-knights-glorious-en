@@ -149,7 +149,10 @@ def pat():
     hand(im, mask)
     for letter, cx, cy, angle in (("P", 82, 24, 8), ("A", 92, 63, -6), ("T", 84, 101, 9)):
         stamp(im, letter, cx, cy, 40, 44, angle, (222, 198, 33), (0, 74, 49), 4)
-    return im
+    area = (52, 0, 127, 125)  # its rect in gfx/logos.tsv: the soft edge of the last letter's outline ran past it
+    whole = original("DKGD.BIN/DR00_0.TIM")
+    whole.paste(im.crop(area), area[:2])
+    return whole
 
 
 def sunburst(im, mask, centre):

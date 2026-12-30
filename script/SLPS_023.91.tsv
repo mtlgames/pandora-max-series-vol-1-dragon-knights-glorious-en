@@ -589,18 +589,18 @@ SLPS_023.91_004AA8	chapter	069944		２章・ブルーグラス・朝	Chapter 2: 
 SLPS_023.91_004AC0	chapter	069940		２章・竜の声を聞いて	Chapter 2: Hearing the Dragon's Voice	20
 SLPS_023.91_004AD8	chapter	06993C		２章・ブルーグラス・夕刻	Chapter 2: Blue Grass, Evening	24
 SLPS_023.91_004AF4	chapter	069938		２章・ハルキリアス全図	Chapter 2: Full Map of Harkilias	22
-SLPS_023.91_004B0C	chapter	069934		１章・さらばボーヘイム（探索完了！）	Chapter 1: Farewell, Boheim (Search Done!)	36
-SLPS_023.91_004B34	chapter	069930		１章・さらばボーヘイム（探索を打ち切って）	Chapter 1: Farewell, Boheim (Search Halted)	42
-SLPS_023.91_004B60	chapter	06992C		１章・さらばライアン二等兵（エンディング１５）	Chapter 1: Farewell, Pvt. Ryan (Ending 15)	46
-SLPS_023.91_004B90	chapter	069928		１章・さらばボーヘイム（下山）	Chapter 1: Farewell, Boheim (The Descent)	30
-SLPS_023.91_004BB0	chapter	069924		１章・さらばボーヘイム（もう一押しの勇気）	Chapter 1: Farewell, Boheim (More Courage)	42
-SLPS_023.91_004BDC	chapter	069920		１章・さらばボーヘイム（屈辱を背に）	Chapter 1: Farewell, Boheim (Bearing Shame)	36
-SLPS_023.91_004C04	chapter	06991C		１章・さらばボーヘイム（争いを避けて）	Chapter 1: Farewell, Boheim (Fight Avoided)	38
-SLPS_023.91_004C2C	chapter	069918		１章・さらばボーヘイム（失った父の志）	Chapter 1: Farewell, Boheim (Dad's Lost Gift)	38
-SLPS_023.91_004C54	chapter	069914		１章・さらばボーヘイム（美少女は食い逃げ犯）	Chapter 1: Farewell, Boheim (Dine and Dash)	44
-SLPS_023.91_004C84	chapter	069910		１章・さらばボーヘイム（箱の中身は…？）	Chapter 1: Farewell, Boheim (What's Inside?)	40
-SLPS_023.91_004CB0	chapter	06990C		１章・さらばボーヘイム（封印された宝箱）	Chapter 1: Farewell, Boheim (Sealed Chest)	40
-SLPS_023.91_004CDC	chapter	069908		１章・さらばボーヘイム（くもりなき出発）	Chapter 1: Farewell, Boheim (A Clear Start)	40
+SLPS_023.91_004B0C	chapter	069934		１章・さらばボーヘイム（探索完了！）	Chapter 1: Goodbye, Boheim (Search Done!)	36
+SLPS_023.91_004B34	chapter	069930		１章・さらばボーヘイム（探索を打ち切って）	Chapter 1: Goodbye, Boheim (Search Halted)	42
+SLPS_023.91_004B60	chapter	06992C		１章・さらばライアン二等兵（エンディング１５）	Chapter 1: Goodbye, Private Ryan (Ending 15)	46
+SLPS_023.91_004B90	chapter	069928		１章・さらばボーヘイム（下山）	Chapter 1: Goodbye, Boheim (The Descent)	30
+SLPS_023.91_004BB0	chapter	069924		１章・さらばボーヘイム（もう一押しの勇気）	Chapter 1: Goodbye, Boheim (More Courage)	42
+SLPS_023.91_004BDC	chapter	069920		１章・さらばボーヘイム（屈辱を背に）	Chapter 1: Goodbye, Boheim (Bearing Shame)	36
+SLPS_023.91_004C04	chapter	06991C		１章・さらばボーヘイム（争いを避けて）	Chapter 1: Goodbye, Boheim (Fight Avoided)	38
+SLPS_023.91_004C2C	chapter	069918		１章・さらばボーヘイム（失った父の志）	Chapter 1: Goodbye, Boheim (Dad's Lost Gift)	38
+SLPS_023.91_004C54	chapter	069914		１章・さらばボーヘイム（美少女は食い逃げ犯）	Chapter 1: Goodbye, Boheim (Cute Food Thief)	44
+SLPS_023.91_004C84	chapter	069910		１章・さらばボーヘイム（箱の中身は…？）	Chapter 1: Goodbye, Boheim (What's Inside?)	40
+SLPS_023.91_004CB0	chapter	06990C		１章・さらばボーヘイム（封印された宝箱）	Chapter 1: Goodbye, Boheim (Sealed Chest)	40
+SLPS_023.91_004CDC	chapter	069908		１章・さらばボーヘイム（くもりなき出発）	Chapter 1: Goodbye, Boheim (A Clear Start)	40
 SLPS_023.91_004D08	chapter	069904		１章・サハギンの洞窟内	Chapter 1: Inside the Sahagin Cave	22
 SLPS_023.91_004D20	chapter	069900		１章・サハギンの洞窟前	Chapter 1: Outside the Sahagin Cave	22
 SLPS_023.91_004D38	chapter	0698FC		１章・グーリコを追って	Chapter 1: Chasing Gooriko	22
@@ -727,7 +727,7 @@ SLPS_023.91_0737E0	character	068F68,068FF8		ボーボ	Bobo	6
 SLPS_023.91_0737E8	character	068F60,068FF0		パット	Pat	6
 SLPS_023.91_0737F0	character	068F58,068FE8		チコ	Chico	4
 SLPS_023.91_0737F8	character	068F50,068FE0		プリル	Prill	6
-SLPS_023.91_073800	character	068F48,068FD8		ダイク	Daik	6
+SLPS_023.91_073800	character	068F48,068FD8		ダイク	[Daik]	6
 SLPS_023.91_073808	item	069190		鉄球	Iron Ball	4
 SLPS_023.91_073810	item	0690E8		クラブ	Club	6
 SLPS_023.91_073818	item	0690E0		パイク	Pike	6

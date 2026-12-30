@@ -134,7 +134,7 @@ SHIKEN00.DAT_003F6A	render	001531		寝ているときに矢を射られたため
 SHIKEN00.DAT_003F8C	render	001541		謎	It is a mystery	2
 SHIKEN00.DAT_003F92	render	0015E3		第{zero:01}問	Question [zer01]	7
 SHIKEN00.DAT_003F9D	render	0015F5		第１０問	Question 10	8
-SHIKEN00.DAT_003FA9	render	001600		　グ{keep:01}リッ{keep:01}ケンの武器{keep:01}は？{nl}	What are Glicken's weapons?	33
+SHIKEN00.DAT_003FA9	render	001600		　グ{keep:01}リッ{keep:01}ケンの武器{keep:01}は？{nl}	What does Glicken use as a weapon?	33
 SHIKEN00.DAT_003FCE	render	00161D		素手	His bare hands	4
 SHIKEN00.DAT_003FD6	render	00162D		鋼の斧	A steel axe	6
 SHIKEN00.DAT_003FE0	render	00163D		バトル{keep:01}アックスの二刀流	A pair of Battle Axes	25

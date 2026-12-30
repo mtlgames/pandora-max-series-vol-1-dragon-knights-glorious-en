@@ -1,5 +1,5 @@
 id	kind	refs	dup	jp	en	bytes
-MF060.DAT_00408C	render	0006DC		{keep:01}ロッククライ{keep:01}ミングは…{wait}	Rock climbing isn't really my...	30
+MF060.DAT_00408C	render	0006DC		{keep:01}ロッククライ{keep:01}ミングは…{wait}	Rock climbing really isn't my thing...	30
 MF060.DAT_0040AE	render	00077B		崖上マクロエ{keep:01}ラー	Clifftop macro error	19
 MF060.DAT_0040C5	render	000B9C		泳ぎが得意なら渡れたのに…{wait}	If only I were a good swimmer, I could've gotten across...	28
 MF060.DAT_0040E5	render	000C36		泳ぎマクロエ{keep:01}ラー	Swimming macro error	19

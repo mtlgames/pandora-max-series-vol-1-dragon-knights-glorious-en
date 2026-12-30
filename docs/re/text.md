@@ -56,6 +56,8 @@ Format: `<len_byte> <opcode> [args...]`, where `<len_byte>` = `1 + arg_bytes` (t
 | `02 22 <arg>` | 1 | 161 | Format decimal vararg, auto-width (NOTE: `0x80023800` writes computed digit count into `<arg>` in RAM!) |
 | `02 23 <d>` | 1 | 0 | Format hex vararg, zero-padded to `<d>` fullwidth hex chars (`0x8006a9f8`) |
 
+- List rows expand `02 1B <id>` too, though no Japanese row uses it: with the hero renamed, `06_00.DAT`'s name-change and
+  character lists drew the new name (`tools/debug/listname.lua`, shots in `work/qa/listname_a` and `_b`).
 - Note on `02 01 <n>`: `0x02 0x01 <n>` is Japanese word-wrap glue (`59,288` occurrences). In English, we can omit
   `02 01` and wrap cleanly at word boundaries (or emit `02 01` only where needed); note that 4 rare script lines had
   malformed/unusual bytes (`01 01`, `09 02`, `09 81`, `03 be`) — inspect and handle cleanly in Phase 4's extractor.

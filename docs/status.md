@@ -35,11 +35,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     constrained field probes. No glyph fallback in the traced routes. `boxes.py` reported 0 problems
     on 11,980 placements in 49 groups. All 14 tests passed. See [marker notes](re/marker.md).
   - phase 6: all 11,566 rows in `script/` are English (`batches.py lint`: 0 problems). Every batch was reviewed by codex
-    (`tools/review.py`), then all 16 chapters in a story pass, then the exam questions against the library books. Every
-    Critical and Important finding is fixed, and every line changed late was read again. Story verdicts are in
-    `work/qa/story/`. `docs/polish.md` is fully ticked (6 waived for width). The 13 graphics groups in `gfx/*.tsv` are
-    redrawn in `gfx/out/` and pass `gfx.py check`. English cues for the burnt-in captions of `RISUTORA.STR` are in
-    `tbl/risutora_subs.tsv`.
+    (`tools/review.py`), then the exam questions against the library books. After the harness review of phase 6 the
+    story pass was redone: each of the 16 chapters was read in full again after its last change, and has its own `ok`
+    in `work/qa/story/verdicts/` (older rounds: `reports_round*`, `archive/`). `docs/polish.md` is fully ticked; the
+    Minors turned down say why (`tools/polish.py`). The 13 graphics groups in `gfx/*.tsv` are redrawn in `gfx/out/` and
+    pass `gfx.py check`, source PNG included. `RISUTORA.STR` has 29 English cues in `tbl/risutora_subs.tsv`, timed to its
+    shots (`tests/test_subs.py`).
+  - `tlform.compose` now carries the pixels already used across a `{pause}`, keeps the space after it and counts the
+    closing quote. `tests/test_tlform.py` measures every finished line of the script. Still to see on screen in phase 7:
+    a pause that breaks the line (`01_00.DAT_00C9DC`).
 - **Next (phase 7):**
   1. Write the inserter in `tools/build.py` (`patched_files()` still returns nothing, so the normal build is Japanese).
      `tools/marker.py` already repacks scripts, EXE, overlays and the font for the marker disc: start from it.
@@ -47,7 +51,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      `[tokens]` in the `en` column compile to. Leave the five formatting templates in `tools/marker.py` alone and keep the
      TITLE keys in step. Widths: `tbl/limits.tsv` and `tbl/limits_local.tsv`.
   2. Put `gfx/out/` back through the build with `tools/gfx.py` (`Picture.encode`), every copy on disc.
-  3. Find out whether the game ever plays `risutora.str`; if so, build the subtitle overlay ([fmv.md](re/fmv.md), D11).
+  3. Find out whether the game ever plays `risutora.str`; if so, build the subtitle overlay: outlined lettering, no
+     backing box ([fmv.md](re/fmv.md), D11).
   4. Add `romdiff.py` with allowed ranges to `tools/check.py` and set the phase 7 check in `status.json`.
 - **Open bugs:** none blocking phase 7. Before release, handle old Japanese custom names with the new FF
   alphabet, retest growing strings and confirm the original callers of the viewer-tested location,
@@ -56,4 +61,5 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (.bin: 196349664 bytes, CRC-32 75871740, MD5 3fca8d945da7e1455f55699a2704026c).
 - **Waiting on the user:** nothing blocking. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check
   the keyboard moves the menus; before release confirm preference on `RISUTORA.STR` (default plan: runtime subtitle
-  overlay so patch stays well under 16 MB).
+  overlay so patch stays well under 16 MB). Also before release, look over the shortened titles and credits: D12 and D13
+  in [decisions.md](decisions.md) ("Cute Food Thief", "Off with Porche", FREDERIC CHOPIN, ERIK SATIE).

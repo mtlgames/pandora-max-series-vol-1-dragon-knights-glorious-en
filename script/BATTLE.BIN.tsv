@@ -2,7 +2,7 @@ id	kind	refs	dup	jp	en	bytes
 BATTLE.BIN_011038	commands			{clear}{spacing:01}{speed:00}{xy16:20000000}攻撃{xy16:5C000000}特技{xy16:98000000}防御{xy16:D4000000}道具{xy16:10010000}逃走	{clear}{spacing:01}{speed:00}{xy16:20000000}Attack{xy16:5C000000}Skills{xy16:98000000}Defend{xy16:D4000000}Items{xy16:10010000}Flee	58
 BATTLE.BIN_01107C	result			{speed:00}戦闘に勝利した！！{nl}{decimal:05}の経験値と{nl}{decimal:05}ゴールドを手に入れた{page}	{speed:00}You won the battle!!{nl}Gained {decimal:05} experience{nl}and {decimal:05} gold.{page}	63
 BATTLE.BIN_0110BC	result			{speed:00}戦闘に勝利した！！{nl}{decimal:05}の経験値を手に入れた{page}	{speed:00}You won the battle!!{nl}Gained {decimal:05} experience.{page}	48
-BATTLE.BIN_0110ED	result			{string}を{number:01}こ手に入れた{page}	Got {string} x {number:01}!{page}	21
+BATTLE.BIN_0110ED	result			{string}を{number:01}こ手に入れた{page}	Got "{string}" x {number:01}!{page}	21
 BATTLE.BIN_011103	result			{given:00}は、レベルアップ！！{nl}ＨＰとＴＰが回復した{page}	{given:00} leveled up!!{nl}HP and TP were restored.{page}	47
 BATTLE.BIN_011133	result			・・・全滅した・・・	...The party was wiped out...	20
 BATTLE.BIN_011148	result			・・・敗走した・・・	...You fled in defeat...	20
@@ -10,7 +10,7 @@ BATTLE.BIN_01115D	result			・・・力尽きた・・・	...Your strength gave 
 BATTLE.BIN_011172	result			{string}をおぼえた{page}	Learned {string}!{page}	14
 BATTLE.BIN_01134C	battle			{given:00}：{nl}「やった！　勝てたぞ。{nl}戦えることが判っただけでも心強いな」{wait}	{given:00}:{nl}"Yes! I won!{nl}It's a relief just knowing I can fight."{wait}	69
 BATTLE.BIN_011392	battle			{given:00}：{nl}「石と技をうまく使えばなんとか戦えそうだな」{wait}	{given:00}:{nl}"If I use stones and my skill wisely,[n]I might just stand a chance."{wait}	53
-BATTLE.BIN_0113C8	battle			{given:00}：{nl}「な…、なんとか勝てた。{nl}でも…技だけじゃ、やっぱり心細いや。{nl}何か武器になるものでもあればいいけど…」{wait}	{given:00}:{nl}"I... I somehow won.{nl}But my skill alone still makes me nervous.{nl}If only I had something to use as a weapon..."{wait}	113
+BATTLE.BIN_0113C8	battle			{given:00}：{nl}「な…、なんとか勝てた。{nl}でも…技だけじゃ、やっぱり心細いや。{nl}何か武器になるものでもあればいいけど…」{wait}	{given:00}:{nl}"I... I won. Just barely.{nl}I don't like relying on that one skill.{nl}If only I had something to use as a weapon..."{wait}	113
 BATTLE.BIN_01143A	battle			{given:00}：{nl}「一体どう戦えば…。そうだ！{nl}さっき拾った{color:03}石{color:07}を投げつけてみよう。{nl}{color:03}道具{color:06}コマンドから{color:03}石{color:06}を選ぶ{color:07}んだ」{wait}	{given:00}:{nl}"How am I supposed to fight...? I know!{nl}I'll throw that {color:03}stone{color:07} I just picked up.{nl}Open {color:03}Items{color:06} and choose {color:03}Stone{color:06}{color:07}."{wait}	126
 BATTLE.BIN_0114B9	battle			{given:00}：{nl}「いけない、間違えたみたいだ。{nl}{color:03}道具{color:06}コマンドから{color:03}石{color:06}を選ぶ{color:07}んだ」{wait}	{given:00}:{nl}"Oh no, I think I got it wrong.{nl}Open {color:03}Items{color:06} and choose {color:03}Stone{color:06}{color:07}."{wait}	86
 BATTLE.BIN_011510	battle			{given:00}：{nl}「さっきのように{color:03}石{color:07}を投げつけよう。{nl}{color:03}道具{color:06}コマンドから{color:03}石{color:06}を選ぶ{color:07}んだ」{wait}	{given:00}:{nl}"I'll throw a {color:03}stone{color:07}, just like before.{nl}Open {color:03}Items{color:06} and choose {color:03}Stone{color:06}{color:07}."{wait}	96

@@ -140,7 +140,7 @@ def transparent_slides():
 
 def flat_slides():
     im = blank("S010")
-    block(im, ["Aiming to join the Dragon Knights,", "boys come flocking to", "Kaglantes, the capital."],
+    block(im, ["Aiming to join the Dragon Knights,", "boys come flocking to", "the capital of Kaglantes."],
           (8, 3, 304, 84), SANS, 21, fill=WHITE, slant=0.2)
     save("S010", im)
 

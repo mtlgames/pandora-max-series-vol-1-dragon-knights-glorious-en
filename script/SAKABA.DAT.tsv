@@ -56,7 +56,7 @@ SAKABA.DAT_00730B	render	000B20		{pair}「{indent}{keep:01}頼んでな{keep:01}
 SAKABA.DAT_00733A	render	000B2D		{pair}「{indent}他の人の{keep:01}じゃない{keep:02}の？」{dedent}{wait}	Isn't this somebody else's?	38
 SAKABA.DAT_007364	render	0010CA		{keep:01}ワッカ{keep:01}ワッカ熱燗	Hot Wakka-Wakka	22
 SAKABA.DAT_00737E	render	001110		ピ{keep:01}ノッ{keep:01}チン{keep:01}ソーダ	Pinotchin Soda	25
-SAKABA.DAT_00739B	render	001156		ムリ{keep:01}トール５年もの	5-Year-Old Muritole	21
+SAKABA.DAT_00739B	render	001156		ムリ{keep:01}トール５年もの	5-Year-Old Muritol	21
 SAKABA.DAT_0073B4	render	00119C		ブフ{keep:01}ランペ生酒	Unpasteurized Bouflampe Sake	17
 SAKABA.DAT_0073C9	render	0011E2		ガガリコ酒	Gagarico Liquor	10
 SAKABA.DAT_0073D7	render	001228		ライルメイズ{keep:01}ソーダ	Ryle Maize Soda	21

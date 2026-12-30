@@ -164,14 +164,15 @@ def measure(text):
     return px + max(0, gaps-1)
 
 
-def wrap(text, limit, first=None):
-    """Greedy word wrap of one paragraph into markup lines."""
-    lines, cur, room = [], "", limit if first is None else first
-    for word in text.split(" "):
-        trial = f"{cur} {word}" if cur else word
-        if cur and measure(trial) > room:
-            lines.append(cur)
-            cur, room = word, limit
+def wrap(text, limit, lead=""):
+    """Greedy word wrap of one paragraph into markup lines. `lead` is what the first line already holds (a {pause}
+    goes on in place): lines[0] continues it, and is empty when not even the first word fits after it."""
+    lines, cur = [], ""
+    for i, word in enumerate(text.split(" ")):
+        trial = f"{cur} {word}" if i else word
+        if word and measure((lead+cur).strip()) and measure(lead+trial) > limit:
+            lines.append(cur.rstrip())
+            cur, lead = word, ""
         else:
             cur = trial
     return lines + [cur]
@@ -206,38 +207,45 @@ def compose(row, en, group, limit):
         return head + (name_mark(speaker) + name_tail if speaker else "") + quoted + tail_, [len(lines)], problems
 
     most = LINES[group]
-    text_px = limit - ICON - (width('"')+1 if opened or closed else 0)
+    text_px = limit - ICON - (width('"')+1 if opened else 0)  # {indent} lines the text up behind the opening quote
+    if closed:
+        body = body.rstrip() + '"'  # wrapped with the last word: it takes room on the last line
     used, pages = 1 if speaker else 0, []
     out = head + (name_mark(speaker) + name_tail if speaker else "")
     if opened:
         out += '"' + opened[1:]
+    line, paused = "", False  # what the line being drawn holds, and whether it goes on after a {pause}
     for piece in re.split(r"(\{(?:page|wait|clear|pause|nl)\}|\[@[^\]]*\])", body):
         if piece in ("{page}", "{wait}", "{clear}"):
             pages.append(used)
-            out, used = out.rstrip() + piece, 0
+            out, used, line, paused = out.rstrip() + piece, 0, "", False
         elif piece == "{pause}":
             pages.append(used)
-            out, used = out + piece, 1
+            out, used, paused = out + piece, 1, True
         elif piece == "{nl}":
-            out += piece
+            out, line, paused = out + piece, "", False
         elif piece.startswith("[@"):
-            out += name_mark(piece[2:-1]) + "{nl}"
+            out, line, paused = out + name_mark(piece[2:-1]) + "{nl}", "", False
             used += 1
         elif piece.strip():
             if piece[0] == " " and not (pages or used or opened):
-                out += " "  # the string goes on after a name or item the game has just drawn
-            joined =piece if out.endswith("{pause}") else piece.lstrip()
-            for i, line in enumerate(lines := wrap(joined.rstrip() if not joined.endswith(" ") else joined, text_px)):
+                out, line = out + " ", " "  # the string goes on after a name or item the game has just drawn
+            text = piece.rstrip() if paused else piece.strip()
+            for i, new in enumerate(wrap(text, text_px, line)):
+                if i:
+                    out, line, paused = out + "{nl}", "", False
+                if not paused:
+                    if used >= most:
+                        pages.append(used)
+                        out, used = re.sub(r"(\{nl\})+$", "", out) + "{page}", 0
+                    used += 1
+                out, line = out + new, line + new
                 if (w := measure(line)) > text_px:
                     problems.append(f"word wider than the box ({w}px)")
-                if used >= most:
-                    pages.append(used)
-                    out, used = re.sub(r"(\{nl\})+$", "", out) + "{page}", 0
-                out += line + ("{nl}" if i < len(lines)-1 else "")
-                used += 1
+            if piece.endswith(" "):
+                out, line = out + " ", line + " "
     pages.append(used)
-    if closed:
-        out += '"' + closed.replace("」", "")
+    out += closed.replace("」", "")
     out = beats(out) if BEAT.search(row["jp"]) else out
     return out + tail.replace("　", ""), pages, problems
 

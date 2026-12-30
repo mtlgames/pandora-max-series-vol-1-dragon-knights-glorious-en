@@ -22,7 +22,7 @@ Source: Japanese Wikipedia (plot, endings) and the extracted script. The script 
 - **Cliff** (m): foster father, secretly a former Earth Corps captain.
 - **Gooriko Dobakinton** (m): Boheim bully. **Madigan Crow** (m): boss of the slums.
 - **Cynthia Falsetto** (f), **Joseph Lautrec**, **Gonzales Komedawara** (m): poets at Poetry Heart. **Charanpo Raan** (f): fan club.
-- **Bamul** (f): 800-year-old Kaiser Dragon. **Horus Sarashtan**: third prince, founded the Dragon Knights with her.
+- **Bamul** (f): Kaiser Dragon who has lived 1000 years. **Horus Sarashtan**: third prince, founded the Dragon Knights with her.
 - Before they are introduced, labels hide them: Young Man = Chico, Fiery Man = Bobo, Quiet Youth = Pat, Pretty Girl =
   Lilith, Girl = Porche (tavern) or Marian (street).
 

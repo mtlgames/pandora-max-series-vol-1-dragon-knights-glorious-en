@@ -156,7 +156,9 @@ def needs_english(entry):
     """Only JP holding Japanese is "untranslated": codes and blanks ("[color][var][end]", 40 rows in tybo) or text
     already in English ("THE END") would be re-queued forever and fail lint. Add this game's non-text kinds here."""
     # Fullwidth letters, "……" and "！！" need English too: the English font draws one-byte ASCII.
-    return bool(TOKEN.sub("", entry.get("jp") or "").strip(BLANK)) and not entry.get("en")
+    # A line that is only a name ("[Prill]") is spoken: left blank, the build would draw empty quote marks.
+    jp = entry.get("jp") or ""
+    return bool(TOKEN.sub("", jp).strip(BLANK) or any(n in jp for n in tlform.NAMES.values())) and not entry.get("en")
 
 
 def group_of(entry):
@@ -312,6 +314,9 @@ def problems(entry, en, terms):
         out.append("run of spaces inside the English (padding to force a wrap? use the line-break code)")
     want = Counter(t.lower() for t in TOKEN.findall(jp) if not free(t))  # [color 0f] == [color 0F]
     have = Counter(t.lower() for t in TOKEN.findall(en) if not free(t))
+    if n := jp_name_literals(jp):  # the JP spells out the hero's default name; the glossary wants the typed one
+        want["[daik]"] += min(n, max(0, have["[daik]"] - want["[daik]"]))
+        want += Counter()
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
     # only where the JP has conversions: elsewhere an English "100%" is plain text (guardian, printed by shot)
@@ -341,6 +346,10 @@ def problems(entry, en, terms):
         out.append(f"list has {len(lines(en))} lines, JP {len(lines(jp))}")
         return out + width_problems(entry, en)
     return out + width_problems(entry, en) + stub(en, jp)
+
+
+def jp_name_literals(jp):
+    return TOKEN.sub("\0", jp).count("ダイク")
 
 
 def free(token):
