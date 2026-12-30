@@ -1,0 +1,9 @@
+image	jp	en	rects	font	size	fill	line	align	note
+DKGT.BIN/AP00.TIM	ドラゴンナイツ グロリアス	-	139,91,67,6						kana removed from the sword blade of the English logo
+DKGT.BIN/DKG640.TIM	ドラゴンナイツ グロリアス	-	272,169,138,13						kana removed from the sword blade
+DKGD.BIN/Y002.TIM	ドラゴンナイツ グロリアス	-	139,121,67,7						kana removed from the sword blade
+DKGD.BIN/TIT.TIM	闇の蛹|やみのさなぎ	Chrysalis|of Darkness	all						title card; kana reading dropped
+DKGD.BIN/DR00_0.TIM	ぽん	PAT	52,0,75,125						sound effect
+DATA.GRP/HARUKI_2.PCK/N-827.DIV	ハルキリアス	Harkilias	all						copy of GRAPH.GRP/N-827.DIV
+DKGD.BIN/DR04_0.TIM	バーン	BAM!	0,0,320,80						sound effect
+DATA.GRP/D_HOLY.PCK/N-828.DIV	ドラゴンの聖地	Dragon Sanctuary	all						copy of GRAPH.GRP/N-828.DIV

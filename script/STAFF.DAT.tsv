@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
-STAFF.DAT_001BD4	render	000C7D		画像選択エ{keep:01}ラー{pause}		19
-STAFF.DAT_001BEB	render	000D7D		画像選択エ{keep:01}ラー{pause}		19
-STAFF.DAT_001C02	render	0019C0		{keep:01}セーブします{keep:01}か？		22
-STAFF.DAT_001C1C	render	0019F4		する		4
-STAFF.DAT_001C24	render	001A04		しない		6
+STAFF.DAT_001BD4	render	000C7D		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+STAFF.DAT_001BEB	render	000D7D		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+STAFF.DAT_001C02	render	0019C0		{keep:01}セーブします{keep:01}か？	Save your game?	22
+STAFF.DAT_001C1C	render	0019F4		する	Yes	4
+STAFF.DAT_001C24	render	001A04		しない	No	6

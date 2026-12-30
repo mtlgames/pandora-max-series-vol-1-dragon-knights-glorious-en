@@ -5,18 +5,18 @@ SLPS_023.91_000160	debug			フォントデータが開けなかった！	Could n
 SLPS_023.91_000180	debug			見慣れないモードを呼び出そうとしていました。あぶないなぁ。	Tried to call up an unfamiliar mode. That was close.	58
 SLPS_023.91_000214	party			越前	Echizen	4
 SLPS_023.91_000234	party			プリル	Prill	6
-SLPS_023.91_000254	party			チコ		4
+SLPS_023.91_000254	party			チコ	Chico	4
 SLPS_023.91_000274	party			パット	Pat	6
 SLPS_023.91_000294	party			ボーボ	Bobo	6
-SLPS_023.91_0002B4	party			リリス		6
+SLPS_023.91_0002B4	party			リリス	Lilith	6
 SLPS_023.91_0002FC	party			隊列	Formation	4
 SLPS_023.91_000304	party			ＨＰ{xy:4000}攻{xy:7000}守	HP{xy:4000}Attack{xy:7000}Defense	16
 SLPS_023.91_00034C	party			越前	Echizen	4
 SLPS_023.91_000360	party			プリル	Prill	6
-SLPS_023.91_000374	party			チコ		4
+SLPS_023.91_000374	party			チコ	Chico	4
 SLPS_023.91_000388	party			パット	Pat	6
 SLPS_023.91_00039C	party			ボーボ	Bobo	6
-SLPS_023.91_0003B0	party			リリス		6
+SLPS_023.91_0003B0	party			リリス	Lilith	6
 SLPS_023.91_0003D8	party			高宮　陣	Jin Takamiya	8
 SLPS_023.91_000408	party			プリル	Prill	6
 SLPS_023.91_000438	party			チコ・ナバント	Chico Navant	14
@@ -41,7 +41,7 @@ SLPS_023.91_000AA4	status			／{xy:0012}／	/{xy:0012}/	8
 SLPS_023.91_000AB0	status			ＨＰ{xy:0010}ＴＰ	HP{xy:0010}TP	12
 SLPS_023.91_000AC0	status			レベル	Level	6
 SLPS_023.91_000AC8	status			攻撃力	Attack	6
-SLPS_023.91_000AD0	status			防御力		6
+SLPS_023.91_000AD0	status			防御力	Defense	6
 SLPS_023.91_000AD8	status			知力	Wisdom	4
 SLPS_023.91_000AE0	status			すばやさ	Speed	8
 SLPS_023.91_000AEC	status			経験値	Experience	6
@@ -49,7 +49,7 @@ SLPS_023.91_000AF4	status			次のレベルまであと	Until next level	18
 SLPS_023.91_000C38	equipment			武器：{xy:0010}防具：{xy:0E20}盾：	Weapon{xy:0010}Armor{xy:0E20}Shield	24
 SLPS_023.91_000C54	equipment			装備解除{xy:20A0}{color:02}△{color:07}ボタンで最強装備	Unequip{xy:20A0}{color:02}△{color:07}: equip best gear	36
 SLPS_023.91_000C7C	equipment			なし	None	4
-SLPS_023.91_000C84	equipment			アイテム情報{xy:0066}{color:03}上段：{color:07}選択中の能力{xy:0076}{color:04}下段：{color:07}装備中の能力	Item Info{xy:0066}{color:03}Top:{color:07} stats of selection{xy:0076}{color:04}Bottom:{color:07} stats now equipped	68
+SLPS_023.91_000C84	equipment			アイテム情報{xy:0066}{color:03}上段：{color:07}選択中の能力{xy:0076}{color:04}下段：{color:07}装備中の能力	Item Info{xy:0066}{color:03}Top:{color:07} selected item{xy:0076}{color:04}Bottom:{color:07} equipped item	68
 SLPS_023.91_000CCC	equipment			武器：	Weapon	6
 SLPS_023.91_000CD4	equipment			防具：	Armor	6
 SLPS_023.91_000CDC	equipment			盾：	Shield	4
@@ -101,9 +101,9 @@ SLPS_023.91_0010B0	item	06913C		隕鉄刀。突き以外は高性能。	A meteor
 SLPS_023.91_0010CC	item	069138		スターソード	Star Sword	12
 SLPS_023.91_0010DC	item	069134		横薙ぎに突出した性能を持つナイフ。	A knife with outstanding horizontal slashes.	34
 SLPS_023.91_001100	item	069130		ビーストキラー	Beast Killer	14
-SLPS_023.91_001110	item	06912C		見た目だけは豪華な剣。	A sword that is gorgeous in looks only.	22
+SLPS_023.91_001110	item	06912C		見た目だけは豪華な剣。	A gorgeous sword. That's about it.	22
 SLPS_023.91_001128	item	069128		ゴウジャスソード	Gorgeous Sword	16
-SLPS_023.91_00113C	item	069124		装備すると身のこなしが切れる槍。	A spear that sharpens your movements[n]when equipped.	32
+SLPS_023.91_00113C	item	069124		装備すると身のこなしが切れる槍。	A spear that makes you more agile[n]when equipped.	32
 SLPS_023.91_001160	item	069120		ドラゴンファギー	Dragon Fauchard	16
 SLPS_023.91_001174	item	06911C		竜を刀身に彫り込んだ万能剣。	An all-purpose sword with a dragon[n]engraved on the blade.	28
 SLPS_023.91_001194	item	069118		ドラゴンソード	Dragon Sword	14
@@ -127,7 +127,7 @@ SLPS_023.91_001340	item	0690CC		突きにくい分振り下ろしやすい刀。
 SLPS_023.91_001364	item	0690C4		刀身が波形の短剣。水平攻撃向き。	A dagger with a wavy blade.[n]Suits horizontal attacks.	32
 SLPS_023.91_001388	item	0690BC		片刃の曲刀。水平攻撃向き。	A single-edged curved sword.[n]Suits horizontal attacks.	26
 SLPS_023.91_0013A4	item	0690B8		サーベル	Saber	8
-SLPS_023.91_0013B0	item	0690B4		比較的無難な性能の剣。	A sword with fairly safe, steady performance.	22
+SLPS_023.91_0013B0	item	0690B4		比較的無難な性能の剣。	A reasonably reliable sword.	22
 SLPS_023.91_0013C8	item	0690B0		グラディウス	Gladius	12
 SLPS_023.91_0013D8	item	0690AC		突きに突出した性能を示す小剣。	A small sword with outstanding thrusts.	30
 SLPS_023.91_0013F8	item	0690A8		スモールソード	Small Sword	14
@@ -142,21 +142,21 @@ SLPS_023.91_0014C4	item	069084		横斬りに向いた広刃剣。	A broadsword s
 SLPS_023.91_0014DC	item	069080		ブロードソード	Broadsword	14
 SLPS_023.91_0014EC	item	06907C		横斬りに向いた長い剣。	A long sword suited to horizontal slashes.	22
 SLPS_023.91_001504	item	069078		ロングソード	Long Sword	12
-SLPS_023.91_001514	item	069074		横斬りに向いた短めの剣。	A shortish sword suited to horizontal slashes.	24
+SLPS_023.91_001514	item	069074		横斬りに向いた短めの剣。	A shorter sword suited to horizontal slashes.	24
 SLPS_023.91_001530	item	069070		ショートソード	Short Sword	14
 SLPS_023.91_001540	item	069204		お父さんにもらった鎧。	The armor I got from my father.	22
 SLPS_023.91_001558	item	069200		父さんの鎧	Father's Armor	10
 SLPS_023.91_001564	item	0691FC		装備すると次第にケガが直る謎の鎧。	Mysterious armor that gradually heals your[n]wounds while you wear it.	34
 SLPS_023.91_001588	item	0691F8		太古の鎧	Ancient Armor	8
-SLPS_023.91_001594	item	0691F4		たまに相手の攻撃を見切れる。	Sometimes lets you see through enemy attacks.	28
+SLPS_023.91_001594	item	0691F4		たまに相手の攻撃を見切れる。	Sometimes lets you anticipate enemy attacks.	28
 SLPS_023.91_0015B4	item	0691F0		英雄のマント	Hero's Cloak	12
 SLPS_023.91_0015C4	item	0691EC		天使のように軽やかに動ける軽量鎧。	Lightweight armor that lets you move[n]as nimbly as an angel.	34
 SLPS_023.91_0015E8	item	0691E8		天使の鎧	Angel Armor	8
 SLPS_023.91_0015F4	item	0691E4		防御力重視の鎧。重過ぎて動作が…。	Armor that puts defense first.[n]It's so heavy that moving in it is...	34
 SLPS_023.91_001618	item	0691E0		ヘビーアーマー	Heavy Armor	14
-SLPS_023.91_001628	item	0691DC		貴族が金を元に作った黄金の鎧。	Golden armor a noble had made out of gold.	30
+SLPS_023.91_001628	item	0691DC		貴族が金を元に作った黄金の鎧。	Armor a noble had crafted from solid gold.	30
 SLPS_023.91_001648	item	0691D8		ゴールドメイル	Gold Mail	14
-SLPS_023.91_001658	item	0691D4		毒とひきかえに、特殊効果に耐性。	Resists special effects, at the price of poison.	32
+SLPS_023.91_001658	item	0691D4		毒とひきかえに、特殊効果に耐性。	Resists special effects but poisons the wearer.	32
 SLPS_023.91_00167C	item	0691D0		デーモンメイル	Demon Mail	14
 SLPS_023.91_00168C	item	0691CC		獣骨製鎧。横斬りに強く突きに弱い。	Armor made of beast bone. Strong against[n]horizontal slashes, weak against thrusts.	34
 SLPS_023.91_0016B0	item	0691C8		ボーンアーマー	Bone Armor	14
@@ -172,7 +172,7 @@ SLPS_023.91_001798	item	0691A4		使いやすい鎖の鎧。突きが弱点。	Ea
 SLPS_023.91_0017B8	item	0691A0		チェインメイル	Chain Mail	14
 SLPS_023.91_0017C8	item	06919C		ないよりマシな皮鎧。突きには弱い。	Leather armor that's better than nothing.[n]Weak against thrusts.	34
 SLPS_023.91_0017EC	item	069198		レザーアーマー	Leather Armor	14
-SLPS_023.91_0017FC	item	06923C		たまに相手の攻撃を見切る。	Sometimes sees through enemy attacks.	26
+SLPS_023.91_0017FC	item	06923C		たまに相手の攻撃を見切る。	Sometimes lets you anticipate enemy attacks.	26
 SLPS_023.91_001818	item	069238		紋章の盾	Crest Shield	8
 SLPS_023.91_001824	item	069234		騎士が愛用した小型の盾。	A small shield favored by knights.	24
 SLPS_023.91_001840	item	069230		ヒーターシールド	Heater Shield	16
@@ -187,10 +187,10 @@ SLPS_023.91_001908	item	069210		バックラー	Buckler	10
 SLPS_023.91_001914	item	06920C		片手で使えるとても軽く小さな盾。	A tiny, very light shield you can use[n]with one hand.	32
 SLPS_023.91_001938	item	069208		スモールシールド	Small Shield	16
 SLPS_023.91_00194C	item	06926C		どんな病気も治すといわれる伝説の秘薬。すべての状態異常を回復。	A legendary elixir said to cure any illness.[n]Heals all status ailments.	62
-SLPS_023.91_00198C	item	069268		千年草の秘薬	Millennium Elixir	12
+SLPS_023.91_00198C	item	069268		千年草の秘薬	Millennium Herb	12
 SLPS_023.91_00199C	item	069264		ドラゴンが流した涙といわれる聖水。ＨＰを１にして、戦闘復帰。	Holy water said to be the tears of a dragon.[n]Returns an ally to battle with 1 HP.	60
 SLPS_023.91_0019DC	item	069260		ドラゴンの滴	Dragon's Teardrop	12
-SLPS_023.91_0019EC	item	06925C		ＨＰ、ＴＰがともに完全回復する。ただしとても苦く、食用には不適。	Fully restores both HP and TP. However, it's[n]very bitter and not fit for eating.	64
+SLPS_023.91_0019EC	item	06925C		ＨＰ、ＴＰがともに完全回復する。ただしとても苦く、食用には不適。	Fully restores HP and TP.[n]Too bad it's far too bitter to eat.	64
 SLPS_023.91_001A30	item	069258		癒しの実	Healing Fruit	8
 SLPS_023.91_001A3C	item	069254		さまざまな薬を調合したもの。味方１人のＴＰが５０回復。	A blend of various medicines.[n]Restores 50 TP to one ally.	54
 SLPS_023.91_001A74	item	06924C		魔力が込められた奇跡の水。味方全員のＨＰが５０回復。	Miraculous water infused with magic power.[n]Restores 50 HP to all allies.	52
@@ -198,7 +198,7 @@ SLPS_023.91_001AAC	item	069244		体に良い草を調合したもの。味方１
 SLPS_023.91_001AE4	item	06928C		ダッシュ力を瞬間的に上昇させ、逃げる。	Gives you a burst of running speed to escape.	38
 SLPS_023.91_001B0C	item	069288		ナパナパの皮	Napanapa Peel	12
 SLPS_023.91_001B1C	item	069284		羽に似た形のキノコ。戦闘中に使うと一時的に素早さが上がる。	A mushroom shaped like a feather.[n]Use in battle to raise Speed for a while.	58
-SLPS_023.91_001B58	item	069280		天使の羽		8
+SLPS_023.91_001B58	item	069280		天使の羽	Angel Feather	8
 SLPS_023.91_001B64	item	06927C		魔法の薬。戦闘中に使うと一時的に防御力が上がる。	A magic potion.[n]Use in battle to raise Defense for a while.	48
 SLPS_023.91_001B98	item	069278		ガードポーション	Guard Potion	16
 SLPS_023.91_001BAC	item	069274		ピリリと辛い木の実。戦闘中に使うと一時的に攻撃力が上がる。	A nut with a spicy kick.[n]Use in battle to raise Attack for a while.	58
@@ -240,7 +240,7 @@ SLPS_023.91_0020A4	item	0692FC		笛の音が瞼を重くする。敵を眠らせ
 SLPS_023.91_0020D8	item	0692F8		子守りの笛	Lullaby Flute	10
 SLPS_023.91_0020E4	item	06936C		この実を食べると急激に成長し、レベルが上がる。	Eating this fruit makes you grow rapidly[n]and raises your level.	46
 SLPS_023.91_002114	item	069368		成長の実	Growth Fruit	8
-SLPS_023.91_002120	item	069364		カカスという動物のくちばしに似た木の実。塗ると素早さが成長。	A nut like the beak of an animal called the[n]cacus. Rub it on to increase Speed.	60
+SLPS_023.91_002120	item	069364		カカスという動物のくちばしに似た木の実。塗ると素早さが成長。	A nut shaped like a cacus's beak.[n]Rub it on to increase Speed.	60
 SLPS_023.91_002160	item	069360		カカスのくちばし	Cacus Beak	16
 SLPS_023.91_002174	item	06935C		ありがたいお言葉が書いてある本。知能が成長。	A book filled with precious words of wisdom.[n]Increases Wisdom.	44
 SLPS_023.91_0021A4	item	069358		先人の教え	Ancestors' Wisdom	10
@@ -264,11 +264,11 @@ SLPS_023.91_002380	item	0694AC		解毒剤の原料。小さくカワイイ芽。
 SLPS_023.91_0023A4	item	0694A8		スネの芽	Shin Sprout	8
 SLPS_023.91_0023B0	item	0694A4		解毒剤の原料。きれいな花だが、足のにおいに似た、臭い香りがする。	An antidote ingredient. A pretty flower,[n]but it stinks like smelly feet.	64
 SLPS_023.91_0023F4	item	0694A0		アシの花	Foot Flower	8
-SLPS_023.91_002400	item	06949C		解毒剤の原料。食べてもまずい。	An antidote ingredient. Tastes bad, too.	30
+SLPS_023.91_002400	item	06949C		解毒剤の原料。食べてもまずい。	An antidote ingredient. Tastes awful.	30
 SLPS_023.91_002420	item	069498		ミミの実	Ear Fruit	8
 SLPS_023.91_00242C	item	069494		解毒剤の原料。直径５ｃｍぐらいの大きな種。	An antidote ingredient.[n]A large seed about 5 cm across.	42
 SLPS_023.91_002458	item	069490		コシの種	Hip Seed	8
-SLPS_023.91_002464	item	069484		『リザードマンが嫌いなのは、花の種』と書かれている。	It says, 'What Lizardmen hate is Flower Seeds.'	52
+SLPS_023.91_002464	item	069484		『リザードマンが嫌いなのは、花の種』と書かれている。	It says, 'Lizardmen hate Flower Seeds.'	52
 SLPS_023.91_00249C	item	069480		骸骨の紙切れ	Skeleton's Note	12
 SLPS_023.91_0024AC	item	06947C		中に空気をつめた袋。穏やかな湖で泳ぐことができる。	A bag filled with air.[n]Lets you swim in calm lakes.	50
 SLPS_023.91_0024E0	item	069474		急な斜面を登るための道具。崖も登ることができる。	Gear for climbing steep slopes.[n]You can even climb cliffs with it.	48
@@ -279,16 +279,16 @@ SLPS_023.91_002568	item	069464		シンシアのキスマーク入りシルクの
 SLPS_023.91_0025B0	item	069460		ハンカチーフ	Handkerchief	12
 SLPS_023.91_0025C0	item	06945C		ゴンザレス・コメダワラの肖像画が入ったロケットペンダント。	A locket pendant holding a portrait of[n]Gonzales Komedawara.	58
 SLPS_023.91_0025FC	item	069458		ロケット	Locket	8
-SLPS_023.91_002608	item	069454		巨大迷路完全制覇の証。	Proof of completely conquering the giant maze.	22
+SLPS_023.91_002608	item	069454		巨大迷路完全制覇の証。	Proof that you conquered the entire giant maze.	22
 SLPS_023.91_002620	item	069450		迷路マスター勲章	Maze Master Medal	16
 SLPS_023.91_002634	item	06944C		巨大迷路の『コイン拾い・上級コース』クリアの証。	Proof of clearing the giant maze's[n]'Coin Collecting: Advanced Course'.	48
 SLPS_023.91_002668	item	069448		メダル収集認定証	Medal Hunter Award	16
 SLPS_023.91_00267C	item	069444		巨大迷路の『タイムアタック・上級コース』クリアの証。	Proof of clearing the giant maze's[n]'Time Attack: Advanced Course'.	52
 SLPS_023.91_0026B4	item	069440		迷路早解き認定証	Maze Speed Award	16
 SLPS_023.91_0026C8	item	06943C		色とりどりの貝殻でできた、手のひらサイズの船。	A palm-sized ship made of colorful seashells.	46
-SLPS_023.91_0026F8	item	069438		貝殻の船		8
+SLPS_023.91_0026F8	item	069438		貝殻の船	Seashell Ship	8
 SLPS_023.91_002704	item	069434		大きな『ハナマル』が描かれた認定証。何を認定するものかは謎。	A certificate with a big 'gold star' drawn on it.[n]What it certifies is a mystery.	60
-SLPS_023.91_002744	item	069430		ハナマル認定証		14
+SLPS_023.91_002744	item	069430		ハナマル認定証	Gold Star Award	14
 SLPS_023.91_002754	item	06942C		森のどこかにいる『おじいさん』に届ける貼り薬。	A medicated patch to deliver to the 'old man'[n]somewhere in the forest.	46
 SLPS_023.91_002784	item	069428		青年の貼り薬	Young Man's Patch	12
 SLPS_023.91_002794	item	069424		森のどこかにいる青年『シベール』に届ける弁当箱。	A lunch box to deliver to 'Sybel', a young man[n]somewhere in the forest.	48
@@ -306,13 +306,13 @@ SLPS_023.91_002910	item	0693F0		勇者の杖	Hero's Staff	8
 SLPS_023.91_00291C	item	0693EC		聖獣か？　モンスターか？　謎の動物が歌っている姿をかたどった人形。	A sacred beast? A monster? A doll of[n]a mysterious animal in the middle of a song.	66
 SLPS_023.91_002960	item	0693E8		歌うブッチ人形	Singing Butch Doll	14
 SLPS_023.91_002970	item	0693E4		ガラス細工の美しい小物。	A beautiful little ornament made of glass.	24
-SLPS_023.91_00298C	item	0693E0		雪のうさぎ		10
+SLPS_023.91_00298C	item	0693E0		雪のうさぎ	Snow Rabbit	10
 SLPS_023.91_002998	item	0693DC		ドクロの置物。銀色に光っている。	A skull ornament. It gleams silver.	32
-SLPS_023.91_0029BC	item	0693D8		銀色のドクロ		12
-SLPS_023.91_0029CC	item	0693D0		武器屋でもらう	Get at Weapon Shop	14
+SLPS_023.91_0029BC	item	0693D8		銀色のドクロ	Silver Skull	12
+SLPS_023.91_0029CC	item	0693D0		武器屋でもらう	At the weapon shop	14
 SLPS_023.91_0029DC	item	0693CC		ドラゴンナイツの受験票。	An exam ticket for the Dragon Knights.	24
 SLPS_023.91_0029F8	item	0693C4		とても軽い、謎の鉱石。	A very light mystery ore.	22
-SLPS_023.91_002A10	item	0693C0		謎の鉱石		8
+SLPS_023.91_002A10	item	0693C0		謎の鉱石	Mystery Ore	8
 SLPS_023.91_002A1C	item	0693BC		互いに見つめあう男女の細工が施されたブローチ。	A brooch decorated with a man and a woman[n]gazing at each other.	46
 SLPS_023.91_002A4C	item	0693B8		地底湖のブローチ	Cave Lake Brooch	16
 SLPS_023.91_002A60	item	0693B4		グーリコの宝物。お手製のバッジ。	Gooriko's treasure. A homemade badge.	32
@@ -321,7 +321,7 @@ SLPS_023.91_002A98	item	0693AC		ペンダント型のお守り。アクセサリ
 SLPS_023.91_002AD8	item	0693A4		底が深いなべ。	A deep-bottomed pot.	14
 SLPS_023.91_002AE8	item	06939C		誰が吹いてもいい音が鳴るたて笛。	A recorder that sounds good[n]no matter who plays it.	32
 SLPS_023.91_002B0C	item	069394		火をつけるための道具。火打ち金と打ち合わせて、火花を起こす。	A tool for lighting fires.[n]Strike it against steel to make sparks.	60
-SLPS_023.91_002B4C	item	069390		火打ち石		8
+SLPS_023.91_002B4C	item	069390		火打ち石	Flint	8
 SLPS_023.91_002B58	item	06938C		丈夫なロープ。	A sturdy rope.	14
 SLPS_023.91_002B68	skill	06957C		攻撃音が竜の咆哮に聞こえるという最終奥義。連携元は不明。	The ultimate move, said to sound like a[n]dragon's roar. What it combos from is unknown.	56
 SLPS_023.91_002BA4	skill	069578		ドラゴンロア	Dragon Roar	12
@@ -329,7 +329,7 @@ SLPS_023.91_002BB4	skill	069574		アヴォイディングから連携。ジャ�
 SLPS_023.91_002BEC	skill	069570		ノーブルランス	Noble Lance	14
 SLPS_023.91_002BFC	skill	069568		バディブレイク	Body Break	14
 SLPS_023.91_002C0C	skill	069564		フェイクスタッブから連携。東洋の剣豪があみだした突きの奥義。	Combo from Fake Stab. A secret thrust devised[n]by a master swordsman of the East.	60
-SLPS_023.91_002C4C	skill	069560		スリースタッブ	Three Stab	14
+SLPS_023.91_002C4C	skill	069560		スリースタッブ	Triple Stab	14
 SLPS_023.91_002C5C	skill	06955C		エアストライクから連携。敵の物理攻撃を必ず避ける。	Combo from Air Strike.[n]Always dodges the enemy's physical attacks.	50
 SLPS_023.91_002C90	skill	069558		アヴォイディング	Avoiding	16
 SLPS_023.91_002CA4	skill	069554		エアストライクから連携。真空刃で１列を攻撃。風属性。	Combo from Air Strike. Attacks one row[n]with vacuum blades. Wind element.	52
@@ -361,7 +361,7 @@ SLPS_023.91_003008	skill	0695B4		ハードアタックから連携。敵を突�
 SLPS_023.91_00303C	skill	0695B0		ムーンスロウ	Moon Throw	12
 SLPS_023.91_00304C	skill	0695AC		ハードガードから連携。チコの怒り大爆発。	Combo from Hard Guard.[n]Chico's rage goes off with a bang.	40
 SLPS_023.91_003078	skill	0695A8		バーストレイジ	Burst Rage	14
-SLPS_023.91_003088	skill	0695A4		敵１列の足元をなぎ払う。横斬りから連携。	Sweeps the feet of one row of enemies.[n]Combo from Horizontal Slash.	40
+SLPS_023.91_003088	skill	0695A4		敵１列の足元をなぎ払う。横斬りから連携。	Trips an entire row of enemies with a sweep.[n]Combo from Horizontal Slash.	40
 SLPS_023.91_0030B4	skill	0695A0		ダウンスラッシュ	Down Slash	16
 SLPS_023.91_0030C8	skill	06959C		身体を回転させて竜巻を呼び、敵全体を攻撃。縦斬りから連携。	Spins to call up a tornado and attack all[n]enemies. Combo from Vertical Slash.	58
 SLPS_023.91_003104	skill	069598		ダークトルネード	Dark Tornado	16
@@ -391,7 +391,7 @@ SLPS_023.91_0034A0	skill	069600		沖の夕焼け	Offshore Sunset	10
 SLPS_023.91_0034AC	skill	0695FC		時化の出港から連携。攻撃力を一時的に上昇。	Combo from Stormy Departure.[n]Raises Attack for a while.	42
 SLPS_023.91_0034D8	skill	0695F4		素早いステップインから攻撃。突きから連携。水属性。	Steps in quickly and attacks.[n]Combo from Thrust. Water element.	50
 SLPS_023.91_00350C	skill	0695F0		凪の出港	Calm Departure	8
-SLPS_023.91_003518	skill	0695EC		目をつぶって、大きく振り下ろす。縦斬りから連携。水属性。	Closes the eyes and takes a big downward swing.[n]Combo from Vertical Slash. Water element.	56
+SLPS_023.91_003518	skill	0695EC		目をつぶって、大きく振り下ろす。縦斬りから連携。水属性。	Swings down hard with eyes closed.[n]Combo from Vertical Slash. Water element.	56
 SLPS_023.91_003554	skill	0695E8		時化の出港	Stormy Departure	10
 SLPS_023.91_003560	skill	0696BC		ミスティムーンから連携。１体の敵を突き、そのまま敵に突撃。	Combo from Misty Moon.[n]Stabs one enemy and keeps right on charging.	58
 SLPS_023.91_00359C	skill	0696B8		エターナルヘブン	Eternal Heaven	16
@@ -461,9 +461,9 @@ SLPS_023.91_003D1C	skill	069774		毒の沼が敵１列の足下に広がり、�
 SLPS_023.91_003D48	skill	069770		ペインズ	Pains	8
 SLPS_023.91_003D54	skill	06976C		敵１列に悪魔がささやき、混乱に陥れる。	A devil whispers to one row of enemies,[n]throwing them into confusion.	38
 SLPS_023.91_003D7C	skill	069768		ラフリュージョン	Laughlusion	16
-SLPS_023.91_003D90	skill	069764		口を硬直させ、敵１列を沈黙させる。	Stiffens the mouths of one row of enemies,[n]silencing them.	34
+SLPS_023.91_003D90	skill	069764		口を硬直させ、敵１列を沈黙させる。	Locks the jaws of one row of enemies,[n]silencing them.	34
 SLPS_023.91_003DB4	skill	069760		クウィエット	Quiet	12
-SLPS_023.91_003DC4	skill	06975C		敵１列を怠惰な空気が包み、動きを遅くする。	Lazy air wraps around one row of enemies[n]and slows their movements.	42
+SLPS_023.91_003DC4	skill	06975C		敵１列を怠惰な空気が包み、動きを遅くする。	An aura of lethargy surrounds one row[n]of enemies, slowing their movements.	42
 SLPS_023.91_003DF0	skill	069758		レイフィア	Layfia	10
 SLPS_023.91_003DFC	skill	069754		暖かな空気が流れ、敵１列をとても深い眠りが襲う。	Warm air drifts in, and a very deep sleep[n]falls on one row of enemies.	48
 SLPS_023.91_003E30	skill	069750		フォールアスリープ	Fall Asleep	18
@@ -519,7 +519,7 @@ SLPS_023.91_004214	chapter	069A88		３章・ガムリンの森・泉	Chapter 3: 
 SLPS_023.91_00422C	chapter	069A84		１章・完	Chapter 1: End	8
 SLPS_023.91_004238	chapter	069A80		最終章・ソウルラバーズ	Final Chapter: Soul Lovers	22
 SLPS_023.91_004250	chapter	069A7C		最終章・日曜日の朝	Final Chapter: Sunday Morning	18
-SLPS_023.91_004264	chapter	069A78		最終章・ホルスとの誓い	Final Chapter: The Vow with Horus	22
+SLPS_023.91_004264	chapter	069A78		最終章・ホルスとの誓い	Final Chapter: The Vow We Made with Horus	22
 SLPS_023.91_00427C	chapter	069A64		３章・ヴィゴの岩壁	Chapter 3: Vigo Cliffs	18
 SLPS_023.91_004290	chapter	069A58		３章・ソウルラバーズ（４週目）	Chapter 3: Soul Lovers (Week 4)	30
 SLPS_023.91_0042B0	chapter	069A54		３章・ソウルラバーズ（３週目）	Chapter 3: Soul Lovers (Week 3)	30
@@ -545,14 +545,14 @@ SLPS_023.91_0044D4	chapter	0699F4		３章・ハルキリアス全図	Chapter 3: 
 SLPS_023.91_0044EC	chapter	0699F0		２章・冷たい男（猫目亭）	Chapter 2: The Cold Man (Cat's Eye Inn)	24
 SLPS_023.91_004508	chapter	0699EC		２章・熱い男（ホテルローズロッサ）	Chapter 2: The Fiery Man (Hotel Rosa Rossa)	34
 SLPS_023.91_00452C	chapter	0699E8		１章・親友グーリコ	Chapter 1: My Best Friend Gooriko	18
-SLPS_023.91_004540	chapter	0699E4		最終章・超える者の名	Final Chapter: Name of One Who Surpasses	20
+SLPS_023.91_004540	chapter	0699E4		最終章・超える者の名	Final Chapter: The Victor's Name	20
 SLPS_023.91_004558	chapter	0699E0		最終章・雑草の実力	Final Chapter: The Strength of Weeds	18
 SLPS_023.91_00456C	chapter	0699DC		最終章・窮鼠のひと噛み	Final Chapter: A Cornered Rat's Bite	22
 SLPS_023.91_004584	chapter	0699D8		最終章・仲間と共に（エンディング０９）	Final Chapter: With My Friends (Ending 09)	38
 SLPS_023.91_0045AC	chapter	0699D4		最終章・ポーチェとの旅立ち（エンディング１４）	Final Chapter: Off with Porche (Ending 14)	46
-SLPS_023.91_0045DC	chapter	0699D0		最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina's Fiery Love (Ending 25)	44
+SLPS_023.91_0045DC	chapter	0699D0		最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina Won't Quit (Ending 25)	44
 SLPS_023.91_00460C	chapter	0699CC		最終章・マリアンとの家庭（エンディング１２）	Final Chapter: Home with Marian (Ending 12)	44
-SLPS_023.91_00463C	chapter	0699C8		最終章・ポーチェの笑顔に（エンディング０４）	Final Chapter: To Porche's Smile (Ending 04)	44
+SLPS_023.91_00463C	chapter	0699C8		最終章・ポーチェの笑顔に（エンディング０４）	Final Chapter: Porche's Smile (Ending 04)	44
 SLPS_023.91_00466C	chapter	0699C4		最終章・リリスを待つ日々（エンディング１９）	Final Chapter: Waiting for Lilith (Ending 19)	44
 SLPS_023.91_00469C	chapter	0699C0		最終章・パトリシアの勇者（エンディング２４）	Final Chapter: Patricia's Hero (Ending 24)	44
 SLPS_023.91_0046CC	chapter	0699BC		最終章・さらばパトリシア（エンディング０７）	Final Chapter: Goodbye, Patricia (Ending 07)	44
@@ -566,7 +566,7 @@ SLPS_023.91_0047BC	chapter	0699A0		３章・寂しげな瞳（エンディング
 SLPS_023.91_0047E4	chapter	06999C		３章・最悪だ…（エンディング１７）	Chapter 3: This Is the Worst... (Ending 17)	34
 SLPS_023.91_004808	chapter	069998		３章・逆襲のマディガン（エンディング１８）	Chapter 3: Madigan Strikes Back (Ending 18)	42
 SLPS_023.91_004834	chapter	069994		３章・不良リベンジ（エンディング１０）	Chapter 3: The Punks' Revenge (Ending 10)	38
-SLPS_023.91_00485C	chapter	069990		３章・壊れた連帯（エンディング２３）	Chapter 3: Broken Solidarity (Ending 23)	36
+SLPS_023.91_00485C	chapter	069990		３章・壊れた連帯（エンディング２３）	Chapter 3: Broken Bonds (Ending 23)	36
 SLPS_023.91_004884	chapter	06998C		３章・完	Chapter 3: End	8
 SLPS_023.91_004890	chapter	069988,069A6C		３章・キロックリフの森	Chapter 3: Kirocliff Forest	22
 SLPS_023.91_0048A8	chapter	069984,069A68		３章・タッタリア遺跡	Chapter 3: Tattaria Ruins	20
@@ -581,8 +581,8 @@ SLPS_023.91_004964	chapter	069964		２章・世界最強の漢（エンディン
 SLPS_023.91_00498C	chapter	069960		２章・名店ブルーグラス（エンディング０５）	Chapter 2: The Famous Blue Grass (Ending 05)	42
 SLPS_023.91_0049B8	chapter	06995C		２章・文通の末に（エンディング０８）	Chapter 2: After Many Letters (Ending 08)	36
 SLPS_023.91_0049E0	chapter	069958		２章・子供も伴侶も…（エンディング０３）	Chapter 2: No Child, No Spouse... (Ending 03)	40
-SLPS_023.91_004A0C	chapter	069954		２章・怪獣王ここにあり（エンディング０２）	Chapter 2: Monster King Is Here (Ending 02)	42
-SLPS_023.91_004A38	chapter	069950		２章・きっとこの子も（エンディング０１）	Chapter 2: Surely This Child, Too (Ending 01)	40
+SLPS_023.91_004A0C	chapter	069954		２章・怪獣王ここにあり（エンディング０２）	Chapter 2: Hail the Monster King (Ending 02)	42
+SLPS_023.91_004A38	chapter	069950		２章・きっとこの子も（エンディング０１）	Chapter 2: My Son Will Dream Too (Ending 01)	40
 SLPS_023.91_004A64	chapter	06994C,069A20		２章・閉ざされた前途	Chapter 2: The Way Ahead Is Closed	20
 SLPS_023.91_004A7C	chapter	069948		２章・スラムの若き帝王（エンディング０６）	Chapter 2: Young Slum King (Ending 06)	42
 SLPS_023.91_004AA8	chapter	069944		２章・ブルーグラス・朝	Chapter 2: Blue Grass, Morning	22
@@ -591,14 +591,14 @@ SLPS_023.91_004AD8	chapter	06993C		２章・ブルーグラス・夕刻	Chapter 
 SLPS_023.91_004AF4	chapter	069938		２章・ハルキリアス全図	Chapter 2: Full Map of Harkilias	22
 SLPS_023.91_004B0C	chapter	069934		１章・さらばボーヘイム（探索完了！）	Chapter 1: Farewell, Boheim (Search Done!)	36
 SLPS_023.91_004B34	chapter	069930		１章・さらばボーヘイム（探索を打ち切って）	Chapter 1: Farewell, Boheim (Search Halted)	42
-SLPS_023.91_004B60	chapter	06992C		１章・さらばライアン二等兵（エンディング１５）	Chapter 1: Farewell Private Ryan (Ending 15)	46
+SLPS_023.91_004B60	chapter	06992C		１章・さらばライアン二等兵（エンディング１５）	Chapter 1: Farewell, Pvt. Ryan (Ending 15)	46
 SLPS_023.91_004B90	chapter	069928		１章・さらばボーヘイム（下山）	Chapter 1: Farewell, Boheim (The Descent)	30
-SLPS_023.91_004BB0	chapter	069924		１章・さらばボーヘイム（もう一押しの勇気）	Chapter 1: Farewell, Boheim (One Brave Push)	42
+SLPS_023.91_004BB0	chapter	069924		１章・さらばボーヘイム（もう一押しの勇気）	Chapter 1: Farewell, Boheim (More Courage)	42
 SLPS_023.91_004BDC	chapter	069920		１章・さらばボーヘイム（屈辱を背に）	Chapter 1: Farewell, Boheim (Bearing Shame)	36
 SLPS_023.91_004C04	chapter	06991C		１章・さらばボーヘイム（争いを避けて）	Chapter 1: Farewell, Boheim (Fight Avoided)	38
 SLPS_023.91_004C2C	chapter	069918		１章・さらばボーヘイム（失った父の志）	Chapter 1: Farewell, Boheim (Dad's Lost Gift)	38
-SLPS_023.91_004C54	chapter	069914		１章・さらばボーヘイム（美少女は食い逃げ犯）	Chapter 1: Farewell, Boheim (Dashing Diner)	44
-SLPS_023.91_004C84	chapter	069910		１章・さらばボーヘイム（箱の中身は…？）	Chapter 1: Farewell, Boheim (In the Box...?)	40
+SLPS_023.91_004C54	chapter	069914		１章・さらばボーヘイム（美少女は食い逃げ犯）	Chapter 1: Farewell, Boheim (Dine and Dash)	44
+SLPS_023.91_004C84	chapter	069910		１章・さらばボーヘイム（箱の中身は…？）	Chapter 1: Farewell, Boheim (What's Inside?)	40
 SLPS_023.91_004CB0	chapter	06990C		１章・さらばボーヘイム（封印された宝箱）	Chapter 1: Farewell, Boheim (Sealed Chest)	40
 SLPS_023.91_004CDC	chapter	069908		１章・さらばボーヘイム（くもりなき出発）	Chapter 1: Farewell, Boheim (A Clear Start)	40
 SLPS_023.91_004D08	chapter	069904		１章・サハギンの洞窟内	Chapter 1: Inside the Sahagin Cave	22
@@ -665,7 +665,7 @@ SLPS_023.91_0054F0	debug			がしゅ！！２	Gashu!! 2	12
 SLPS_023.91_005500	debug			がしゅ！！３	Gashu!! 3	12
 SLPS_023.91_00551C	debug			SetChannelSEQエラー	SetChannelSEQ error	19
 SLPS_023.91_005530	debug			SetChannelSEQエラー2	SetChannelSEQ error2	20
-SLPS_023.91_005548	debug			未知のコードが見つかりました。ニャロメ。	Unknown code found. Nyarome.	40
+SLPS_023.91_005548	debug			未知のコードが見つかりました。ニャロメ。	Unknown code found. Darn it, meow!	40
 SLPS_023.91_0055EC	debug			１６個以上選択肢を登録しようとしましたね！:FSelect	You tried to add 16+ choices, didn't you!:FSelect	50
 SLPS_023.91_005638	debug			Warning!!画像ファイルすら読めません！	Warning!! Can't even read the image!	37
 SLPS_023.91_005660	stats			チコの愛　　：	Chico's Love:	14
@@ -715,17 +715,17 @@ SLPS_023.91_06AA34	save			ロードしました{nl}このデータでよろし�
 SLPS_023.91_06AA61	save			既にデータが存在します{nl}上書きしてもよろしいですか？	There is already data here.{nl}Overwrite it?	52
 SLPS_023.91_06AA96	save			メモリーカードにデータがありません{nl}{color:04}○{color:07}ボタンを押してください	There is no data on the memory card.{nl}Please press the {color:04}○{color:07} button.	66
 SLPS_023.91_06AAD9	save			{string}{nl}{string}{xy:B010}レベル{number:02}{xy:0020}エンディング　{number:02}{font:FF}／２５{xy:A020}ＴＩＭＥ{number:03}：{number:02}：{number:02}	{string}{nl}{string}{xy:B010}Level {number:02}{xy:0020}Endings {number:02}{font:FF}/25{xy:A020}TIME {number:03}:{number:02}:{number:02}	74
-SLPS_023.91_06AB24	save			　このデータの続きを始める{nl}　タイトルに戻る	  Continue from this data{nl}  Return to the title screen	44
+SLPS_023.91_06AB24	save			　このデータの続きを始める{nl}　タイトルに戻る	  Continue from this save{nl}  Return to the title screen	44
 SLPS_023.91_073794	debug			大失敗	Fiasco	6
 SLPS_023.91_07379C	debug			むふ	Heh	4
 SLPS_023.91_0737B4	character	068FB8,069048		クリフ	Cliff	6
 SLPS_023.91_0737BC	character	068F94,069024		ジャド	Jad	6
 SLPS_023.91_0737C4	character	068F80,069010,0698D0		ビリー	Billy	6
-SLPS_023.91_0737D0	character	068F78,069008		バムル		6
-SLPS_023.91_0737D8	character	068F70,069000,0698B8		リリス		6
+SLPS_023.91_0737D0	character	068F78,069008		バムル	Bamul	6
+SLPS_023.91_0737D8	character	068F70,069000,0698B8		リリス	Lilith	6
 SLPS_023.91_0737E0	character	068F68,068FF8		ボーボ	Bobo	6
 SLPS_023.91_0737E8	character	068F60,068FF0		パット	Pat	6
-SLPS_023.91_0737F0	character	068F58,068FE8		チコ		4
+SLPS_023.91_0737F0	character	068F58,068FE8		チコ	Chico	4
 SLPS_023.91_0737F8	character	068F50,068FE0		プリル	Prill	6
 SLPS_023.91_073800	character	068F48,068FD8		ダイク	Daik	6
 SLPS_023.91_073808	item	069190		鉄球	Iron Ball	4
@@ -738,21 +738,21 @@ SLPS_023.91_073838	item	069250		漢方薬	Herbal Medicine	6
 SLPS_023.91_073840	item	069248		命の水	Water of Life	6
 SLPS_023.91_073848	item	069240		薬草	Healing Herbs	4
 SLPS_023.91_073850	item	0692F0		石	Stone	2
-SLPS_023.91_073854	item	0692E8		油		2
+SLPS_023.91_073854	item	0692E8		油	Oil	2
 SLPS_023.91_073858	item	0692C0		風の笛	Wind Flute	6
-SLPS_023.91_073860	item	069330		花の種		6
+SLPS_023.91_073860	item	069330		花の種	Flower Seeds	6
 SLPS_023.91_073868	item	069318		吹き矢	Blow Dart	6
 SLPS_023.91_073870	item	069348		力の源	Source of Power	6
 SLPS_023.91_073878	item	069380		星の鍵	Star Key	6
 SLPS_023.91_073880	item	069378		月の鍵	Moon Key	6
-SLPS_023.91_073888	item	0694C0		針と糸		6
+SLPS_023.91_073888	item	0694C0		針と糸	Needle & Thread	6
 SLPS_023.91_073890	item	069478		浮き輪	Swim Ring	6
 SLPS_023.91_073898	item	069420		弁当箱	Lunch Box	6
 SLPS_023.91_0738A0	item	069418		メガネ	Glasses	6
 SLPS_023.91_0738A8	item	0693C8		受験票	Exam Ticket	6
-SLPS_023.91_0738B0	item	0693A8		御守り		6
-SLPS_023.91_0738B8	item	0693A0		なべ		4
-SLPS_023.91_0738C0	item	069398		笛		2
+SLPS_023.91_0738B0	item	0693A8		御守り	Lucky Charm	6
+SLPS_023.91_0738B8	item	0693A0		なべ	Cooking Pot	4
+SLPS_023.91_0738C0	item	069398		笛	Flute	2
 SLPS_023.91_0738C4	item	069388		ロープ	Rope	6
 SLPS_023.91_0738CC	skill	069508		突き	Thrust	4
 SLPS_023.91_0738D4	skill	069500		横斬り	Horizontal Slash	6
@@ -763,7 +763,7 @@ SLPS_023.91_0738F0	skill	069650		海竜	Sea Dragon	4
 SLPS_023.91_0738F8	skill	069648		幽霊船	Ghost Ship	6
 SLPS_023.91_073900	skill	069640		暴風雨	Tempest	6
 SLPS_023.91_073908	skill	069630		座礁	Run Aground	4
-SLPS_023.91_073910	skill	069618		轟沈	Ship Sinker	4
+SLPS_023.91_073910	skill	069618		轟沈	Sunk in a Flash	4
 SLPS_023.91_073918	skill	0695F8		夢の島	Isle of Dreams	6
 SLPS_023.91_073920	skill	0697F0		吸血	Blood Drain	4
 SLPS_023.91_073928	skill	0697E8		突進	Charge	4

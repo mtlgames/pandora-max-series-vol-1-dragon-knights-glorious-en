@@ -9,6 +9,6 @@ WORLDMAP.DAT_001F64	render	0002F7		エビフ{keep:02}リャー{nl}	Fried Shramp	
 WORLDMAP.DAT_001F79	render	000311		{clear}{keep:02}ちゃん{keep:01}ぽん屋{wait}	Champon Shop	22
 WORLDMAP.DAT_001F93	render	000361		{clear}ういろう屋{wait}	Uiro Shop	14
 WORLDMAP.DAT_001FA5	render	0003B1		{clear}エビフ{keep:02}リャー{wait}	Fried Shramp	19
-WORLDMAP.DAT_001FBC	render	00044D		オ{keep:01}デッサであるさ{wait}	This is Odessa, that it is.	21
+WORLDMAP.DAT_001FBC	render	00044D		オ{keep:01}デッサであるさ{wait}	It's Odessa, yessa!	21
 WORLDMAP.DAT_002035	render	00108E		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 WORLDMAP.DAT_00204C	render	00118E		画像選択エ{keep:01}ラー{pause}	Image selection error	19

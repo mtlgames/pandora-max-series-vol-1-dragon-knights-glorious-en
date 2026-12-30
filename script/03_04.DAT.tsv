@@ -41,7 +41,7 @@ id	kind	refs	dup	jp	en	bytes
 03_04.DAT_014E92	render	001448		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}かあ{keep:03}ちゃん、{speed:04}{tick}{speed:7F}ありが{keep:01}と！{nl}		67
 03_04.DAT_014ED9	render	00147F		それ{keep:01}じゃ{keep:01}あ、{speed:02}{tick}{speed:7F}行こう{keep:02}か！」{dedent}{wait}		45
 03_04.DAT_014F0A	render	0015A0		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}なんだ{keep:01}よ、{speed:04}{tick}{speed:7F}もう帰るの{keep:02}か？」{dedent}		74
-03_04.DAT_014F58	render	00160A		もう帰ろう		10
+03_04.DAT_014F58	render	00160A		もう帰ろう	Let's go home	10
 03_04.DAT_014F66	render	00161A		まだ帰らない		12
 03_04.DAT_014F76	render	001663		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}わざわざうちに行かなく{keep:01}たっていい{nl}だ{keep:01}ろ。{pause}		99
 03_04.DAT_014FDD	render	001691		どこか他へ行こう{keep:01}よ」{dedent}{wait}		27
@@ -249,7 +249,7 @@ id	kind	refs	dup	jp	en	bytes
 03_04.DAT_01A1EF	render	0069ED		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}わっ、{speed:04}{tick}{speed:7F}リリ{keep:02}ス！」{dedent}{wait}		61
 03_04.DAT_01A230	render	006A0D		あい{keep:01}つ、{speed:03}{tick}{speed:7F}何考えて{keep:01}るん{keep:01}だ。{speed:04}{tick}{speed:7F}{nl}{keep:01}こんなところから飛びこむ{keep:01}なん{keep:01}て。{wait}		94
 03_04.DAT_01A292	render	006A48		あとを{keep:01}追って飛びこむ		23
-03_04.DAT_01A2AD	render	006A58		大声で叫ぶ		10
+03_04.DAT_01A2AD	render	006A58		大声で叫ぶ	Shout loudly	10
 03_04.DAT_01A2BB	render	006A68		{keep:01}放っておく		13
 03_04.DAT_01A2CC	render	006AE7		次の瞬{keep:01}間、{speed:04}{tick}{speed:7F}崖からリリスが姿を現し{keep:01}た。{wait}		52
 03_04.DAT_01A304	render	006B88		リリス：{nl}{pair}「{indent}ば{keep:02}あっ！　{speed:04}{tick}{speed:7F}{keep:01}きゃははは{keep:01}は、{speed:03}{tick}{speed:7F}驚い{keep:01}た？{speed:04}{tick}{speed:7F}{nl}ね{keep:01}え、{speed:03}{tick}{speed:7F}驚い{keep:01}た？{speed:03}{tick}{speed:7F}{nl}{given:00}{keep:03}ちゃん」{dedent}{wait}		142
@@ -452,7 +452,7 @@ id	kind	refs	dup	jp	en	bytes
 03_04.DAT_0211ED	render	00CB62		ドラ{keep:01}ゴンの種類		17
 03_04.DAT_021202	render	00CB77		入隊試験について		16
 03_04.DAT_021216	render	00CB8C		人気{keep:01}ラン{keep:01}キング		20
-03_04.DAT_02122E	render	00CB9C		他の場所へ行く		14
+03_04.DAT_02122E	render	00CB9C		他の場所へ行く	Go somewhere else	14
 03_04.DAT_021240	render	00CCE4		{keep:01}チャ{keep:01}ランポ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お帰りなさいませな{keep:07}のーーーーーー！{page}{spacing:00}{pair}『{indent}ドラ{keep:01}ゴンナイツ・{keep:02}ファンクラ{keep:01}ブ』{dedent}な{keep:04}のーーー！{page}今は研修を{keep:01}やってるのな{keep:05}のーーーー！{speed:04}{tick}{speed:7F}{nl}だから人気{keep:01}ラン{keep:01}キング{keep:01}は、{speed:04}{tick}{speed:7F}研修生用のも{nl}ある{keep:05}のーーーー！{page}ぜひ見て{keep:01}いってほしいのな{keep:06}のーーーー！」{dedent}{wait}		314
 03_04.DAT_02137E	render	00CD14		{keep:01}チャ{keep:01}ランポ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}人気{keep:01}ラン{keep:01}キング{keep:01}は、{speed:02}{tick}{speed:7F}２種類あるの{nl}な{keep:05}のーーーー！{page}現役隊員の人気{keep:01}ラン{keep:01}キング{keep:01}と、{speed:03}{tick}{speed:7F}研修生の{nl}人気{keep:01}ラン{keep:01}キングな{keep:04}のーーー！{page}研修生のは今だけの季節限定{nl}な{keep:04}のーーー！{page}見{keep:01}てってほしいのな{keep:06}のーーーー！」{dedent}{wait}		281
 03_04.DAT_02149B	render	00CD56		現役隊員{keep:01}ラン{keep:01}キング		24
@@ -520,6 +520,6 @@ id	kind	refs	dup	jp	en	bytes
 03_04.DAT_024F5D	render	00EA48		いいわ{keep:01}ね、{speed:03}{tick}{speed:7F}{given:00}、{speed:04}{tick}{speed:7F}{nl}{spacing:00}何が{keep:01}なんでもドラ{keep:01}ゴンナイツに{keep:01}なってみせる{spacing:01}{nl}の{keep:01}よ。{pause}この御屋敷街を{keep:01}よっく目に焼き付け{nl}た{keep:01}ら、{speed:03}{tick}{speed:7F}他へ行きま{keep:01}しょ{keep:02}う！」{dedent}{wait}		188
 03_04.DAT_02507D	render	00F903		画像選択エ{keep:01}ラー{pause}		19
 03_04.DAT_025094	render	00FA03		画像選択エ{keep:01}ラー{pause}		19
-03_04.DAT_0250AB	render	010646		{keep:01}セーブします{keep:01}か？		22
-03_04.DAT_0250C5	render	01067A		する		4
-03_04.DAT_0250CD	render	01068A		しない		6
+03_04.DAT_0250AB	render	010646		{keep:01}セーブします{keep:01}か？	Save your game?	22
+03_04.DAT_0250C5	render	01067A		する	Yes	4
+03_04.DAT_0250CD	render	01068A		しない	No	6

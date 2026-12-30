@@ -1,0 +1,26 @@
+image	jp	en	rects	font	size	fill	line	align	note
+DATA.GRP/SISYA00.PCK/Ymoji00.div	『迷いの森』	"Lost Woods"	all						-
+DATA.GRP/SISYA00.PCK/Ymoji01.div	それとも…	Or else…	all						-
+DATA.GRP/SISYA01.PCK/Ymoji02.div	霊の存在	The|presence|of|spirits	all						-
+DATA.GRP/SISYA01.PCK/Ymoji03.div	老人	Old Man	all						-
+DATA.GRP/SISYA01.PCK/Ymoji04.div	恐怖	Terror	all						-
+DATA.GRP/SISYA01.PCK/Ymoji05.div	ようこそお客様	Welcome,|dear guest	all						-
+DATA.GRP/SISYA01.PCK/Ymoji06.div	苦痛	Agony	all						-
+DATA.GRP/SISYA01.PCK/Ymoji07.div	迷いの森	Lost|Woods	all						-
+DATA.GRP/SISYA01.PCK/Ymoji08.div	人喰い屋敷	Man-Eating Mansion	all						-
+DATA.GRP/SISYA01.PCK/Ymoji09.div	悲鳴	Scream	all						-
+DATA.GRP/SISYA01.PCK/Ymoji10.div	死体	Corpse	all						-
+DATA.GRP/SISYA01.PCK/Ymoji11.div	あの年老いた男を殺して	Kill that old man…	all						-
+DATA.GRP/SISYA01.PCK/Ymoji13.div	ミイラのような	Like a|mummy	all						-
+DATA.GRP/SISYA01.PCK/Ymoji14.div	私が誰だか知る必要はありません	You|have|no need|to know|who|I am	all						vertical original, stacked words
+DATA.GRP/SISYA01.PCK/Ymoji15.div	なぜならあなたはここで死ぬのですから	Because this is|where you die	all						-
+DATA.GRP/SISYA01.PCK/Ymoji16.div	少女の唇	A girl's|lips	all						-
+DATA.GRP/SISYA01.PCK/Ymoji17.div	勘の鋭い方ですね	You're very perceptive	all						-
+DATA.GRP/SISYA01.PCK/Ymoji18.div	まだ意識があるのですか	Are you still conscious?	all						-
+DATA.GRP/SISYA01.PCK/Ymoji19.div	恐ロシイ女ダヨ	A TeRRiFYiNG WoMaN	all						mixed case for the eerie katakana
+DATA.GRP/SISYA01.PCK/Ymoji20.div	みどり	Midori	all						read as a name; letters stacked like the vertical original
+DATA.GRP/SISYA02.PCK/sishalg.div	死者の呼ぶ館	The Mansion Where|the Dead Call	all						title logo; house behind it rebuilt
+DATA.GRP/SISYA02.PCK/Ymoji23.div	2000年1月20日発売予定	Coming January 20, 2000	all						-
+DATA.GRP/SISYA02.PCK/Ymoji24.div	予価1,980円	Planned price 1,980 yen	all						-
+DATA.GRP/SISYA02.PCK/Ymoji21.div	現世	Life	all						pairs with Ymoji22
+DATA.GRP/SISYA02.PCK/Ymoji22.div	常世	Death	all						pairs with Ymoji21

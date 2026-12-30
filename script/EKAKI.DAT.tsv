@@ -22,6 +22,6 @@ EKAKI.DAT_00C806	render	009E61		{clear}{xy16:00000000}{color:03}Ｒ１{color:7F}
 EKAKI.DAT_00C826	render	009E94		{clear}{xy16:00000000}{color:03}Ｒ１{color:7F}　位置前後		28
 EKAKI.DAT_00C8B5	render	00AB25		画像選択エ{keep:01}ラー{pause}		19
 EKAKI.DAT_00C8CC	render	00AC25		画像選択エ{keep:01}ラー{pause}		19
-EKAKI.DAT_00C8E3	render	00B868		{keep:01}セーブします{keep:01}か？		22
-EKAKI.DAT_00C8FD	render	00B89C		する		4
-EKAKI.DAT_00C905	render	00B8AC		しない		6
+EKAKI.DAT_00C8E3	render	00B868		{keep:01}セーブします{keep:01}か？	Save your game?	22
+EKAKI.DAT_00C8FD	render	00B89C		する	Yes	4
+EKAKI.DAT_00C905	render	00B8AC		しない	No	6

@@ -35,6 +35,6 @@ D0_H.DAT_0045A5	render	000F84		{color:06}{given:00}：{color:07}{speed:04}{tick}
 D0_H.DAT_0045FA	render	000F91		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}さ{keep:01}あ、{speed:04}{tick}{speed:7F}あとはお前だけ{keep:01}だ。{speed:05}{tick}{speed:7F}{keep:01}グーリコを{nl}返してもらう{keep:02}ぞ！」{dedent}{wait}		113
 D0_H.DAT_0046CF	render	001BD6		画像選択エ{keep:01}ラー{pause}		19
 D0_H.DAT_0046E6	render	001CD6		画像選択エ{keep:01}ラー{pause}		19
-D0_H.DAT_0046FD	render	002919		{keep:01}セーブします{keep:01}か？		22
-D0_H.DAT_004717	render	00294D		する		4
-D0_H.DAT_00471F	render	00295D		しない		6
+D0_H.DAT_0046FD	render	002919		{keep:01}セーブします{keep:01}か？	Save your game?	22
+D0_H.DAT_004717	render	00294D		する	Yes	4
+D0_H.DAT_00471F	render	00295D		しない	No	6

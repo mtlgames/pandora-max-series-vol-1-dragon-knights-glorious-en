@@ -1,9 +1,9 @@
 id	kind	refs	dup	jp	en	bytes
 HARUKI_3.WDT_003D30	render	000F5C		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 HARUKI_3.WDT_003D47	render	00105C		画像選択エ{keep:01}ラー{pause}	Image selection error	19
-HARUKI_3.WDT_003D5E	render	001C9F		{keep:01}セーブします{keep:01}か？		22
-HARUKI_3.WDT_003D78	render	001CD3		する		4
-HARUKI_3.WDT_003D80	render	001CE3		しない		6
+HARUKI_3.WDT_003D5E	render	001C9F		{keep:01}セーブします{keep:01}か？	Save your game?	22
+HARUKI_3.WDT_003D78	render	001CD3		する	Yes	4
+HARUKI_3.WDT_003D80	render	001CE3		しない	No	6
 HARUKI_3.WDT_003D96	render	001DDD		{speed:00}サラ{keep:01}シュ{keep:01}タン城	Sarashtan Castle	23
 HARUKI_3.WDT_003DB1	render	001EEB		{speed:00}カ{keep:01}ノン園御屋敷街	Canon Garden Estates	22
 HARUKI_3.WDT_003DCB	render	001FFA		{speed:00}{keep:01}デュ{keep:01}ポン大公園	Dupont Grand Park	23

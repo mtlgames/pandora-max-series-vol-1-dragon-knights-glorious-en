@@ -9,8 +9,8 @@ D0_B.DAT_002A60	render	000182		僕{keep:01}は、{speed:03}{tick}{speed:7F}天�
 D0_B.DAT_002B34	render	0001A2		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}う{keep:03}わっ！」{dedent}{wait}		44
 D0_B.DAT_002B64	render	0001C8		スライム{keep:01}だ。{speed:05}{tick}{speed:7F}天井には{speed:02}{tick}{speed:7F}無数のスライムがうご{nl}めいてい{keep:01}た。{page}{keep:01}きっ{keep:01}と、{speed:02}{tick}{speed:7F}獲物を{keep:01}待っているのだろ{keep:01}う。{speed:05}{tick}{speed:7F}{nl}{spacing:00}気づかずに{keep:01}通っていたら{speed:03}{tick}{speed:7F}今ごろ餌食に{keep:01}なって{spacing:01}{nl}いた{keep:01}な。{wait}		217
 D0_B.DAT_002C41	render	000226		石を投げる		10
-D0_B.DAT_002C4F	render	00023D		戦う		4
-D0_B.DAT_002C57	render	00024D		引き返す		8
+D0_B.DAT_002C4F	render	00023D		戦う	Fight	4
+D0_B.DAT_002C57	render	00024D		引き返す	Turn back	8
 D0_B.DAT_002C63	render	000296		{spacing:00}僕{keep:01}は、{speed:02}{tick}{speed:7F}石を取り出す{keep:01}と、{speed:03}{tick}{speed:7F}狙いを定めて思い切り{spacing:01}{nl}スライムに投げつけ{keep:01}た。{page}{spacing:00}命中{keep:01}だ！{speed:05}{tick}{speed:7F}　石が当たると{speed:02}{tick}{speed:7F}スライムは不規則に{spacing:01}{nl}動{keep:01}き、{speed:04}{tick}{speed:7F}そのまま地面に落ち{keep:01}た。{page}今{keep:01}だ！{speed:05}{tick}{speed:7F}　僕はスライムに飛びか{keep:01}かっ{keep:01}た。{wait}		265
 D0_B.DAT_002D70	render	0002E5		{spacing:00}スライムを倒さないことに{keep:01}は、{speed:03}{tick}{speed:7F}先に進めな{keep:01}い。{speed:05}{tick}{speed:7F}{spacing:01}{nl}僕{keep:01}は、{speed:02}{tick}{speed:7F}スライムをうまく誘い出{keep:01}し、{speed:04}{tick}{speed:7F}１匹ずつ{nl}{spacing:00}天井から落として戦いに持ち込むことにし{keep:01}た。{spacing:01}{page}さ{keep:01}あ、{speed:04}{tick}{speed:7F}行く{keep:01}ぞ！{wait}		219
 D0_B.DAT_002E4F	render	000334		{spacing:00}僕{keep:01}は、{speed:03}{tick}{speed:7F}あまりの気味悪さと悪臭に{speed:02}{tick}{speed:7F}その場から{spacing:01}{nl}離れることにし{keep:01}た。{page}{spacing:00}戦うと{keep:01}いって{keep:01}も、{speed:04}{tick}{speed:7F}あれだけの数を相手にする{spacing:01}{nl}のは今は避けた{keep:01}い。{speed:05}{tick}{speed:7F}{nl}ほかにも道はあるはず{keep:01}だ。{page}{spacing:00}僕{keep:01}は、{speed:03}{tick}{speed:7F}引き返しほかの道を進むことにし{keep:01}た。{spacing:01}{wait}		274
@@ -29,14 +29,14 @@ D0_B.DAT_00345A	render	0006FF		僕{keep:01}は、{speed:03}{tick}{speed:7F}ス�
 D0_B.DAT_003580	render	000727		{color:06}{pair}「{indent}３本の{keep:01}鍵」{dedent}{color:7F}を{keep:01}拾った		38
 D0_B.DAT_0035B0	render	00082E		辺りに異臭が立ち込め{keep:01}た。{speed:05}{tick}{speed:7F}{nl}ま{keep:01}た、{speed:03}{tick}{speed:7F}あの場所に{keep:01}やってきてし{keep:01}まっ{keep:01}た。{page}僕{keep:01}は、{speed:02}{tick}{speed:7F}迷わず天井を見{keep:01}た。{speed:05}{tick}{speed:7F}天井に{keep:01}は、{speed:03}{tick}{speed:7F}獲物を{nl}待ち構えるスライムの群{keep:01}れ。{page}さ{keep:01}あ、{speed:04}{tick}{speed:7F}今度こそ{keep:01}戦ってやる{keep:01}か。{wait}		248
 D0_B.DAT_0036AC	render	00088C		石を投げる		10
-D0_B.DAT_0036BA	render	0008A3		戦う		4
-D0_B.DAT_0036C2	render	0008B3		引き返す		8
+D0_B.DAT_0036BA	render	0008A3		戦う	Fight	4
+D0_B.DAT_0036C2	render	0008B3		引き返す	Turn back	8
 D0_B.DAT_0036CE	render	000BAF		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ウネウネしてるから数はよくわからない{nl}けど{keep:01}…、{speed:05}{tick}{speed:7F}まだ結構{keep:01}残ってる{keep:01}な」{dedent}{wait}		114
 D0_B.DAT_003744	render	000BBC		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}われながらいい調子{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}このまま全部{keep:01}やっつける{keep:02}ぞ！」{dedent}{wait}		100
 D0_B.DAT_0037AC	render	000BC9		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}半分は倒したみたい{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}ふう{keep:01}…、{speed:04}{tick}{speed:7F}{keep:01}なんとかなりそうだ{keep:01}な」{dedent}{wait}		113
 D0_B.DAT_003821	render	000BD6		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}最後の１匹{keep:01}だ。{speed:05}{tick}{speed:7F}よう{keep:01}し、{speed:04}{tick}{speed:7F}いく{keep:02}ぞ！」{dedent}{wait}		88
 D0_B.DAT_0038DD	render	00181B		画像選択エ{keep:01}ラー{pause}		19
 D0_B.DAT_0038F4	render	00191B		画像選択エ{keep:01}ラー{pause}		19
-D0_B.DAT_00390B	render	00255E		{keep:01}セーブします{keep:01}か？		22
-D0_B.DAT_003925	render	002592		する		4
-D0_B.DAT_00392D	render	0025A2		しない		6
+D0_B.DAT_00390B	render	00255E		{keep:01}セーブします{keep:01}か？	Save your game?	22
+D0_B.DAT_003925	render	002592		する	Yes	4
+D0_B.DAT_00392D	render	0025A2		しない	No	6

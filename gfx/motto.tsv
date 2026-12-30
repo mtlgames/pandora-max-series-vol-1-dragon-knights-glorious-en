@@ -1,0 +1,5 @@
+image	jp	en	rects	font	size	fill	line	align	note
+DKGT.BIN/CLIP_8.TIM	竜を駆り|男は初めて|己の中に漢を宿す	Only on dragonback|does a man awaken|the true man within	0,48,320,30;0,107,320,30;0,163,320,30	KaushanScript-Regular	22	F80000		center	same English and lettering as N810-N812
+DKGD.BIN/0007.TIM	竜を駆り、	Only on dragonback	all						motto card 1 of 3; wording as N810; drawn by tools/gfx_motto.py, narrowed to fit 104 px
+DKGD.BIN/0008.TIM	男は初めて	does a man awaken	all						motto card 2 of 3; wording as N811
+DKGD.BIN/0009.TIM	己の中に漢を宿す	the true man within	all						motto card 3 of 3; wording as N812

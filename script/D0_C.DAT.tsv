@@ -11,6 +11,6 @@ D0_C.DAT_002477	render	00028B		それ{keep:01}は、{speed:02}{tick}{speed:7F}�
 D0_C.DAT_002615	render	0002FC		{leading:00}{color:06}{pair}「{indent}地底湖のブ{keep:01}ロー{keep:01}チ」{dedent}{color:7F}を{keep:01}拾った		52
 D0_C.DAT_0026B3	render	000FC8		画像選択エ{keep:01}ラー{pause}		19
 D0_C.DAT_0026CA	render	0010C8		画像選択エ{keep:01}ラー{pause}		19
-D0_C.DAT_0026E1	render	001D0B		{keep:01}セーブします{keep:01}か？		22
-D0_C.DAT_0026FB	render	001D3F		する		4
-D0_C.DAT_002703	render	001D4F		しない		6
+D0_C.DAT_0026E1	render	001D0B		{keep:01}セーブします{keep:01}か？	Save your game?	22
+D0_C.DAT_0026FB	render	001D3F		する	Yes	4
+D0_C.DAT_002703	render	001D4F		しない	No	6

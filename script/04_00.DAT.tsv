@@ -2,13 +2,13 @@ id	kind	refs	dup	jp	en	bytes
 04_00.DAT_00F30F	title_key	002118	TITLE.TXT_0005F8	最終章・いざ、聖地へ！	Final Chapter: On to the Sanctuary!	22
 04_00.DAT_00F895	title_key	003CCC	TITLE.TXT_0007FA	最終章・窮鼠のひと噛み	Final Chapter: A Cornered Rat's Bite	22
 04_00.DAT_00F9D3	title_key	0048FB	TITLE.TXT_000812	最終章・雑草の実力	Final Chapter: The Strength of Weeds	18
-04_00.DAT_00FB3B	title_key	005317	TITLE.TXT_000826	最終章・超える者の名	Final Chapter: Name of One Who Surpasses	20
+04_00.DAT_00FB3B	title_key	005317	TITLE.TXT_000826	最終章・超える者の名	Final Chapter: The Victor's Name	20
 04_00.DAT_00FBCD	title_key	0056D9	TITLE.TXT_000812	最終章・雑草の実力	Final Chapter: The Strength of Weeds	18
 04_00.DAT_00FCED	title_key	005E22	TITLE.TXT_000812	最終章・雑草の実力	Final Chapter: The Strength of Weeds	18
 04_00.DAT_010A64	title_key	00CDD6	TITLE.TXT_000610	最終章・ドラゴンの聖地	Final Chapter: Dragon Sanctuary	22
 04_00.DAT_010BBC	render	000049		０７月２７日{keep:01}バー{keep:02}ジョン{wait}		30
 04_00.DAT_010BDE	render	000069		{leading:00}{keep:01}ワールド{keep:01}マップ選択		27
-04_00.DAT_010BFD	render	000079		ババ{keep:01}リーニの大樹		19
+04_00.DAT_010BFD	render	000079		ババ{keep:01}リーニの大樹	Babarini's Great Tree	19
 04_00.DAT_010C14	render	000089		洞窟の出口		10
 04_00.DAT_010C22	render	000099		{pair}『{indent}男だ{keep:01}け』{dedent}相性度{keep:02}チェック		36
 04_00.DAT_010C4A	render	0000A9		{pair}『{indent}女{keep:01}も』{dedent}相性度{keep:02}チェック		34
@@ -26,12 +26,12 @@ id	kind	refs	dup	jp	en	bytes
 04_00.DAT_010D76	render	000246		{keep:01}デートイ{keep:01}ベント		20
 04_00.DAT_010D8E	render	000256		名前つけてあげた		16
 04_00.DAT_010DA2	render	000266		{keep:01}ポー{keep:01}チェＬａｂｅｌ１２２０		32
-04_00.DAT_010DC6	render	000276		戻る		4
+04_00.DAT_010DC6	render	000276		戻る	Back	4
 04_00.DAT_010DCE	render	000306		リリスと{keep:01}デートした		21
 04_00.DAT_010DE7	render	000316		{keep:01}ポー{keep:01}チェと{keep:01}デートした		29
 04_00.DAT_010E08	render	000326		マリ{keep:01}アンと{keep:01}デートした		26
 04_00.DAT_010E26	render	000336		{keep:01}ティナと{keep:01}デートした		24
-04_00.DAT_010E42	render	000346		戻る		4
+04_00.DAT_010E42	render	000346		戻る	Back	4
 04_00.DAT_010E4A	render	00046F		つい{keep:01}に、{speed:04}{tick}{speed:7F}僕たちは{keep:01}カーベクス山に連れて{nl}こられ{keep:01}た。{speed:05}{tick}{speed:7F}この{keep:01}カーベクス山の内部に{keep:01}は、{speed:03}{tick}{speed:7F}{nl}いくつもの切り{keep:01}立った崖に囲まれた閉鎖{nl}された別世界があ{keep:01}り、{speed:04}{tick}{speed:7F}そこがドラ{keep:01}ゴンの{nl}聖地と呼ばれてい{keep:01}る。{page}聖地に{keep:01}は、{speed:03}{tick}{speed:7F}海と地下水脈でつな{keep:01}がって{nl}いるの{keep:01}か、{speed:03}{tick}{speed:7F}海水の湖まであ{keep:01}り、{speed:04}{tick}{speed:7F}まさに１つ{nl}の小世界といえるものらし{keep:01}い。{wait}そし{keep:01}て、{speed:04}{tick}{speed:7F}ドラ{keep:01}ゴンの聖地を見たもの{keep:01}は、{speed:04}{tick}{speed:7F}{nl}地上の楽園と呼ぶに相応しい場所だ{keep:01}と、{speed:03}{tick}{speed:7F}{nl}口をそろえて言うとのこと{keep:01}だ。{page}このドラ{keep:01}ゴンの聖地{keep:01}で、{speed:04}{tick}{speed:7F}僕たちの最終試験{nl}が行われ{keep:01}る。{wait}		596
 04_00.DAT_0110A2	render	00064E		{keep:01}タートス：{speed:04}{tick}{speed:7F}{nl}{speed:04}{tick}{speed:7F}{pair}「{indent}ここまで{keep:01}残った２０名の諸{keep:01}君、{speed:04}{tick}{speed:7F}教官を{nl}代表し{keep:01}て、{speed:02}{tick}{speed:7F}私が挨拶しよ{keep:01}う。{speed:04}{tick}{speed:7F}{nl}いよいよ君たちともここでお別れ{keep:01}だ。{page}{keep:01}２ヶ月以上に及ぶ研修試{keep:01}験、{speed:04}{tick}{speed:7F}つらいことも{nl}{keep:01}あったと思う{keep:01}が、{speed:03}{tick}{speed:7F}よく頑{keep:01}張ってくれ{keep:01}た。{page}最後にもう１度伝える{keep:01}が、{speed:04}{tick}{speed:7F}君たちは{nl}ここまでこれたこと{keep:01}を、{speed:03}{tick}{speed:7F}十分誇りに{nl}{keep:01}思ってい{keep:01}い。{page}あと{keep:01}は、{speed:04}{tick}{speed:7F}実力以上に運が必要なの{keep:01}だ。{speed:04}{tick}{speed:7F}{nl}それ{keep:01}は、{speed:02}{tick}{speed:7F}最終試験を経験すれば君たち{nl}にもわかるだろ{keep:01}う。{page}たと{keep:01}え、{speed:02}{tick}{speed:7F}ドラ{keep:01}ゴンナイツになれなくと{keep:01}も、{speed:04}{tick}{speed:7F}{nl}君たちは今後の人生に自信を{keep:01}もって{nl}{keep:01}臨んでほし{keep:01}い。{page}これより{keep:01}先、{speed:03}{tick}{speed:7F}最終訓練{keep:01}は、{speed:03}{tick}{speed:7F}ドラ{keep:01}ゴンナイツの{nl}現役隊員が受け持つこととな{keep:01}る。{page}私{keep:01}は、{speed:04}{tick}{speed:7F}君たちと出会{keep:01}い、{speed:03}{tick}{speed:7F}教育できたことを{nl}誇りに思{keep:01}う。{page}…お別れ{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}若き勇者たちの健闘を祈{keep:01}る。{speed:04}{tick}{speed:7F}{nl}さらば{keep:01}だ、{speed:05}{tick}{speed:7F}未来多き若者たち{keep:02}よ！」{dedent}{wait}		945
 04_00.DAT_011457	render	00067D		研修生一同：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}教官{keep:01}殿！{speed:05}{tick}{speed:7F}{nl}ありがとうございまし{keep:02}た!!」{dedent}{wait}		82
@@ -66,9 +66,9 @@ id	kind	refs	dup	jp	en	bytes
 04_00.DAT_012B27	render	001655		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}俺{keep:01}は、{speed:03}{tick}{speed:7F}絶対に空竜隊{keep:01}や。{speed:05}{tick}{speed:7F}{keep:01}やっぱり{keep:02}なぁ、{speed:03}{tick}{speed:7F}{nl}ドラ{keep:01}ゴンナイツで{keep:01}いっ{keep:02}ちゃん{keep:01}かっ{keep:01}ちょええ{nl}{keep:01}のん{keep:01}は、{speed:03}{tick}{speed:7F}空竜隊{keep:01}やん{keep:01}け。{page}{keep:01}せっかくな{keep:01}るん{keep:01}やった{keep:01}ら、{speed:03}{tick}{speed:7F}女に{keep:01}いっ{keep:02}ちゃん{nl}もてる空竜隊やないと{keep:01}な。{speed:05}{tick}{speed:7F}{nl}{keep:01}ぎゃはははは{keep:02}は！」{dedent}{wait}		326
 04_00.DAT_012C71	render	001727		リリス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}私、{speed:03}{tick}{speed:7F}全{keep:01}部。{speed:05}{tick}{speed:7F}全部になる{keep:01}の。{speed:05}{tick}{speed:7F}{nl}{keep:01}せっかくな{keep:01}るん{keep:01}だった{keep:01}ら、{speed:03}{tick}{speed:7F}全部に{keep:01}なって{nl}おかないとダメダメだもの{keep:01}ね」{dedent}{wait}		179
 04_00.DAT_012D28	render	001756		{color:06}{given:00}：{color:07}{nl}{pair}「{indent}そうだ{keep:01}な。{speed:05}{tick}{speed:7F}僕がなりたいのは{keep:01}…」{dedent}		65
-04_00.DAT_012D6D	render	0017DA		{leading:05}空竜隊		9
-04_00.DAT_012D7A	render	0017EA		地竜隊		6
-04_00.DAT_012D84	render	0017FA		海竜隊		6
+04_00.DAT_012D6D	render	0017DA		{leading:05}空竜隊	Sky Dragon Corps	9
+04_00.DAT_012D7A	render	0017EA		地竜隊	Earth Dragon Corps	6
+04_00.DAT_012D84	render	0017FA		海竜隊	Sea Dragon Corps	6
 04_00.DAT_012D8E	render	00180A		まだ決めていない		16
 04_00.DAT_012DA2	render	001969		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}そう{keep:01}か、{speed:03}{tick}{speed:7F}{given:00}らしい{keep:01}な。{page}俺		66
 04_00.DAT_012DE8	render	001987		も		2
@@ -242,8 +242,8 @@ id	kind	refs	dup	jp	en	bytes
 04_00.DAT_019511	render	00666D		僕{keep:01}は、チコにマイケルのことを話し{keep:01}た。{wait}		44
 04_00.DAT_019541	render	0066ED		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}へぇ、{speed:04}{tick}{speed:7F}っ{keep:01}ちゅうこと{keep:01}は、{speed:03}{tick}{speed:7F}それぞれの洞窟に{nl}何ぞ課題があ{keep:01}るっ{keep:01}ちゅうこと{keep:01}か。{page}俺が海竜隊の{keep:01}エース{keep:01}で、{speed:03}{tick}{speed:7F}お前が空竜隊{nl}の{keep:01}エー{keep:01}ス。{pause}ということ{keep:01}は、{speed:03}{tick}{speed:7F}まだ地竜隊の{nl}{keep:01}エースが{keep:01}おったとして{keep:01}も、{speed:03}{tick}{speed:7F}あとの２つは{nl}{keep:01}なんやろ{keep:01}な？{page}で{keep:01}も、{speed:04}{tick}{speed:7F}どうせ当た{keep:01}るん{keep:01}やった{keep:01}ら、{speed:03}{tick}{speed:7F}あの{nl}地竜隊{keep:01}エースのシグナ{keep:01}スってやつと{nl}やりた{keep:01}かった{keep:01}な。{speed:05}{tick}{speed:7F}あいつには恨みが{nl}あるから{keep:01}な。{speed:05}{tick}{speed:7F}残念や{keep:01}な、{speed:04}{tick}{speed:7F}く{keep:02}そっ。{page}		519
 04_00.DAT_01974C	render	006711		…{keep:01}おっ{keep:01}と、{speed:04}{tick}{speed:7F}それよ{keep:01}か、どないす{keep:01}る。{speed:05}{tick}{speed:7F}{nl}あの５つに別れた洞窟{keep:01}は、{speed:03}{tick}{speed:7F}ここでつな{keep:01}がっ{nl}とうみたいや{keep:01}で。{page}他の連中を{keep:01}待っとく{keep:02}か？」{dedent}		169
-04_00.DAT_0197F9	render	00677B		待つ		4
-04_00.DAT_019801	render	00678B		待たない		8
+04_00.DAT_0197F9	render	00677B		待つ	Wait	4
+04_00.DAT_019801	render	00678B		待たない	Don't wait	8
 04_00.DAT_01980D	render	00679B		チコに任せる		12
 04_00.DAT_01981D	render	0068E4		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ほ{keep:01}な、{speed:03}{tick}{speed:7F}{keep:01}待っとこ{keep:01}か。{speed:05}{tick}{speed:7F}{nl}絶対に来るや{keep:01}ろ、{speed:03}{tick}{speed:7F}あいつら{keep:01}は。{speed:05}{tick}{speed:7F}どないに{nl}困難で{keep:01}も、{speed:03}{tick}{speed:7F}乗り越えるに決{keep:01}まっと{keep:01}う」{dedent}{wait}		182
 04_00.DAT_0198D7	render	006A01		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}前、{speed:04}{tick}{speed:7F}友達がいのないやつやの{keep:01}う。{speed:05}{tick}{speed:7F}{nl}いつか{keep:01}ら、{speed:03}{tick}{speed:7F}{keep:01}そんな嫌なやつに{keep:01}なっ{keep:01}たん{nl}{keep:02}じゃ、{speed:04}{tick}{speed:7F}このボ{keep:03}ケッ！」{dedent}{wait}		172
@@ -416,6 +416,6 @@ id	kind	refs	dup	jp	en	bytes
 04_00.DAT_020189	render	00CDF2		どうや{keep:01}ら、{speed:03}{tick}{speed:7F}この{pair}「{indent}洞窟の出{keep:01}口」{dedent}では記録を取れるらし{keep:01}い。{speed:05}{tick}{speed:7F}必要に{keep:01}なった{keep:01}ら、{speed:03}{tick}{speed:7F}またここに{keep:01}戻ってこよ{keep:01}う。{speed:05}{tick}{speed:7F}よ{keep:01}し、{speed:03}{tick}{speed:7F}行く{keep:01}ぞ。{wait}		181
 04_00.DAT_0202A2	render	00E045		画像選択エ{keep:01}ラー{pause}		19
 04_00.DAT_0202B9	render	00E145		画像選択エ{keep:01}ラー{pause}		19
-04_00.DAT_0202D0	render	00ED88		{keep:01}セーブします{keep:01}か？		22
-04_00.DAT_0202EA	render	00EDBC		する		4
-04_00.DAT_0202F2	render	00EDCC		しない		6
+04_00.DAT_0202D0	render	00ED88		{keep:01}セーブします{keep:01}か？	Save your game?	22
+04_00.DAT_0202EA	render	00EDBC		する	Yes	4
+04_00.DAT_0202F2	render	00EDCC		しない	No	6

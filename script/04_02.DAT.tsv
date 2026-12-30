@@ -4,9 +4,9 @@ id	kind	refs	dup	jp	en	bytes
 04_02.DAT_00C8E3	title_key	000939	TITLE.TXT_00068E	最終章・さらばパトリシア（エンディング０７）	Final Chapter: Goodbye, Patricia (Ending 07)	44
 04_02.DAT_00C9BA	title_key	000C6E	TITLE.TXT_0006BC	最終章・パトリシアの勇者（エンディング２４）	Final Chapter: Patricia's Hero (Ending 24)	44
 04_02.DAT_00CB23	title_key	0011D0	TITLE.TXT_0006EA	最終章・リリスを待つ日々（エンディング１９）	Final Chapter: Waiting for Lilith (Ending 19)	44
-04_02.DAT_00CBE2	title_key	001493	TITLE.TXT_000718	最終章・ポーチェの笑顔に（エンディング０４）	Final Chapter: To Porche's Smile (Ending 04)	44
+04_02.DAT_00CBE2	title_key	001493	TITLE.TXT_000718	最終章・ポーチェの笑顔に（エンディング０４）	Final Chapter: Porche's Smile (Ending 04)	44
 04_02.DAT_00CC75	title_key	0015F3	TITLE.TXT_000746	最終章・マリアンとの家庭（エンディング１２）	Final Chapter: Home with Marian (Ending 12)	44
-04_02.DAT_00CD08	title_key	001753	TITLE.TXT_000774	最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina's Fiery Love (Ending 25)	44
+04_02.DAT_00CD08	title_key	001753	TITLE.TXT_000774	最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina Won't Quit (Ending 25)	44
 04_02.DAT_00CF68	title_key	002302	TITLE.TXT_000628	最終章・凱旋	Final Chapter: Triumphant Return	12
 04_02.DAT_00CFA8	title_key	0023FF	TITLE.TXT_000C1C	最終章・日曜日の朝	Final Chapter: Sunday Morning	18
 04_02.DAT_00E4B4	render	000054		バムル：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}…そう{keep:01}か。{speed:05}{tick}{speed:7F}ホルスの教えを守るべきだと{nl}いうのだ{keep:01}な。{page}それでいいのだ{keep:02}な？」{dedent}{wait}		117
@@ -36,7 +36,7 @@ id	kind	refs	dup	jp	en	bytes
 04_02.DAT_00F92E	render	000E00		{spacing:00}それ{keep:01}に、{speed:04}{tick}{speed:7F}{given:00}{keep:02}ちゃん{keep:01}は、{speed:03}{tick}{speed:7F}{spacing:01}{nl}{keep:01}ドン{keep:01}ドンすごく{keep:01}なっ{keep:01}ちゃう{keep:01}し。{page}		99
 04_02.DAT_00F995	render	000EA1		最近は私{keep:01}なんかもうか{keep:01}すん{keep:02}じゃっ{keep:01}て、{speed:03}{tick}{speed:7F}{nl}か{keep:01}すん{keep:02}じゃっ{keep:01}て。{speed:05}{tick}{speed:7F}…{keep:01}しょ{keep:02}ぼん。{page}		109
 04_02.DAT_00FA06	render	000F42		{spacing:00}{given:00}{keep:02}ちゃんに似合う女に{spacing:01}{nl}{spacing:00}なるため{keep:01}に、{speed:04}{tick}{speed:7F}リリス{keep:02}ちゃんは{keep:02}ちょっと修行の旅{spacing:01}{nl}に{keep:01}行ってくるか{keep:01}ら。{page}首を長くして{keep:01}待ってい{keep:01}るんだ{keep:01}よ。{speed:04}{tick}{speed:7F}{nl}浮気し{keep:02}ちゃ、{speed:04}{tick}{speed:7F}ダメダメだから{keep:01}ね。{page}		220
-04_02.DAT_00FAE6	render	000F66		{keep:02}じゃ、{speed:04}{tick}{speed:7F}そゆこと{keep:01}で」{dedent}{wait}		36
+04_02.DAT_00FAE6	render	000F66		{keep:02}じゃ、{speed:04}{tick}{speed:7F}そゆこと{keep:01}で」{dedent}{wait}	Okay, that's that!	36
 04_02.DAT_00FB0E	render	001186		{spacing:00}それだけ告げる{keep:01}と、{speed:04}{tick}{speed:7F}僕の話も聞か{keep:01}ず、{speed:02}{tick}{speed:7F}リリスは{spacing:01}{nl}矢よりも早く消え{keep:01}去っ{keep:01}た。{page}{keep:01}きっ{keep:01}と、{speed:04}{tick}{speed:7F}照れていたに違いな{keep:01}い。{page}あの子のことだか{keep:01}ら、{speed:04}{tick}{speed:7F}{keep:01}どんなことが起きても{nl}心配はないと思うけれど{keep:01}…。{wait}それで{keep:01}も、{speed:04}{tick}{speed:7F}リリスは女の子だ{keep:01}し、{speed:04}{tick}{speed:7F}本当は{nl}寂しがり屋だから{keep:01}な。{page}僕{keep:01}は、{speed:04}{tick}{speed:7F}リリスの{keep:01}帰ってくる日を待ちなが{keep:01}ら、{speed:04}{tick}{speed:7F}{nl}今日も戦場へと赴{keep:01}く。{page}この世界のどこかで{speed:02}{tick}{speed:7F}修行の旅をしている{nl}愛する人を{speed:03}{tick}{speed:7F}守るために{keep:01}…。{wait}		500
 04_02.DAT_00FD06	render	0012B1		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}{keep:01}あ、{speed:04}{tick}{speed:7F}{given:00}{keep:02}さん、{speed:02}{tick}{speed:7F}{keep:01}こんにち{keep:01}は。{spacing:01}{page}今日も遊びにき{keep:01}ちゃいましたけれ{keep:01}ど、{speed:03}{tick}{speed:7F}{nl}よ{keep:01}かったで{keep:01}しょう{keep:01}か。{speed:05}{tick}{speed:7F}{nl}{spacing:00}{keep:01}あ、{speed:04}{tick}{speed:7F}{given:01}{keep:02}さん、{speed:04}{tick}{speed:7F}{keep:01}こんにち{keep:01}は」{dedent}{spacing:01}{wait}		245
 04_02.DAT_00FDFF	render	001392		{given:01}：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}こんち{keep:01}は、{speed:04}{tick}{speed:7F}{keep:01}ポー{keep:02}チェ」{dedent}{wait}		65
@@ -226,7 +226,7 @@ id	kind	refs	dup	jp	en	bytes
 04_02.DAT_01885F	render	006FE7		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お父{keep:02}様っ！{speed:05}{tick}{speed:7F}　{keep:01}いったい何を{keep:01}おっ{keep:01}しゃ{keep:01}るん{nl}です{keep:01}の、{speed:04}{tick}{speed:7F}はしたな{keep:01}い。{page}私{keep:01}は、{speed:02}{tick}{speed:7F}恥ずかし{keep:01}がってなどいま{keep:02}せん。{speed:05}{tick}{speed:7F}{nl}{keep:02}ちょっと驚いただけです{keep:01}の。{page}{keep:01}で、{speed:04}{tick}{speed:7F}今日は何かし{keep:02}ら？」{dedent}{wait}		259
 04_02.DAT_018966	render	007016		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}{spacing:00}{keep:01}せっかくの日曜日だか{keep:01}ら、{speed:04}{tick}{speed:7F}遊びにき{keep:01}たん{keep:01}だ」{dedent}{spacing:01}{wait}		97
 04_02.DAT_0189CB	render	007048		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}そ、{speed:04}{tick}{speed:7F}そ{keep:01}う。{speed:05}{tick}{speed:7F}{nl}どこへ連れて{keep:01}いってくださるのかし{keep:02}ら？」{dedent}		107
-04_02.DAT_018A3A	render	0070CC		恋人との散歩道		14
+04_02.DAT_018A3A	render	0070CC		恋人との散歩道	Lovers' Lane	14
 04_02.DAT_018A4C	render	0070DC		カ{keep:01}ノン園お屋敷街		19
 04_02.DAT_018A63	render	0070EC		{keep:01}ティナの家		13
 04_02.DAT_018A74	render	00721F		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}いい{keep:01}わ。{speed:05}{tick}{speed:7F}ドラ{keep:01}ゴンナイツの一員と{keep:01}なった{keep:01}今、{speed:04}{tick}{speed:7F}{nl}あなたと一緒にここを歩いてあげ{keep:01}る。{page}…遠慮しなくてもいいの{keep:01}よ。{speed:05}{tick}{speed:7F}これから{keep:01}は、{speed:03}{tick}{speed:7F}{nl}あなた好みの女になるように努力する{nl}か{keep:01}ら、{speed:04}{tick}{speed:7F}何でも言いなさ{keep:01}い。{page}私の夢はか{keep:01}なっ{keep:01}たんですも{keep:01}の。{speed:05}{tick}{speed:7F}{nl}{keep:01}さ、{speed:04}{tick}{speed:7F}ついてきなさ{keep:01}い。{speed:05}{tick}{speed:7F}歩きま{keep:01}しょ{keep:01}う」{dedent}{wait}		387
@@ -372,6 +372,6 @@ id	kind	refs	dup	jp	en	bytes
 04_02.DAT_01E0E6	render	00ACC5		{keep:01}帰ってくる{keep:01}と、{speed:04}{tick}{speed:7F}{keep:01}ボーボだけ{keep:01}帰ってい{keep:01}た。{speed:05}{tick}{speed:7F}{nl}チコはまだ{keep:01}遊んでいるよう{keep:01}だ。{page}{spacing:00}久しぶり{keep:01}に、{speed:04}{tick}{speed:7F}{keep:01}ボーボと２人でこれからの夢とか{speed:04}{tick}{speed:7F}{spacing:01}{nl}{spacing:00}ドラ{keep:01}ゴンナイツで何をしたい{keep:01}か、{speed:04}{tick}{speed:7F}そして今日の{spacing:01}{nl}出来事などを話し{keep:01}合っ{keep:01}た。{page}チコは寝るまで{keep:01}帰ってこな{keep:01}かっ{keep:01}た。{wait}		316
 04_02.DAT_01E286	render	00B98F		画像選択エ{keep:01}ラー{pause}		19
 04_02.DAT_01E29D	render	00BA8F		画像選択エ{keep:01}ラー{pause}		19
-04_02.DAT_01E2B4	render	00C6D2		{keep:01}セーブします{keep:01}か？		22
-04_02.DAT_01E2CE	render	00C706		する		4
-04_02.DAT_01E2D6	render	00C716		しない		6
+04_02.DAT_01E2B4	render	00C6D2		{keep:01}セーブします{keep:01}か？	Save your game?	22
+04_02.DAT_01E2CE	render	00C706		する	Yes	4
+04_02.DAT_01E2D6	render	00C716		しない	No	6

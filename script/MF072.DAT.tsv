@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
 MF072.DAT_002D78	render	001080		画像選択エ{keep:01}ラー{pause}		19
 MF072.DAT_002D8F	render	001180		画像選択エ{keep:01}ラー{pause}		19
-MF072.DAT_002DA6	render	001DC3		{keep:01}セーブします{keep:01}か？		22
-MF072.DAT_002DC0	render	001DF7		する		4
-MF072.DAT_002DC8	render	001E07		しない		6
+MF072.DAT_002DA6	render	001DC3		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF072.DAT_002DC0	render	001DF7		する	Yes	4
+MF072.DAT_002DC8	render	001E07		しない	No	6

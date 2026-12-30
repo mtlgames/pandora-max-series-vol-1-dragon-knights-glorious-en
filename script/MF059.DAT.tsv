@@ -1,16 +1,16 @@
 id	kind	refs	dup	jp	en	bytes
 MF059.DAT_002FE7	title_key	000277	TITLE.TXT_000C52	３章・ガムリンの森・泉	Chapter 3: Gamlin Forest: The Spring	22
 MF059.DAT_00301E	title_key	0002CF	TITLE.TXT_000C52	３章・ガムリンの森・泉	Chapter 3: Gamlin Forest: The Spring	22
-MF059.DAT_00334C	render	000188		泉があ{keep:01}る。{speed:05}{tick}{speed:7F}{keep:01}飲んでみる{keep:01}か？{wait}		43
-MF059.DAT_00337B	render	0001C3		飲む		4
-MF059.DAT_003383	render	0001D3		飲まない		8
-MF059.DAT_00338F	render	00022C		ＨＰとＴＰが全回復した		22
-MF059.DAT_0033AF	render	0002B5		今回はやめておこ{keep:01}う。{wait}		25
-MF059.DAT_0033CC	render	0008F6		{keep:01}セーブします{keep:01}か？		22
-MF059.DAT_0033E6	render	00092A		する		4
-MF059.DAT_0033EE	render	00093A		しない		6
+MF059.DAT_00334C	render	000188		泉があ{keep:01}る。{speed:05}{tick}{speed:7F}{keep:01}飲んでみる{keep:01}か？{wait}	There's a spring. Try drinking from it?	43
+MF059.DAT_00337B	render	0001C3		飲む	Drink	4
+MF059.DAT_003383	render	0001D3		飲まない	Don't drink	8
+MF059.DAT_00338F	render	00022C		ＨＰとＴＰが全回復した	HP and TP were fully restored!	22
+MF059.DAT_0033AF	render	0002B5		今回はやめておこ{keep:01}う。{wait}	I decided to pass this time.	25
+MF059.DAT_0033CC	render	0008F6		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF059.DAT_0033E6	render	00092A		する	Yes	4
+MF059.DAT_0033EE	render	00093A		しない	No	6
 MF059.DAT_003464	render	0015E4		画像選択エ{keep:01}ラー{pause}		19
 MF059.DAT_00347B	render	0016E4		画像選択エ{keep:01}ラー{pause}		19
-MF059.DAT_003492	render	002327		{keep:01}セーブします{keep:01}か？		22
-MF059.DAT_0034AC	render	00235B		する		4
-MF059.DAT_0034B4	render	00236B		しない		6
+MF059.DAT_003492	render	002327		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF059.DAT_0034AC	render	00235B		する	Yes	4
+MF059.DAT_0034B4	render	00236B		しない	No	6

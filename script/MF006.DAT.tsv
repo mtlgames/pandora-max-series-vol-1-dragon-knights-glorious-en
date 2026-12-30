@@ -3,8 +3,8 @@ MF006.DAT_004EB0	render	000399		何{keep:01}か、{speed:03}{tick}{speed:7F}変�
 MF006.DAT_004FC8	render	0003B2		奴ら{keep:01}は、{speed:03}{tick}{speed:7F}何に群{keep:01}がっているのだろ{keep:01}う？{speed:05}{tick}{speed:7F}{nl}僕{keep:01}は、{speed:02}{tick}{speed:7F}{keep:01}こっそりと覗き{keep:01}込ん{keep:01}だ。{page}それは…{speed:04}{tick}{speed:7F}人{keep:01}間？{speed:05}{tick}{speed:7F}{nl}この音{keep:01}は、{speed:03}{tick}{speed:7F}奴らが人間をかじる{keep:01}音!?{wait}		194
 MF006.DAT_00508E	render	0003D2		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}まさか…{speed:05}{tick}{speed:7F}{keep:01}グーリ{keep:02}コ!?」{dedent}{wait}		65
 MF006.DAT_0050D3	render	0003F2		僕は思わず声を漏らしてし{keep:01}まっ{keep:01}た。{speed:05}{tick}{speed:7F}{nl}キ{keep:01}ラーラ{keep:01}ビットたちは一斉に振り返{keep:01}り、{speed:03}{tick}{speed:7F}僕を{nl}睨みつけ{keep:01}た。{pause}逃げるのは不可能{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}まずい{keep:01}ぞ、{speed:04}{tick}{speed:7F}どうす{keep:01}る？{wait}		193
-MF006.DAT_005198	render	00042D		戦う		4
-MF006.DAT_0051A0	render	00043D		様子を見る		10
+MF006.DAT_005198	render	00042D		戦う	Fight	4
+MF006.DAT_0051A0	render	00043D		様子を見る	Wait and see	10
 MF006.DAT_0051AE	render	000828		{spacing:00}{keep:01}やっ{keep:01}た！{speed:05}{tick}{speed:7F}　僕{keep:01}は、{speed:03}{tick}{speed:7F}{keep:01}やっとのことでキ{keep:01}ラーラ{keep:01}ビットの{spacing:01}{nl}群れを倒すことができ{keep:01}た。{wait}		117
 MF006.DAT_005227	render	00084F		キ{keep:01}ラーラ{keep:01}ビット{keep:01}は、{keep:01}じっとこちらの様子を{nl}見てい{keep:01}る。{speed:05}{tick}{speed:7F}{nl}……すぐに{keep:01}襲ってくる気配はな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}どうや{keep:01}ら、今は満腹ということらし{keep:01}い。{wait}		167
 MF006.DAT_0052D2	render	00085A		{spacing:00}僕{keep:01}は、{speed:03}{tick}{speed:7F}何とかキ{keep:01}ラーラ{keep:01}ビットの群れをやり過ご{spacing:01}{nl}すことができ{keep:01}た。{wait}		88
@@ -50,6 +50,6 @@ MF006.DAT_0072F6	render	001973		{color:06}{given:00}：{color:07}{speed:04}{tick
 MF006.DAT_00734B	render	001980		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}さ{keep:01}あ、{speed:04}{tick}{speed:7F}あとはお前だけ{keep:01}だ。{speed:05}{tick}{speed:7F}{keep:01}グーリコを{nl}返してもらう{keep:02}ぞ！」{dedent}{wait}		113
 MF006.DAT_007420	render	002C59		画像選択エ{keep:01}ラー{pause}		19
 MF006.DAT_007437	render	002D59		画像選択エ{keep:01}ラー{pause}		19
-MF006.DAT_00744E	render	00399C		{keep:01}セーブします{keep:01}か？		22
-MF006.DAT_007468	render	0039D0		する		4
-MF006.DAT_007470	render	0039E0		しない		6
+MF006.DAT_00744E	render	00399C		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF006.DAT_007468	render	0039D0		する	Yes	4
+MF006.DAT_007470	render	0039E0		しない	No	6

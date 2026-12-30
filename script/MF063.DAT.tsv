@@ -2,6 +2,6 @@ id	kind	refs	dup	jp	en	bytes
 MF063.DAT_004630	render	000752		{color:06}{pair}「{indent}スネの{keep:01}芽」{dedent}{color:7F}を手に入れた		39
 MF063.DAT_0046C1	render	002271		画像選択エ{keep:01}ラー{pause}		19
 MF063.DAT_0046D8	render	002371		画像選択エ{keep:01}ラー{pause}		19
-MF063.DAT_0046EF	render	002FB4		{keep:01}セーブします{keep:01}か？		22
-MF063.DAT_004709	render	002FE8		する		4
-MF063.DAT_004711	render	002FF8		しない		6
+MF063.DAT_0046EF	render	002FB4		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF063.DAT_004709	render	002FE8		する	Yes	4
+MF063.DAT_004711	render	002FF8		しない	No	6

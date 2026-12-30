@@ -32,7 +32,7 @@ id	kind	refs	dup	jp	en	bytes
 03_06.DAT_007357	render	00145E		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}{keep:01}待ってく{keep:01}れ。{speed:05}{tick}{speed:7F}君は{keep:01}いったい誰{keep:01}だ？{speed:05}{tick}{speed:7F}{nl}{spacing:00}ババ{keep:01}リーニの大{keep:01}樹っ{keep:01}て、{speed:04}{tick}{speed:7F}どこにあ{keep:01}るんだ{keep:01}よ！{spacing:01}{page}お願い{keep:01}だ、{speed:04}{tick}{speed:7F}{keep:01}もっと話がした{keep:01}い。{speed:05}{tick}{speed:7F}消えないで{nl}くれ{keep:02}…！」{dedent}{wait}		240
 03_06.DAT_00744B	render	001571		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}お{keep:01}前、{speed:04}{tick}{speed:7F}男２人で{keep:01}ボートに{keep:01}乗っ{keep:01}て、{speed:03}{tick}{speed:7F}何が面白{keep:01}い{spacing:01}{nl}ん{keep:01}だ？{pause}　{keep:01}こんなところにき{keep:01}たって仕方ない{nl}だ{keep:01}ろ。{speed:04}{tick}{speed:7F}{nl}{keep:01}もっと別のところへ行こう{keep:01}ぜ」{dedent}{wait}		214
 03_06.DAT_007525	render	0015B3		{keep:01}ボートに乗ろうぜ		19
-03_06.DAT_00753C	render	0015C3		そうだな		8
+03_06.DAT_00753C	render	0015C3		そうだな	Good idea	8
 03_06.DAT_007548	render	00168B		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}バカ{keep:01}言っ{keep:01}てん{keep:01}じゃな{keep:01}い。{speed:05}{tick}{speed:7F}お{keep:01}前、{speed:03}{tick}{speed:7F}変態{keep:01}か？{speed:05}{tick}{speed:7F}{nl}{spacing:00}男同士で{keep:01}ボートに{keep:01}乗って{speed:02}{tick}{speed:7F}何が面白{keep:01}いん{keep:01}だ。{spacing:01}{page}俺{keep:01}は、{speed:03}{tick}{speed:7F}遠慮させてもらう{keep:01}ぜ。{speed:05}{tick}{speed:7F}{nl}さ{keep:01}あ、{speed:04}{tick}{speed:7F}他へ行こう{keep:01}ぜ」{dedent}{wait}		261
 03_06.DAT_007651	render	0016D5		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}{keep:01}そっちに{keep:01}行って{keep:01}も、{speed:04}{tick}{speed:7F}{keep:01}ボートに乗るぐらいしか{spacing:01}{nl}することがないだ{keep:01}ろ。{speed:05}{tick}{speed:7F}{nl}どこか違うところへ行こう{keep:01}ぜ」{dedent}{wait}		163
 03_06.DAT_0076F8	render	001726		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}…仕方ない奴だ{keep:01}な。{speed:05}{tick}{speed:7F}{keep:01}じゃ{keep:01}あ、{speed:02}{tick}{speed:7F}１回だけだ{nl}から{keep:01}な。{page}{spacing:00}{keep:01}まった{keep:01}く、{speed:03}{tick}{speed:7F}男同士で{keep:01}ボート遊び{keep:01}なんて{speed:03}{tick}{speed:7F}どこが{spacing:01}{nl}楽し{keep:01}いんだか{keep:01}…」{dedent}{wait}		205
@@ -110,6 +110,6 @@ id	kind	refs	dup	jp	en	bytes
 03_06.DAT_00A2F1	render	00395F		{keep:01}ルー{keep:01}ベンガルツ：{nl}{pair}「{indent}……{keep:01}あ、{speed:04}{tick}{speed:7F}あ{keep:01}あ、{speed:04}{tick}{speed:7F}中にいる{keep:01}よ」{dedent}{wait}		85
 03_06.DAT_00A3AA	render	0045D0		画像選択エ{keep:01}ラー{pause}		19
 03_06.DAT_00A3C1	render	0046D0		画像選択エ{keep:01}ラー{pause}		19
-03_06.DAT_00A3D8	render	005313		{keep:01}セーブします{keep:01}か？		22
-03_06.DAT_00A3F2	render	005347		する		4
-03_06.DAT_00A3FA	render	005357		しない		6
+03_06.DAT_00A3D8	render	005313		{keep:01}セーブします{keep:01}か？	Save your game?	22
+03_06.DAT_00A3F2	render	005347		する	Yes	4
+03_06.DAT_00A3FA	render	005357		しない	No	6

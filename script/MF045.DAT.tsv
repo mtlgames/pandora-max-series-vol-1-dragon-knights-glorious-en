@@ -2,6 +2,6 @@ id	kind	refs	dup	jp	en	bytes
 MF045.DAT_004070	render	001171		崖上マクロエ{keep:01}ラー		19
 MF045.DAT_0040E7	render	0021AD		画像選択エ{keep:01}ラー{pause}		19
 MF045.DAT_0040FE	render	0022AD		画像選択エ{keep:01}ラー{pause}		19
-MF045.DAT_004115	render	002EF0		{keep:01}セーブします{keep:01}か？		22
-MF045.DAT_00412F	render	002F24		する		4
-MF045.DAT_004137	render	002F34		しない		6
+MF045.DAT_004115	render	002EF0		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF045.DAT_00412F	render	002F24		する	Yes	4
+MF045.DAT_004137	render	002F34		しない	No	6

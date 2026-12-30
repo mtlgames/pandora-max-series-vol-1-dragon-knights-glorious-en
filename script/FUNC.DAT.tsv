@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
 FUNC.DAT_00209C	render	001173		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 FUNC.DAT_0020B3	render	001273		画像選択エ{keep:01}ラー{pause}	Image selection error	19
-FUNC.DAT_0020CA	render	001EB6		{keep:01}セーブします{keep:01}か？		22
-FUNC.DAT_0020E4	render	001EEA		する		4
-FUNC.DAT_0020EC	render	001EFA		しない		6
+FUNC.DAT_0020CA	render	001EB6		{keep:01}セーブします{keep:01}か？	Save your game?	22
+FUNC.DAT_0020E4	render	001EEA		する	Yes	4
+FUNC.DAT_0020EC	render	001EFA		しない	No	6

@@ -1,0 +1,27 @@
+image	jp	en	rects	font	size	fill	line	align	note
+DKGT.BIN/OMAKEICO.FUS#0	外伝|ビリーの青春	Side Story|Billy's Youth	all						bonus menu icon; series logo already English
+DKGT.BIN/OMAKEICO.FUS#1	ごちゃちる|チルちゃん、ツリーを飾るの巻	Gocha Chill|Chill-chan Trims the Tree	all						bonus title icon
+DKGT.BIN/OMAKEICO.FUS#2	予告	Coming Soon	all						trailer menu icon
+DKGT.BIN/OMAKEICO.FUS#5	達成率	Completion	all						completion rate icon
+DKGT.BIN/AP06.TIM	外伝|ビリーの青春	Side Story|Billy's Youth	all						same picture as OMAKEICO#0
+DKGT.BIN/AP07.TIM	ごちゃちる|チルちゃん、ツリーを飾るの巻	Gocha Chill|Chill-chan Trims the Tree	all						same picture as OMAKEICO#1
+DKGT.BIN/AP08.TIM	予告	Coming Soon	all						same picture as OMAKEICO#2
+DKGT.BIN/AP09.TIM	-	-	all						keep: Information icon, already English
+DKGT.BIN/AP10.TIM	-	-	all						keep: Mini Games icon, already English
+DKGT.BIN/POSTER.TIM	リストラの朝|闇の蛹|気持ちセンセーション|死者の呼ぶ館	Layoff Morning|Chrysalis of Darkness|~Kimochi Sensation~|The Mansion Where the Dead Call	all						four posters; Catch! logo already English
+DKGT.BIN/AP16.TIM	死者の呼ぶ館	The Mansion Where the Dead Call	all						thumbnail
+DKGT.BIN/AP17.TIM	闇の蛹|ヤミのサナギ	Chrysalis of Darkness|Yami no Sanagi	all						thumbnail
+DKGT.BIN/AP18.TIM	ラビッシュブレイズン	Rubbish Blazon	all						thumbnail; the tiny genre line Fantasy Comedy RPG makes room for the title in two lines
+DKGT.BIN/AP19.TIM	リストラの朝	Layoff Morning	all						thumbnail
+DKGT.BIN/AP20.TIM	気持ちセンセーション	~Sensation~	all						thumbnail; only the last word of the subtitle fits 56 px
+DKGT.BIN/B165.TIM	選択|上映	Select|Watch	all						cinema lobby key guide, sign widened 11 px; EXIT already English
+DKGT.BIN/YOKOKUP.FUS#0	死者の呼ぶ館	The Mansion Where the Dead Call	all						same as AP16
+DKGT.BIN/YOKOKUP.FUS#1	闇の蛹|ヤミのサナギ	Chrysalis of Darkness|Yami no Sanagi	all						same as AP17
+DKGT.BIN/YOKOKUP.FUS#2	ラビッシュブレイズン	Rubbish Blazon	all						same as AP18
+DKGT.BIN/YOKOKUP.FUS#3	リストラの朝	Layoff Morning	all						same as AP19
+DKGT.BIN/YOKOKUP.FUS#4	気持ちセンセーション	~Sensation~	all						same as AP20
+DKGT.BIN/YOKOKUP.FUS#5	死者の呼ぶ館	The Mansion Where the Dead Call	all						grey version of AP16
+DKGT.BIN/YOKOKUP.FUS#6	闇の蛹|ヤミのサナギ	Chrysalis of Darkness|Yami no Sanagi	all						grey version of AP17
+DKGT.BIN/YOKOKUP.FUS#7	ラビッシュブレイズン	Rubbish Blazon	all						grey version of AP18
+DKGT.BIN/YOKOKUP.FUS#8	リストラの朝	Layoff Morning	all						grey version of AP19
+DKGT.BIN/YOKOKUP.FUS#9	気持ちセンセーション	~Sensation~	all						grey version of AP20

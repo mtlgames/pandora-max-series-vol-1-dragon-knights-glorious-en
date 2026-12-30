@@ -2,6 +2,6 @@ id	kind	refs	dup	jp	en	bytes
 MF064.DAT_0039C0	render	000468		{color:06}{pair}「{indent}コシの{keep:01}種」{dedent}{color:7F}を手に入れた		39
 MF064.DAT_003A51	render	00178B		画像選択エ{keep:01}ラー{pause}		19
 MF064.DAT_003A68	render	00188B		画像選択エ{keep:01}ラー{pause}		19
-MF064.DAT_003A7F	render	0024CE		{keep:01}セーブします{keep:01}か？		22
-MF064.DAT_003A99	render	002502		する		4
-MF064.DAT_003AA1	render	002512		しない		6
+MF064.DAT_003A7F	render	0024CE		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF064.DAT_003A99	render	002502		する	Yes	4
+MF064.DAT_003AA1	render	002512		しない	No	6

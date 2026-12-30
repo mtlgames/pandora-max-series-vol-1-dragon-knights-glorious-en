@@ -1,0 +1,16 @@
+image	jp	en	rects	font	size	fill	line	align	note
+DKGT.BIN/AP_0.TIM	サウンド|振動設定|音量|メッセージ速度|ウィンドウ|終了	Sound|Vibration|Volume|Message Speed|Window|Exit	all						options menu, one label per 16 px row
+DKGT.BIN/AP_1.TIM	モノラル|ステレオ	Mono|Stereo	all						pixel capitals over the speaker icons
+DKGT.BIN/AP_4.TIM	通常|半透明	Normal|Clear	all						window style; 半透明 as Clear, Translucent does not fit 40 px
+DKGT.BIN/AP0234.TIM	はじめから|データロード|おまけ|オプション	New Game|Load Game|Extras|Options	all						title menu buttons
+DKGT.BIN/LAST.TIM	製作著作|株式会社パンドラボックス	Created and Copyrighted by|Pandora Box Co., Ltd.	all						credits card
+GRAPH.GRP/N-827.DIV	ハルキリアス	Harkilias	all						map banner; also copies in DATA.GRP
+GRAPH.GRP/N-828.DIV	ドラゴンの聖地	Dragon Sanctuary	all						map banner; also copies in DATA.GRP
+GRAPH.GRP/WINDOW04.DIV	いくつ買いますか？|所持数|合計|所持金	How many will you buy?|Owned|Total|Money	all						shop window; also copy in DATA.GRP
+GRAPH.GRP/WINDOW05.DIV	これでいいですか？|はい|いいえ	Is this all right?|Yes|No	all						shop window; also copy in DATA.GRP
+GRAPH.GRP/WINDOW07.DIV	いくつ売りますか？|所持数|合計|所持金	How many will you sell?|Owned|Total|Money	all						shop window; also copy in DATA.GRP
+SYSG.GRP/WARNING.TIM	画像欠落|原因|・画像が無い。|・メモリが無い。	Image Missing|Cause:|No image data.|No free memory.	all						error fallback; Warning!! already English
+DACT.BIN/EXPLAIN.TIM	方向キーの左右で移動|□ボタンで攻撃だ！|操作説明	Move with left and right|□ button to attack!|How to Play	all						action game instructions
+DACT.BIN/EXPLAIN2.TIM	方向キーの左右で移動|□ボタンで攻撃するがいい。|９９人倒せたら俺が|相手をしてやろう。|操作説明	Move with left and right.|□ button to attack.|Take down 99 of them,|and I'll face you myself.|How to Play	all						action game instructions
+MMG.BIN/BJ.BIN#10	ブラックジャック	Blackjack	all						casino banner
+MMG.BIN/BJ.BIN#11	ファイブダウン	Five Down	all						casino banner

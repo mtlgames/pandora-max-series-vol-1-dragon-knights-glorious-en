@@ -3,8 +3,8 @@ D0_E.DAT_00227C	render	0000FC		何{keep:01}か、{speed:03}{tick}{speed:7F}変�
 D0_E.DAT_002394	render	000115		奴ら{keep:01}は、{speed:03}{tick}{speed:7F}何に群{keep:01}がっているのだろ{keep:01}う？{speed:05}{tick}{speed:7F}{nl}僕{keep:01}は、{speed:02}{tick}{speed:7F}{keep:01}こっそりと覗き{keep:01}込ん{keep:01}だ。{page}それは…{speed:04}{tick}{speed:7F}人{keep:01}間？{speed:05}{tick}{speed:7F}{nl}この音{keep:01}は、{speed:03}{tick}{speed:7F}奴らが人間をかじる{keep:01}音!?{wait}		194
 D0_E.DAT_00245A	render	00013B		{color:06}{given:00}：{color:07}{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}まさか…{speed:05}{tick}{speed:7F}{keep:01}グーリ{keep:02}コ!?」{dedent}{wait}		65
 D0_E.DAT_00249F	render	00016D		僕は思わず声を漏らしてし{keep:01}まっ{keep:01}た。{speed:05}{tick}{speed:7F}{nl}キ{keep:01}ラーラ{keep:01}ビットたちは一斉に振り返{keep:01}り、{speed:03}{tick}{speed:7F}僕を{nl}睨つけ{keep:01}た。{pause}逃げるのは不可能{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}まずい{keep:01}ぞ、{speed:04}{tick}{speed:7F}どうす{keep:01}る？{wait}		191
-D0_E.DAT_002562	render	0001A8		戦う		4
-D0_E.DAT_00256A	render	0001B8		様子を見る		10
+D0_E.DAT_002562	render	0001A8		戦う	Fight	4
+D0_E.DAT_00256A	render	0001B8		様子を見る	Wait and see	10
 D0_E.DAT_002578	render	000300		{spacing:00}{keep:01}やっ{keep:01}た！{speed:05}{tick}{speed:7F}　僕{keep:01}は、{speed:03}{tick}{speed:7F}{keep:01}やっとのことでキ{keep:01}ラーラ{keep:01}ビットの{spacing:01}{nl}群れを倒すことができ{keep:01}た。{wait}		117
 D0_E.DAT_0025F1	render	000327		キ{keep:01}ラーラ{keep:01}ビット{keep:01}は、{keep:01}じっとこちらの様子を{nl}見てい{keep:01}る。{speed:05}{tick}{speed:7F}{nl}……すぐに{keep:01}襲ってくる気配はな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}どうや{keep:01}ら、今は満腹ということらし{keep:01}い。{wait}{spacing:00}僕{keep:01}は、{speed:03}{tick}{speed:7F}何とかキ{keep:01}ラーラ{keep:01}ビットの群れをやり過ご{spacing:01}{nl}すことができ{keep:01}た。{wait}		255
 D0_E.DAT_0026F4	render	000361		そう{keep:01}だ、{speed:03}{tick}{speed:7F}それどころ{keep:01}じゃない{keep:01}ぞ。{speed:05}{tick}{speed:7F}{nl}キ{keep:01}ラーラ{keep:01}ビットが群{keep:01}がっていたの{keep:01}は、{speed:04}{tick}{speed:7F}まさか{speed:03}{tick}{speed:7F}{nl}{keep:01}グーリコ{keep:01}じゃ{keep:01}…。{page}僕{keep:01}は、{speed:03}{tick}{speed:7F}心配して急いで駆け{keep:01}寄っ{keep:01}た。{wait}…それ{keep:01}は、{speed:04}{tick}{speed:7F}白骨死体{keep:01}だっ{keep:01}た。{page}{spacing:00}僕{keep:01}は、{speed:03}{tick}{speed:7F}一瞬{keep:01}グーリコの骨かとも{keep:01}思った{keep:01}が、{speed:04}{tick}{speed:7F}ボロ{nl}ボロに{keep:01}なった服の様子か{keep:01}ら、{speed:03}{tick}{speed:7F}その骨が何年も{spacing:01}{nl}前のものであることが察せられ{keep:01}た。{page}{spacing:00}{keep:01}きっ{keep:01}と、{speed:04}{tick}{speed:7F}昔この洞窟に迷い{keep:01}込んだ旅人の成れの{spacing:01}{nl}果てだろ{keep:01}う。{wait}で{keep:01}も、{speed:04}{tick}{speed:7F}僕もやられれば末路はこうな{keep:01}る。{speed:05}{tick}{speed:7F}{nl}はたし{keep:01}て、{speed:03}{tick}{speed:7F}{keep:01}グーリコは大丈夫だろう{keep:01}か。{wait}		620
@@ -16,6 +16,6 @@ D0_E.DAT_002CB6	render	0004B1		{spacing:00}{keep:01}なんて偶然{keep:01}な�
 D0_E.DAT_002E2B	render	0004EA		{leading:00}{color:06}{pair}「{indent}骸骨の紙切{keep:01}れ」{dedent}{color:7F}を{nl}手に入れた		48
 D0_E.DAT_002EC5	render	001223		画像選択エ{keep:01}ラー{pause}		19
 D0_E.DAT_002EDC	render	001323		画像選択エ{keep:01}ラー{pause}		19
-D0_E.DAT_002EF3	render	001F66		{keep:01}セーブします{keep:01}か？		22
-D0_E.DAT_002F0D	render	001F9A		する		4
-D0_E.DAT_002F15	render	001FAA		しない		6
+D0_E.DAT_002EF3	render	001F66		{keep:01}セーブします{keep:01}か？	Save your game?	22
+D0_E.DAT_002F0D	render	001F9A		する	Yes	4
+D0_E.DAT_002F15	render	001FAA		しない	No	6

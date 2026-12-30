@@ -8,43 +8,43 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_0140DE	render	0000AE		サラ{keep:01}シュ{keep:01}タン城		20
 03_03.DAT_0140F6	render	0000BE		カ{keep:01}ノン園御屋敷街		19
 03_03.DAT_01410D	render	0000CE		{keep:01}ザー{keep:01}レン住宅街		20
-03_03.DAT_014125	render	000230		{leading:05}酒場{pair}『{indent}{keep:01}レッド{keep:02}シャー{keep:01}ク』{dedent}		40
-03_03.DAT_014151	render	000240		ホテル・{keep:01}ローズ{keep:01}ロッサ		26
-03_03.DAT_01416F	render	000255		ビビの噴水広場		14
-03_03.DAT_014181	render	00026A		詩人館・ポエト{keep:01}リー{keep:01}ハート		30
-03_03.DAT_0141A3	render	00027F		絵描きどころ・{keep:01}ポッポ		23
-03_03.DAT_0141BE	render	00028F		ＤＫＦＣ・ソウルラ{keep:01}バーズ		27
-03_03.DAT_0141DD	render	0002A4		武器屋・グ{keep:01}ランド		19
-03_03.DAT_0141F4	render	0002B9		雑貨屋・ピコフリル		18
-03_03.DAT_01420A	render	0002CE		他の場所へ行く		14
-03_03.DAT_01421C	render	000365		{leading:05}酒場{pair}『{indent}{keep:01}レッド{keep:02}シャー{keep:01}ク』{dedent}		40
-03_03.DAT_014248	render	000375		ホテル・{keep:01}ローズ{keep:01}ロッサ		26
-03_03.DAT_014266	render	00038A		ビビの噴水広場		14
-03_03.DAT_014278	render	00039F		詩人館・ポエト{keep:01}リー{keep:01}ハート		30
-03_03.DAT_01429A	render	0003B4		絵描きどころ・{keep:01}ポッポ		23
-03_03.DAT_0142B5	render	0003C4		ＤＫＦＣ・ソウルラ{keep:01}バーズ		27
-03_03.DAT_0142D4	render	0003D9		武器屋・グ{keep:01}ランド		19
-03_03.DAT_0142EB	render	0003EE		雑貨屋・ピコフリル		18
-03_03.DAT_014301	render	000403		他の場所へ行く		14
-03_03.DAT_014313	render	000570		{leading:05}酒場{pair}『{indent}ブ{keep:01}ルー・グラ{keep:01}ス』{dedent}		37
-03_03.DAT_01433C	render	000580		宿屋・猫目亭		12
-03_03.DAT_01434C	render	000590		武器屋・グ{keep:01}レートボス		23
-03_03.DAT_014367	render	0005A5		防具屋・アイ{keep:01}アン{keep:01}ピース		28
-03_03.DAT_014387	render	0005BA		アイテム屋・デイブの店		22
-03_03.DAT_0143A1	render	0005CF		マ{keep:01}ジック{keep:02}ショップ・キカ		28
-03_03.DAT_0143C1	render	0005E4		カジノ・ド{keep:01}リーム{keep:02}フォール		30
-03_03.DAT_0143E3	render	0005F9		アルル方面住宅街		16
-03_03.DAT_0143F7	render	000609		他の場所へ行く		14
-03_03.DAT_014409	render	000776		{leading:05}海鮮問屋・{keep:01}シーラ{keep:02}グーン		31
-03_03.DAT_01442C	render	00078B		クライパスの浜辺		16
-03_03.DAT_014440	render	0007A0		ザクリ{keep:01}ガンの崖		17
-03_03.DAT_014455	render	0007B5		他の場所へ行く		14
+03_03.DAT_014125	render	000230		{leading:05}酒場{pair}『{indent}{keep:01}レッド{keep:02}シャー{keep:01}ク』{dedent}	Tavern 'Red Shark'	40
+03_03.DAT_014151	render	000240		ホテル・{keep:01}ローズ{keep:01}ロッサ	Hotel Rosa Rossa	26
+03_03.DAT_01416F	render	000255		ビビの噴水広場	Vivi's Fountain Plaza	14
+03_03.DAT_014181	render	00026A		詩人館・ポエト{keep:01}リー{keep:01}ハート	Poets' Hall Poetry Heart	30
+03_03.DAT_0141A3	render	00027F		絵描きどころ・{keep:01}ポッポ	Art Studio Poppo	23
+03_03.DAT_0141BE	render	00028F		ＤＫＦＣ・ソウルラ{keep:01}バーズ	DKFC Soul Lovers	27
+03_03.DAT_0141DD	render	0002A4		武器屋・グ{keep:01}ランド	Weapon Shop Grand	19
+03_03.DAT_0141F4	render	0002B9		雑貨屋・ピコフリル	General Store Picofrill	18
+03_03.DAT_01420A	render	0002CE		他の場所へ行く	Go somewhere else	14
+03_03.DAT_01421C	render	000365		{leading:05}酒場{pair}『{indent}{keep:01}レッド{keep:02}シャー{keep:01}ク』{dedent}	Tavern 'Red Shark'	40
+03_03.DAT_014248	render	000375		ホテル・{keep:01}ローズ{keep:01}ロッサ	Hotel Rosa Rossa	26
+03_03.DAT_014266	render	00038A		ビビの噴水広場	Vivi's Fountain Plaza	14
+03_03.DAT_014278	render	00039F		詩人館・ポエト{keep:01}リー{keep:01}ハート	Poets' Hall Poetry Heart	30
+03_03.DAT_01429A	render	0003B4		絵描きどころ・{keep:01}ポッポ	Art Studio Poppo	23
+03_03.DAT_0142B5	render	0003C4		ＤＫＦＣ・ソウルラ{keep:01}バーズ	DKFC Soul Lovers	27
+03_03.DAT_0142D4	render	0003D9		武器屋・グ{keep:01}ランド	Weapon Shop Grand	19
+03_03.DAT_0142EB	render	0003EE		雑貨屋・ピコフリル	General Store Picofrill	18
+03_03.DAT_014301	render	000403		他の場所へ行く	Go somewhere else	14
+03_03.DAT_014313	render	000570		{leading:05}酒場{pair}『{indent}ブ{keep:01}ルー・グラ{keep:01}ス』{dedent}	Tavern 'Blue Grass'	37
+03_03.DAT_01433C	render	000580		宿屋・猫目亭	Cat's Eye Inn	12
+03_03.DAT_01434C	render	000590		武器屋・グ{keep:01}レートボス	Weapon Shop Great Boss	23
+03_03.DAT_014367	render	0005A5		防具屋・アイ{keep:01}アン{keep:01}ピース	Armor Shop Iron Piece	28
+03_03.DAT_014387	render	0005BA		アイテム屋・デイブの店	Item Shop Dave's Place	22
+03_03.DAT_0143A1	render	0005CF		マ{keep:01}ジック{keep:02}ショップ・キカ	Magic Shop Kika	28
+03_03.DAT_0143C1	render	0005E4		カジノ・ド{keep:01}リーム{keep:02}フォール	Casino Dreamfall	30
+03_03.DAT_0143E3	render	0005F9		アルル方面住宅街	Arles Residential District	16
+03_03.DAT_0143F7	render	000609		他の場所へ行く	Go somewhere else	14
+03_03.DAT_014409	render	000776		{leading:05}海鮮問屋・{keep:01}シーラ{keep:02}グーン	Sea Lagoon Seafood Wholesalers	31
+03_03.DAT_01442C	render	00078B		クライパスの浜辺	Cripath Beach	16
+03_03.DAT_014440	render	0007A0		ザクリ{keep:01}ガンの崖	Zakrigan Cliffs	17
+03_03.DAT_014455	render	0007B5		他の場所へ行く	Go somewhere else	14
 03_03.DAT_014467	render	000A86		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}や{keep:01}あ、{speed:04}{tick}{speed:7F}い{keep:01}らっ{keep:01}しゃ{keep:01}い。{speed:05}{tick}{speed:7F}ここ{keep:01}は、{speed:02}{tick}{speed:7F}絵描き{nl}どころだ{keep:01}よ。{speed:05}{tick}{speed:7F}絵を描いてほしいな{keep:01}ら、{speed:02}{tick}{speed:7F}１枚{nl}２０{keep:01}ゴールドだけ{keep:01}ど、{speed:04}{tick}{speed:7F}{keep:01}寄っていくか{keep:02}い？」{dedent}{wait}		228
-03_03.DAT_01454F	render	000AC8		{leading:05}描いてもらう		15
-03_03.DAT_014562	render	000AD8		絵を見にきた		12
-03_03.DAT_014572	render	000AE8		絵を処分する		12
-03_03.DAT_014582	render	000AF8		説明を聞く		10
-03_03.DAT_014590	render	000B0D		他の場所に行く		14
+03_03.DAT_01454F	render	000AC8		{leading:05}描いてもらう	Have a picture painted	15
+03_03.DAT_014562	render	000AD8		絵を見にきた	I came to see pictures	12
+03_03.DAT_014572	render	000AE8		絵を処分する	Get rid of a picture	12
+03_03.DAT_014582	render	000AF8		説明を聞く	Hear about the job	10
+03_03.DAT_014590	render	000B0D		他の場所に行く	Go somewhere else	14
 03_03.DAT_0145A2	render	000B44		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}そうか{keep:01}い。{speed:05}{tick}{speed:7F}それは残念だ{keep:01}な。{speed:05}{tick}{speed:7F}ま{keep:01}あ、{speed:04}{tick}{speed:7F}{nl}気が向いたらまたおい{keep:01}で」{dedent}{wait}		127
 03_03.DAT_014625	render	000C28		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}{nl}まず{keep:01}どんな背景がいいのか{nl}{keep:01}選んでもらおうか{keep:01}な。{page}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で{nl}好きな背景を{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{nl}決{keep:01}まったら{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ。{page}{keep:01}おっ{keep:01}と、{speed:04}{tick}{speed:7F}私が{keep:01}じゃまだ{keep:01}ね」{dedent}{wait}		288
 03_03.DAT_014749	render	000C41		背景，{keep:01}ポーズ選択{wait}		21
@@ -53,7 +53,7 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_014902	render	000C84		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}よ{keep:01}し、{speed:04}{tick}{speed:7F}完成{keep:01}だ。{speed:04}{tick}{speed:7F}{nl}{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}連れのお方を描こう{keep:01}か。{speed:05}{tick}{speed:7F}{nl}{keep:01}ポーズを決めてくれたま{keep:01}え。{page}十字{keep:01}キーの右と左で{nl}好きな{keep:01}ポーズを{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{nl}決{keep:01}まったら{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ」{dedent}{wait}		273
 03_03.DAT_014A17	render	000C9D		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{keep:02}{indent}ん、{speed:05}{tick}{speed:7F}とてもいい{keep:01}ポーズだ{keep:01}ね。{page}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}そのまま{nl}{keep:01}じっとしていてくれ{keep:01}よ。{page}動く{keep:01}と、{speed:04}{tick}{speed:7F}変に{keep:01}なってしまうから{keep:01}ね。{page}……{speed:04}{tick}{speed:7F}……{speed:02}{tick}{speed:7F}……{speed:03}{tick}{speed:7F}……{speed:05}{tick}{speed:7F}……{speed:02}{tick}{speed:7F}……{speed:04}{tick}{speed:7F}……{keep:01}…」{dedent}{wait}		278
 03_03.DAT_014B31	render	000CAE		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}よ{keep:01}し、{speed:04}{tick}{speed:7F}完成{keep:01}だ。我なが{keep:01}ら、{speed:02}{tick}{speed:7F}{nl}実にいい出来だ{keep:01}よ。{speed:05}{tick}{speed:7F}それ{keep:01}じゃ{keep:01}あ、{speed:02}{tick}{speed:7F}{nl}２０{keep:01}ゴールドいただく{keep:01}よ」{dedent}{wait}		171
-03_03.DAT_014BE0	render	000CD6		{color:06}{pair}「{indent}２０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った		43
+03_03.DAT_014BE0	render	000CD6		{color:06}{pair}「{indent}２０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った	Paid [c6]"20 gold"[/c].	43
 03_03.DAT_014C15	render	000E1A		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}何でお前と俺{keep:01}が、{speed:04}{tick}{speed:7F}{keep:01}ツー{keep:02}ショットで似顔絵{nl}{keep:01}なんか描いてもらわなあ{keep:01}かん{keep:02}ねん、{speed:04}{tick}{speed:7F}この{nl}ボ{keep:02}ケッ！　{pause}…ま{keep:01}あ、{speed:04}{tick}{speed:7F}描いてもた{keep:01}もんは{nl}{keep:01}しゃ～ないけど{keep:01}よ。{pause}		213
 03_03.DAT_014CEE	render	000E3E		…{keep:02}おっ、{speed:03}{tick}{speed:7F}それなりに{nl}よう描け{keep:01}とん{keep:02}のぅ。{speed:05}{tick}{speed:7F}{keep:01}しゃ～ない{keep:02}の！」{dedent}{wait}		89
 03_03.DAT_014D4B	render	000F78		{keep:01}ボーボ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}いや{keep:01}あ、{speed:04}{tick}{speed:7F}すごい{keep:01}ね、{speed:02}{tick}{speed:7F}{nl}{given:00}{keep:01}君。{speed:05}{tick}{speed:7F}私{keep:01}は、{speed:04}{tick}{speed:7F}初めて似顔絵{nl}なるものを描いても{keep:01}らってし{keep:01}まった{keep:01}よ。{page}凄い{keep:01}もん{keep:01}だ、{speed:04}{tick}{speed:7F}{keep:01}そっくり{keep:01}じゃない{keep:01}か。{speed:05}{tick}{speed:7F}これは{nl}すごい{keep:01}よ、{speed:02}{tick}{speed:7F}{keep:02}うん。{speed:05}{tick}{speed:7F}すごい{keep:01}よ、{speed:04}{tick}{speed:7F}{keep:02}うん、{speed:02}{tick}{speed:7F}{keep:02}うん。{speed:05}{tick}{speed:7F}{nl}私たち２人だけの記念だ{keep:01}ね、{speed:04}{tick}{speed:7F}{keep:02}うん」{dedent}{wait}		381
@@ -75,39 +75,39 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_015E0E	render	001CA3		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}決{keep:01}まったら{color:04}○{color:7F}ボ{keep:01}タンを押してくれ{keep:01}よ」{dedent}{wait}		82
 03_03.DAT_015E64	render	0022E8		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}なるほ{keep:01}ど、{speed:04}{tick}{speed:7F}それ{keep:01}じゃあ{keep:01}持ってくるから{nl}{keep:01}待っていたま{keep:01}え。{speed:05}{tick}{speed:7F}………{speed:04}{tick}{speed:7F}…………{speed:04}{tick}{speed:7F}………{nl}………{speed:05}{tick}{speed:7F}………{speed:03}{tick}{speed:7F}……さ{keep:01}あ、{speed:04}{tick}{speed:7F}これだ{keep:01}ね」{dedent}{wait}		216
 03_03.DAT_015F40	render	002413		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:03}うーん、{speed:04}{tick}{speed:7F}我ながら傑作だと思う{keep:01}よ。{pause}この{nl}絵を{keep:01}売ってしまう{keep:01}と、{speed:02}{tick}{speed:7F}もう２度と見れなく{nl}{keep:01}なってしまう{keep:01}よ。{speed:05}{tick}{speed:7F}それで{keep:01}も、{speed:03}{tick}{speed:7F}本当に売るの{nl}か{keep:02}い？」{dedent}		215
-03_03.DAT_01601B	render	00247D		売る		4
+03_03.DAT_01601B	render	00247D		売る	Sell	4
 03_03.DAT_016023	render	00248D		他の絵にする		12
 03_03.DAT_016033	render	00249D		{keep:01}やっぱ{keep:01}り、どれも売らない		30
 03_03.DAT_016055	render	0024FB		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}わ{keep:01}かっ{keep:01}た。{speed:05}{tick}{speed:7F}それで{keep:01}は、{speed:02}{tick}{speed:7F}もう１度リストを{nl}見せるか{keep:01}ら、{speed:03}{tick}{speed:7F}選びなおしてく{keep:01}れ」{dedent}{wait}		140
 03_03.DAT_0160E5	render	002522		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}わ{keep:01}かっ{keep:01}た、{speed:04}{tick}{speed:7F}で{keep:01}は、{speed:03}{tick}{speed:7F}この絵に決定{keep:01}だ。{speed:05}{tick}{speed:7F}彼女{nl}も喜ぶ{keep:01}よ。{speed:05}{tick}{speed:7F}今度彼女がきた{keep:01}ら、{speed:02}{tick}{speed:7F}快く売る{nl}ことにしよ{keep:01}う。{pause}取り分はき{keep:01}ちんと{keep:01}取って{nl}おくか{keep:01}ら、{speed:03}{tick}{speed:7F}悪いけれど{speed:02}{tick}{speed:7F}今度暇なときにでも{nl}取りにきておく{keep:01}れ」{dedent}{wait}		296
 03_03.DAT_016211	render	00258E		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}で、{speed:04}{tick}{speed:7F}今日は何の用だ{keep:01}い」{dedent}{wait}		69
-03_03.DAT_01625A	render	0025D0		{leading:05}描いてもらう		15
-03_03.DAT_01626D	render	0025E0		絵を見にきた		12
-03_03.DAT_01627D	render	0025F0		絵を処分する		12
-03_03.DAT_01628D	render	002600		説明を聞く		10
-03_03.DAT_01629B	render	002615		他の場所に行く		14
+03_03.DAT_01625A	render	0025D0		{leading:05}描いてもらう	Have a picture painted	15
+03_03.DAT_01626D	render	0025E0		絵を見にきた	I came to see pictures	12
+03_03.DAT_01627D	render	0025F0		絵を処分する	Get rid of a picture	12
+03_03.DAT_01628D	render	002600		説明を聞く	Hear about the job	10
+03_03.DAT_01629B	render	002615		他の場所に行く	Go somewhere else	14
 03_03.DAT_0162AD	render	0027A0		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}いや{keep:01}あ、{speed:03}{tick}{speed:7F}この前の絵{keep:01}ね、{speed:04}{tick}{speed:7F}売れた{keep:01}よ。{speed:05}{tick}{speed:7F}{nl}凄{keep:01}かったね{keep:01}え、{speed:03}{tick}{speed:7F}５００{keep:01}ゴールドで売れた{nl}からね{keep:01}え。{pause}私の絵が素晴らし{keep:01}かったという{nl}{keep:01}か、{speed:03}{tick}{speed:7F}モデルがよ{keep:01}かっ{keep:01}たっていう{keep:01}か。{speed:05}{tick}{speed:7F}ま{keep:01}あ、{speed:03}{tick}{speed:7F}{nl}モデルがよ{keep:01}かっ{keep:01}たんだろう{keep:01}ね。{pause}他の絵も{nl}すすめたの{keep:01}に、{speed:04}{tick}{speed:7F}君の絵以外{speed:02}{tick}{speed:7F}見向きもして{nl}くれな{keep:01}かったから{keep:01}ね。{pause}それで{keep:01}は、{speed:04}{tick}{speed:7F}半分の{nl}２５０{keep:01}ゴールドが君の取り分だ{keep:01}ね。{speed:05}{tick}{speed:7F}は{keep:01}い、{speed:04}{tick}{speed:7F}{nl}どう{keep:01}ぞ」{dedent}{wait}		521
 03_03.DAT_0164BA	render	0027C8		{color:06}{pair}「{indent}２５０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった		47
 03_03.DAT_0164F3	render	0027FA		僕{keep:01}は、{speed:04}{tick}{speed:7F}２５０{keep:01}ゴールドを受け{keep:01}取っ{keep:01}た。{speed:05}{tick}{speed:7F}{nl}それにして{keep:01}も、{speed:03}{tick}{speed:7F}僕の絵が本当に売れた{keep:01}なん{nl}{keep:01}て、{speed:04}{tick}{speed:7F}{keep:01}なんだか信じられな{keep:01}い。{page}{keep:01}いった{keep:01}い、{speed:02}{tick}{speed:7F}{keep:01}どんな人が{keep:01}買って{keep:01}いったの{nl}だろう{keep:01}か。{wait}		237
 03_03.DAT_0165E4	render	0028C0		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ありがと{keep:01}う。{speed:03}{tick}{speed:7F}自分でも気に{keep:01}入った絵が{nl}描けた{keep:01}よ。{speed:05}{tick}{speed:7F}モデルもよ{keep:01}かったし{keep:01}ね。{pause}{keep:01}で、{speed:04}{tick}{speed:7F}{nl}うちのシステム{keep:01}なんだけれ{keep:01}ど、{speed:04}{tick}{speed:7F}この絵は{nl}お店に飾らせてもらう{keep:01}よ。{pause}見たいとき{keep:01}は、{speed:04}{tick}{speed:7F}{nl}いつでも見にきてくれてかまわないか{keep:01}ら。{speed:05}{tick}{speed:7F}{nl}気が向いた{keep:01}ら、{speed:03}{tick}{speed:7F}{keep:01}寄ってくれたま{keep:01}え。{speed:05}{tick}{speed:7F}{nl}それで{keep:01}は、{speed:02}{tick}{speed:7F}お元気{keep:01}で」{dedent}{wait}		403
 03_03.DAT_01677B	render	002E1B		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}まず{speed:02}{tick}{speed:7F}{keep:01}どんな背景がいいのか{speed:03}{tick}{speed:7F}{nl}{keep:01}選んでもらおうか{keep:01}な。{pause}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で{speed:03}{tick}{speed:7F}好きな背景を{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}決{keep:01}まったら{speed:02}{tick}{speed:7F}{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ。{speed:05}{tick}{speed:7F}{keep:01}おっ{keep:01}と、{speed:03}{tick}{speed:7F}私が{keep:01}じゃまだ{keep:01}ね」{dedent}{wait}		320
 03_03.DAT_0168BF	render	002EC1		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}よ{keep:01}し、{speed:04}{tick}{speed:7F}この背景でいい{keep:01}ね。{speed:05}{tick}{speed:7F}{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}今度は{nl}君が{speed:03}{tick}{speed:7F}{keep:01}ポーズを決めてくれたま{keep:01}え。{page}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で好きな{keep:01}ポーズを{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{color:06}方向{keep:01}キー{color:7F}の{color:06}右{color:7F}と{color:06}左{color:7F}で好きな場所まで移動し{keep:01}て、{speed:04}{tick}{speed:7F}決{keep:01}まったら{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ」{dedent}{wait}		354
-03_03.DAT_016A25	render	002F69		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}この構図でいいのか{keep:02}い？」{dedent}		58
+03_03.DAT_016A25	render	002F69		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}この構図でいいのか{keep:02}い？」{dedent}	Is this composition all right?	58
 03_03.DAT_016A63	render	002FA9		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{keep:02}{indent}ん、{speed:04}{tick}{speed:7F}とてもいい構図だ{keep:01}ね。{speed:05}{tick}{speed:7F}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}{nl}そのまま{speed:02}{tick}{speed:7F}{keep:01}じっとしていてくれ{keep:01}よ。{speed:05}{tick}{speed:7F}動く{keep:01}と、{speed:04}{tick}{speed:7F}{nl}変に{keep:01}なってしまうから{keep:01}ね。{pause}……{speed:06}{tick}{speed:7F}……{speed:06}{tick}{speed:7F}……{speed:06}{tick}{speed:7F}{nl}……{speed:05}{tick}{speed:7F}……{speed:05}{tick}{speed:7F}……{speed:04}{tick}{speed:7F}………{speed:04}{tick}{speed:7F}……よ{keep:01}し、{speed:04}{tick}{speed:7F}{nl}完成{keep:01}だ。{speed:05}{tick}{speed:7F}我なが{keep:01}ら、{speed:04}{tick}{speed:7F}実にいい出来だ{keep:01}よ。{page}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}２０{keep:01}ゴールドいただく{keep:01}よ」{dedent}{wait}		442
-03_03.DAT_016C21	render	002FD1		{color:06}{pair}「{indent}２０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った		43
-03_03.DAT_016C56	render	0030DE		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}うん、{speed:04}{tick}{speed:7F}なかなかの構図{keep:01}だ。{speed:04}{tick}{speed:7F}{nl}{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}連れのお方はどうす{keep:01}る。{speed:05}{tick}{speed:7F}{nl}{keep:01}ポーズを決めてくれたま{keep:01}え。{page}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で{nl}好きな{keep:01}ポーズを{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{page}{color:06}方向{keep:01}キー{color:7F}の{color:06}右{color:7F}と{color:06}左{color:7F}で{nl}好きな場所まで移動し{keep:01}て、{speed:04}{tick}{speed:7F}{nl}決{keep:01}まったら{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ。{speed:04}{tick}{speed:7F}{page}{color:03}Ｒ１{color:7F}で２人の位置が{nl}前後に入れ替わる{keep:01}よ」{dedent}{wait}		438
+03_03.DAT_016C21	render	002FD1		{color:06}{pair}「{indent}２０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った	Paid [c6]"20 gold"[/c].	43
+03_03.DAT_016C56	render	0030DE		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}うん、{speed:04}{tick}{speed:7F}なかなかの構図{keep:01}だ。{speed:04}{tick}{speed:7F}{nl}{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}連れのお方はどうす{keep:01}る。{speed:05}{tick}{speed:7F}{nl}{keep:01}ポーズを決めてくれたま{keep:01}え。{page}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で{nl}好きな{keep:01}ポーズを{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{page}{color:06}方向{keep:01}キー{color:7F}の{color:06}右{color:7F}と{color:06}左{color:7F}で{nl}好きな場所まで移動し{keep:01}て、{speed:04}{tick}{speed:7F}{nl}決{keep:01}まったら{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ。{speed:04}{tick}{speed:7F}{page}{color:03}Ｒ１{color:7F}で２人の位置が{nl}前後に入れ替わる{keep:01}よ」{dedent}{wait}	Yes, that's quite a composition. Now, what about your companion? Please strike a pose.[page]Use [c6]down[/c] and [c6]up[/c] on the [c6]directional buttons[/c] to choose a pose you like,[page]use [c6]right[/c] and [c6]left[/c] on the [c6]directional buttons[/c] to move wherever you like, and press the [c4]○[/c] button when you've decided.[page][c3]R1[/c] swaps which of you two stands in front.	438
 03_03.DAT_016E10	render	003126		この構図でいいのか{keep:01}い？		25
-03_03.DAT_016E2D	render	003166		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{keep:02}{indent}ん、{speed:04}{tick}{speed:7F}とてもいい構図だ{keep:01}ね。{page}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}そのまま{speed:02}{tick}{speed:7F}{nl}{keep:01}じっとしていてくれ{keep:01}よ。{page}動く{keep:01}と、{speed:04}{tick}{speed:7F}変に{keep:01}なってしまうから{keep:01}ね。{page}……{speed:06}{tick}{speed:7F}……{speed:06}{tick}{speed:7F}……{speed:06}{tick}{speed:7F}……{speed:05}{tick}{speed:7F}……{speed:05}{tick}{speed:7F}……{speed:04}{tick}{speed:7F}………{page}よ{keep:01}し、{speed:04}{tick}{speed:7F}完成{keep:01}だ。{page}我なが{keep:01}ら、{speed:04}{tick}{speed:7F}実にいい出来だ{keep:01}よ。{page}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}{nl}２０{keep:01}ゴールドいただく{keep:01}よ。{wait}		408
-03_03.DAT_016FC9	render	00318E		{color:06}{pair}「{indent}２０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った		43
-03_03.DAT_016FFE	render	00337B		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}なん{keep:01}だ、{speed:04}{tick}{speed:7F}やめるのか{keep:01}い。{speed:04}{tick}{speed:7F}{nl}ま{keep:01}あ、{speed:04}{tick}{speed:7F}{keep:01}しょうがない{keep:01}ね。{page}他に何かあるか{keep:02}い？」{dedent}{wait}		146
-03_03.DAT_017094	render	00339B		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で{speed:03}{tick}{speed:7F}{nl}好きな背景を{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{nl}決{keep:01}まったら{speed:02}{tick}{speed:7F}{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ」{dedent}{wait}		173
-03_03.DAT_017145	render	0033C2		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で{nl}好きな{keep:01}ポーズを{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{page}{color:06}方向{keep:01}キー{color:7F}の{color:06}右{color:7F}と{color:06}左{color:7F}で{nl}好きな場所まで移動し{keep:01}て、{speed:04}{tick}{speed:7F}{nl}決{keep:01}まったら{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ」{dedent}{wait}		240
-03_03.DAT_017239	render	0034CE		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}いや{keep:01}あ、{speed:04}{tick}{speed:7F}それにしてもキミ{keep:01}は、{speed:04}{tick}{speed:7F}{nl}何度もうちを利用してくれてるよ{keep:01}ね。{page}私は{keep:01}ね、{speed:04}{tick}{speed:7F}そういうお客{keep:01}さんには{speed:03}{tick}{speed:7F}{nl}愛情を込めて{speed:02}{tick}{speed:7F}ささやかな贈り物を{nl}することにしてい{keep:01}るんだ{keep:01}よ。{page}そうだ{keep:01}な、{speed:04}{tick}{speed:7F}君にはこれをあげよう{nl}か{keep:01}な。{speed:05}{tick}{speed:7F}{pair}『{indent}雪のウサ{keep:01}ギ』{dedent}とい{keep:01}う、{speed:04}{tick}{speed:7F}{nl}ガラス細工の美しい小物だ{keep:01}よ。{page}思い出の品として{speed:02}{tick}{speed:7F}も{keep:01}らっておく{keep:01}れ」{dedent}{wait}		433
-03_03.DAT_0173EE	render	003511		{color:06}{pair}「{keep:01}{indent}{string}」{dedent}{color:7F}をも{keep:01}らった		34
+03_03.DAT_016E2D	render	003166		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{keep:02}{indent}ん、{speed:04}{tick}{speed:7F}とてもいい構図だ{keep:01}ね。{page}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}そのまま{speed:02}{tick}{speed:7F}{nl}{keep:01}じっとしていてくれ{keep:01}よ。{page}動く{keep:01}と、{speed:04}{tick}{speed:7F}変に{keep:01}なってしまうから{keep:01}ね。{page}……{speed:06}{tick}{speed:7F}……{speed:06}{tick}{speed:7F}……{speed:06}{tick}{speed:7F}……{speed:05}{tick}{speed:7F}……{speed:05}{tick}{speed:7F}……{speed:04}{tick}{speed:7F}………{page}よ{keep:01}し、{speed:04}{tick}{speed:7F}完成{keep:01}だ。{page}我なが{keep:01}ら、{speed:04}{tick}{speed:7F}実にいい出来だ{keep:01}よ。{page}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}{nl}２０{keep:01}ゴールドいただく{keep:01}よ。{wait}	Mm, a very fine composition.[page]Now then, please hold still just like that.[page]If you move, it'll come out all wrong, you see.[page]........................[page]There, it's finished.[page]If I do say so myself, it's a truly fine piece.[page]Well then, that'll be 20 gold, my friend.	408
+03_03.DAT_016FC9	render	00318E		{color:06}{pair}「{indent}２０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った	Paid [c6]"20 gold"[/c].	43
+03_03.DAT_016FFE	render	00337B		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}なん{keep:01}だ、{speed:04}{tick}{speed:7F}やめるのか{keep:01}い。{speed:04}{tick}{speed:7F}{nl}ま{keep:01}あ、{speed:04}{tick}{speed:7F}{keep:01}しょうがない{keep:01}ね。{page}他に何かあるか{keep:02}い？」{dedent}{wait}	What, changed your mind? Well, it can't be helped, my friend.[page]Is there anything else?	146
+03_03.DAT_017094	render	00339B		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で{speed:03}{tick}{speed:7F}{nl}好きな背景を{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{nl}決{keep:01}まったら{speed:02}{tick}{speed:7F}{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ」{dedent}{wait}	Directional buttons[/c] [c6]down[/c] and [c6]up[/c] choose the background you like. Press the [c4]○[/c] button when you've decided.	173
+03_03.DAT_017145	render	0033C2		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{color:06}方向{keep:01}キー{color:7F}の{color:06}下{color:7F}と{color:06}上{color:7F}で{nl}好きな{keep:01}ポーズを{keep:01}選ん{keep:01}で、{speed:04}{tick}{speed:7F}{page}{color:06}方向{keep:01}キー{color:7F}の{color:06}右{color:7F}と{color:06}左{color:7F}で{nl}好きな場所まで移動し{keep:01}て、{speed:04}{tick}{speed:7F}{nl}決{keep:01}まったら{color:04}○{color:7F}ボ{keep:01}タンを押してく{keep:01}れ」{dedent}{wait}	Directional buttons[/c] [c6]down[/c] and [c6]up[/c] choose the pose you like.[page][c6]Directional buttons[/c] [c6]right[/c] and [c6]left[/c] move you wherever you like. Press the [c4]○[/c] button when you've decided.	240
+03_03.DAT_017239	render	0034CE		ガス{keep:01}トン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}いや{keep:01}あ、{speed:04}{tick}{speed:7F}それにしてもキミ{keep:01}は、{speed:04}{tick}{speed:7F}{nl}何度もうちを利用してくれてるよ{keep:01}ね。{page}私は{keep:01}ね、{speed:04}{tick}{speed:7F}そういうお客{keep:01}さんには{speed:03}{tick}{speed:7F}{nl}愛情を込めて{speed:02}{tick}{speed:7F}ささやかな贈り物を{nl}することにしてい{keep:01}るんだ{keep:01}よ。{page}そうだ{keep:01}な、{speed:04}{tick}{speed:7F}君にはこれをあげよう{nl}か{keep:01}な。{speed:05}{tick}{speed:7F}{pair}『{indent}雪のウサ{keep:01}ギ』{dedent}とい{keep:01}う、{speed:04}{tick}{speed:7F}{nl}ガラス細工の美しい小物だ{keep:01}よ。{page}思い出の品として{speed:02}{tick}{speed:7F}も{keep:01}らっておく{keep:01}れ」{dedent}{wait}	Well, well, my friend, you've certainly come to me a good many times.[page]I like to give customers like that a small present, with love.[page]Let's see, for you, how about this? It's a beautiful little glass ornament called the 'Snow Rabbit'.[page]Please take it as a keepsake.	433
+03_03.DAT_0173EE	render	003511		{color:06}{pair}「{keep:01}{indent}{string}」{dedent}{color:7F}をも{keep:01}らった	Received [c6]"[str]"[/c].	34
 03_03.DAT_01741A	render	003591		あ{keep:01}れ？　{speed:04}{tick}{speed:7F}今日は休みか…{speed:05}{tick}{speed:7F}{nl}いつまでもここにいても仕方がな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}他のところにいこ{keep:01}う。{wait}		115
 03_03.DAT_017491	render	00365E		ここ{keep:01}は、{speed:04}{tick}{speed:7F}酒場{pair}『{indent}{keep:01}レッド{keep:02}シャー{keep:01}ク』{dedent}{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}どうす{keep:01}る？{wait}		88
 03_03.DAT_0174ED	render	0036A5		{keep:01}ティナと話す		15
-03_03.DAT_017500	render	0036B5		アルバイトをする		16
+03_03.DAT_017500	render	0036B5		アルバイトをする	Work part-time	16
 03_03.DAT_017514	render	0036C5		他へ行く		8
 03_03.DAT_017520	render	00370E		{keep:01}ティナと話す		15
 03_03.DAT_017533	render	00371E		他へ行く		8
@@ -139,35 +139,35 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_017EF4	render	004186		で{keep:01}も、{speed:02}{tick}{speed:7F}ま{keep:01}あ、{speed:03}{tick}{speed:7F}仕方ないわ{keep:01}ね。{speed:05}{tick}{speed:7F}{nl}そう{keep:01}いった常識知らずに{speed:02}{tick}{speed:7F}紳士のたしなみ{nl}を教えてあげるのも私の役目かし{keep:01}ら。{page}いいで{keep:01}しょ{keep:01}う。{speed:05}{tick}{speed:7F}付き{keep:01}合ってあげま{keep:01}す。{speed:04}{tick}{speed:7F}{nl}{keep:01}さ、{speed:04}{tick}{speed:7F}ついて{keep:01}らっ{keep:01}しゃ{keep:01}い」{dedent}{wait}		259
 03_03.DAT_017FFB	render	00427D		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}アルバイトをした{keep:01}いんです{keep:01}の？　{speed:05}{tick}{speed:7F}…見る{nl}から{keep:01}に、{speed:03}{tick}{speed:7F}学のなさそうな顔をしてるわね{nl}{keep:01}え。{speed:05}{tick}{speed:7F}あな{keep:01}た、{speed:03}{tick}{speed:7F}ドラ{keep:01}ゴンナイツの研修生{keep:01}ね。{page}…ま{keep:01}あ、{speed:02}{tick}{speed:7F}この時期まで{keep:01}残ってい{keep:01}るってこと{nl}{keep:01}は、{speed:04}{tick}{speed:7F}そこそこ見込みがあるのかし{keep:01}ら。{speed:05}{tick}{speed:7F}いい{nl}で{keep:01}しょ{keep:01}う。{speed:04}{tick}{speed:7F}{keep:01}じゃあ{keep:01}ウェイ{keep:01}ターのアルバイトを{nl}してみなさ{keep:01}い。{pause}やり方を説明する必要が{nl}あるかし{keep:02}ら？」{dedent}		442
 03_03.DAT_0181B9	render	0042E7		説明してください		16
-03_03.DAT_0181CD	render	0042F7		別にいいです		12
+03_03.DAT_0181CD	render	0042F7		別にいいです	No, thanks	12
 03_03.DAT_0181DD	render	00432F		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}じゃ{keep:01}あ、{speed:02}{tick}{speed:7F}説明してあげる{keep:01}わ。{speed:05}{tick}{speed:7F}いろいろな{nl}{keep:01}テーブルから{speed:02}{tick}{speed:7F}料理や飲み物の注文が{nl}入るか{keep:01}ら、{pause}それを{keep:02}ちゃんと聞い{keep:01}て、{speed:04}{tick}{speed:7F}厨房{nl}から仕上がる料理を正しく{keep:01}テーブルへ{nl}運ぶの{keep:01}よ。{pause}間違えないよう{keep:01}に、{speed:03}{tick}{speed:7F}正しく{nl}{keep:01}運んで{keep:01}ちょうだ{keep:01}い。{speed:04}{tick}{speed:7F}もうわ{keep:01}かったわ{keep:02}ね？」{dedent}		346
 03_03.DAT_01833B	render	004399		もう１度お願いします		20
-03_03.DAT_018353	render	0043A9		もう大丈夫です		14
+03_03.DAT_018353	render	0043A9		もう大丈夫です	No, I've got it now	14
 03_03.DAT_018365	render	00440C		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}それで{keep:01}は、{speed:02}{tick}{speed:7F}{keep:01}さっそくお願いする{keep:01}わ。{speed:05}{tick}{speed:7F}私は{nl}自分の仕事があるの{keep:01}で、{speed:02}{tick}{speed:7F}これで失礼する{nl}けれど{speed:04}{tick}{speed:7F}		153
 03_03.DAT_018402	render	004430		さぼ{keep:01}るん{keep:01}じゃないわ{keep:01}よ」{dedent}{wait}		35
 03_03.DAT_018429	render	00455C		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}さ、{speed:04}{tick}{speed:7F}今日のアルバイト料を預{keep:01}かってきた{nl}わ{keep:01}よ。{speed:05}{tick}{speed:7F}{keep:01}えー{keep:01}と、{speed:02}{tick}{speed:7F}注文を正しく取れたの{keep:01}が、{speed:03}{tick}{speed:7F}{nl}{decimal:22}{keep:01}回、{speed:03}{tick}{speed:7F}		173
 03_03.DAT_0184DA	render	00457B		間違えたのが{decimal:22}{keep:01}回、{speed:03}{tick}{speed:7F}合計で…{page}		40
 03_03.DAT_018506	render	004603		{font:FF}１００{font:7F}{keep:01}ゴールド{keep:01}ね。{speed:05}{tick}{speed:7F}{keep:01}ま、{speed:04}{tick}{speed:7F}{keep:01}こんなものかし{keep:01}ら」{dedent}{wait}		81
-03_03.DAT_01855B	render	004672		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった		44
+03_03.DAT_01855B	render	004672		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった	Received [c6]"[dec22] gold"[/c].	44
 03_03.DAT_018591	render	00469D		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}ありがと{keep:01}う」{dedent}{wait}		46
-03_03.DAT_0185C3	render	0046D4		僕{keep:01}は、{speed:04}{tick}{speed:7F}{decimal:22}{keep:01}ゴールドを受け取{keep:01}り、{speed:03}{tick}{speed:7F}{nl}礼を{keep:01}言っ{keep:01}た。{wait}		76
+03_03.DAT_0185C3	render	0046D4		僕{keep:01}は、{speed:04}{tick}{speed:7F}{decimal:22}{keep:01}ゴールドを受け取{keep:01}り、{speed:03}{tick}{speed:7F}{nl}礼を{keep:01}言っ{keep:01}た。{wait}	I took the [dec22] gold and thanked her.	76
 03_03.DAT_018613	render	00474F		{decimal:22}{keep:01}ゴールド{keep:01}ね。{speed:05}{tick}{speed:7F}{keep:01}ま、{speed:04}{tick}{speed:7F}{keep:01}こんなものかし{keep:01}ら」{dedent}{wait}		72
-03_03.DAT_01865F	render	0047C6		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった		44
+03_03.DAT_01865F	render	0047C6		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった	Received [c6]"[dec22] gold"[/c].	44
 03_03.DAT_018695	render	0047F1		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}ありがと{keep:01}う」{dedent}{wait}		46
-03_03.DAT_0186C7	render	004828		僕{keep:01}は、{speed:04}{tick}{speed:7F}{decimal:22}{keep:01}ゴールドを受け取{keep:01}り、{speed:03}{tick}{speed:7F}{nl}礼を{keep:01}言っ{keep:01}た。{wait}		76
+03_03.DAT_0186C7	render	004828		僕{keep:01}は、{speed:04}{tick}{speed:7F}{decimal:22}{keep:01}ゴールドを受け取{keep:01}り、{speed:03}{tick}{speed:7F}{nl}礼を{keep:01}言っ{keep:01}た。{wait}	I took the [dec22] gold and thanked her.	76
 03_03.DAT_018717	render	004890		{decimal:22}{keep:01}ゴールド{keep:01}ね。{speed:05}{tick}{speed:7F}{keep:01}ま、{speed:04}{tick}{speed:7F}これくらいの働きしか{nl}していないもの{keep:01}ね」{dedent}{wait}		91
-03_03.DAT_018776	render	004907		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった		44
+03_03.DAT_018776	render	004907		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった	Received [c6]"[dec22] gold"[/c].	44
 03_03.DAT_0187AC	render	004932		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}ありがと{keep:01}う」{dedent}{wait}		46
-03_03.DAT_0187DE	render	004969		僕{keep:01}は、{speed:04}{tick}{speed:7F}{decimal:22}{keep:01}ゴールドを受け取{keep:01}り、{speed:03}{tick}{speed:7F}{nl}礼を{keep:01}言っ{keep:01}た。{wait}		76
+03_03.DAT_0187DE	render	004969		僕{keep:01}は、{speed:04}{tick}{speed:7F}{decimal:22}{keep:01}ゴールドを受け取{keep:01}り、{speed:03}{tick}{speed:7F}{nl}礼を{keep:01}言っ{keep:01}た。{wait}	I took the [dec22] gold and thanked her.	76
 03_03.DAT_01882E	render	0049D3		あな{keep:01}た、{speed:04}{tick}{speed:7F}{keep:01}やっぱ{keep:01}り、{speed:02}{tick}{speed:7F}馬鹿{keep:01}ね。{speed:05}{tick}{speed:7F}どうしよう{nl}もない馬鹿です{keep:01}わ。{speed:05}{tick}{speed:7F}１つも注文通りに運べ{nl}てないの{keep:01}よ。{pause}{keep:01}そんな方{keep:01}に、{speed:03}{tick}{speed:7F}バイト料は払え{nl}ない{keep:01}わ。{speed:05}{tick}{speed:7F}私の目の前から消えなさ{keep:01}い」{dedent}{wait}		236
 03_03.DAT_01891E	render	004A44		あな{keep:01}た、{speed:02}{tick}{speed:7F}なかなかやる{keep:01}じゃない{keep:01}の。{speed:05}{tick}{speed:7F}さすが{speed:03}{tick}{speed:7F}{nl}私が見{keep:01}こんだだけのことはあるかし{keep:01}ら。{page}		117
 03_03.DAT_018997	render	004A86		すべ{keep:01}て、{speed:02}{tick}{speed:7F}正しく運ばれている{keep:01}わ。{speed:05}{tick}{speed:7F}全部で{nl}{decimal:22}{keep:01}ゴールド{keep:01}よ。{speed:05}{tick}{speed:7F}{keep:02}ちょっと色をつけて{nl}おいてあげたか{keep:01}ら、{speed:02}{tick}{speed:7F}感謝しなさい{keep:01}ね。{page}		162
 03_03.DAT_018A3D	render	004AAA		これから{keep:01}も、{speed:02}{tick}{speed:7F}頑張りなさ{keep:01}い」{dedent}{wait}		44
-03_03.DAT_018A6D	render	004AE1		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった		44
+03_03.DAT_018A6D	render	004AE1		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった	Received [c6]"[dec22] gold"[/c].	44
 03_03.DAT_018AA3	render	004C06		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}あ{keep:01}ら、{speed:04}{tick}{speed:7F}もう帰るのかし{keep:02}ら？」{dedent}		69
-03_03.DAT_018AEC	render	004C70		もう帰ろう		10
+03_03.DAT_018AEC	render	004C70		もう帰ろう	Let's go home	10
 03_03.DAT_018AFA	render	004C80		まだ一緒にいよう		16
-03_03.DAT_018B0E	render	004C90		また来週の日曜日も会えるか{keep:01}な？		33
+03_03.DAT_018B0E	render	004C90		また来週の日曜日も会えるか{keep:01}な？	Can I see you next Sunday too?	33
 03_03.DAT_018B33	render	004D2A		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}帰らないな{keep:01}ら、{speed:02}{tick}{speed:7F}わざわざ家の前にくること{nl}はないで{keep:02}しょ？　{speed:05}{tick}{speed:7F}{keep:01}まった{keep:01}く、{speed:02}{tick}{speed:7F}本当に何を{nl}考えているのかし{keep:01}ら。{speed:05}{tick}{speed:7F}{keep:01}さ、{speed:04}{tick}{speed:7F}行きま{keep:02}しょ」{dedent}{wait}		206
 03_03.DAT_018C05	render	004DA0		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}あ{keep:01}ら、{speed:02}{tick}{speed:7F}そ{keep:01}う。{speed:05}{tick}{speed:7F}お見送{keep:01}り、{speed:03}{tick}{speed:7F}ご苦労{keep:01}様。次の{nl}{keep:01}デートのときまで{keep:01}に、{speed:03}{tick}{speed:7F}少しは勉強しておき{nl}なさい{keep:01}ね。{pause}次もこうだ{keep:01}と、{speed:03}{tick}{speed:7F}もう{keep:01}会ってあげ{nl}ないわ{keep:01}よ。{speed:05}{tick}{speed:7F}いいこ{keep:01}と、{speed:04}{tick}{speed:7F}{keep:01}しっかりと{keep:01}ね」{dedent}{wait}		280
 03_03.DAT_018D21	render	004DF8		{spacing:00}{keep:01}ティナと別{keep:01}れ、{speed:04}{tick}{speed:7F}僕も{spacing:01}宿舎に帰ることにし{keep:01}た。{wait}		65
@@ -195,7 +195,7 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_0196B4	render	005502		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}あー、{speed:04}{tick}{speed:7F}おいし{keep:01}かったで{keep:01}す。{pause}{keep:01}サンド{keep:01}イッチ{nl}で{keep:01}も、{speed:04}{tick}{speed:7F}材料がいいと{keep:01}とってもおいしいです{nl}{keep:01}ね。{speed:05}{tick}{speed:7F}それ{keep:01}に、{speed:03}{tick}{speed:7F}{keep:01}コック{keep:01}さんの愛情がこ{keep:01}もって{nl}まし{keep:01}た。{pause}これ{keep:01}は、{speed:02}{tick}{speed:7F}予想以上のおいしさで{nl}し{keep:01}た。{speed:05}{tick}{speed:7F}うちの店も頑張らない{keep:01}と。{page}		320
 03_03.DAT_0197F8	render	005526		{given:00}{keep:02}さん、{speed:03}{tick}{speed:7F}高いの{keep:01}に、{speed:03}{tick}{speed:7F}{nl}ごちそう様でし{keep:01}た」{dedent}{wait}		68
 03_03.DAT_019840	render	005546		僕{keep:01}は、{speed:03}{tick}{speed:7F}食事代の１００{keep:01}ゴールドを払{keep:01}い、{speed:04}{tick}{speed:7F}{nl}{pair}『{indent}{keep:01}レッド{keep:02}シャー{keep:01}ク』{dedent}をあとにし{keep:01}た。{wait}		115
-03_03.DAT_0198B7	render	00557D		{color:06}{pair}「{indent}１００{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った		45
+03_03.DAT_0198B7	render	00557D		{color:06}{pair}「{indent}１００{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った	Paid [c6]"100 gold"[/c].	45
 03_03.DAT_0198EE	render	00568F		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}お、{speed:04}{tick}{speed:7F}そらええ考えやな{keep:01}えー{keep:01}と、{speed:04}{tick}{speed:7F}俺が{nl}食いたいのは…{speed:04}{tick}{speed:7F}肉と魚のフル・{keep:01}コース１５０{nl}{keep:01}ゴールド{keep:01}や。{speed:05}{tick}{speed:7F}お前のおごりで{keep:01}な。{pause}お前も{nl}俺と{keep:01}おんなじのでええや{keep:01}ろ。{speed:05}{tick}{speed:7F}しめ{keep:01}て、{speed:02}{tick}{speed:7F}{nl}３００{keep:01}ゴール{keep:01}ド、{speed:04}{tick}{speed:7F}安い{keep:01}な、{speed:04}{tick}{speed:7F}お{keep:01}い」{dedent}{wait}		316
 03_03.DAT_019A2E	render	0056D1		注文する		8
 03_03.DAT_019A3A	render	0056E1		{keep:01}やっぱりやめよう		19
@@ -204,7 +204,7 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_019C1E	render	005846		僕とチコ{keep:01}は、{speed:04}{tick}{speed:7F}肉と魚のフル・{keep:01}コースを食べる{nl}ことにし{keep:01}た。{speed:05}{tick}{speed:7F}まもなく料理が運ばれてき{keep:01}て、{speed:04}{tick}{speed:7F}{nl}チコは大喜びでそれを食べ{keep:01}た。{wait}		153
 03_03.DAT_019CBB	render	005877		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}あー、{speed:04}{tick}{speed:7F}食{keep:01}た、{speed:02}{tick}{speed:7F}食{keep:01}た。{speed:05}{tick}{speed:7F}め{keep:01}ちゃめ{keep:01}ちゃ{nl}うま{keep:01}かった{keep:01}な。{speed:04}{tick}{speed:7F}{keep:01}ごっ{keep:01}つぉ{keep:02}さん、{speed:03}{tick}{speed:7F}{nl}{given:00}」{dedent}{wait}		163
 03_03.DAT_019D62	render	005897		僕{keep:01}は、{speed:04}{tick}{speed:7F}食事代の３００{keep:01}ゴールドを払{keep:01}い、{speed:04}{tick}{speed:7F}{nl}{pair}『{indent}{keep:01}レッド{keep:02}シャー{keep:01}ク』{dedent}をあとにし{keep:01}た。{wait}		115
-03_03.DAT_019DD9	render	0058CF		{color:06}{pair}「{indent}３００{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った		45
+03_03.DAT_019DD9	render	0058CF		{color:06}{pair}「{indent}３００{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った	Paid [c6]"300 gold"[/c].	45
 03_03.DAT_019E10	render	0059DA		{keep:01}ボーボ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}お、{speed:04}{tick}{speed:7F}食事だ{keep:01}ね。{speed:05}{tick}{speed:7F}それはとてもうれしい{nl}な{keep:01}あ。{speed:05}{tick}{speed:7F}{keep:01}やっぱ{keep:01}り、{speed:03}{tick}{speed:7F}食事といえば魚だ{keep:01}な、{speed:04}{tick}{speed:7F}{nl}{keep:02}うん。{speed:05}{tick}{speed:7F}魚が１{keep:01}番。{pause}私はだね……{speed:04}{tick}{speed:7F}{keep:03}うーん、{speed:03}{tick}{speed:7F}{nl}迷う{keep:01}ぞ、{speed:04}{tick}{speed:7F}よ{keep:01}し、{speed:03}{tick}{speed:7F}魚のフル・{keep:01}コース２１０{nl}{keep:01}ゴールド{keep:01}だ。{speed:05}{tick}{speed:7F}キミもそれにしたま{keep:01}え、{speed:04}{tick}{speed:7F}{keep:02}うん、{speed:03}{tick}{speed:7F}{nl}{spacing:00}それがい{keep:01}い。{pause}		395
 03_03.DAT_019F9F	render	0059FE		…ちなみ{keep:01}に、{speed:04}{tick}{speed:7F}私はお金を{keep:01}持って{spacing:01}{nl}いないのだ{keep:01}が、{speed:03}{tick}{speed:7F}{given:00}君は{nl}大丈夫{keep:02}か？」{dedent}		98
 03_03.DAT_01A005	render	005A68		僕が出しま{keep:01}しょう		19
@@ -473,7 +473,7 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_021801	render	00B83A		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}話は{keep:01}すんだの{keep:01}か。{speed:05}{tick}{speed:7F}{keep:01}じゃ{keep:01}あ、{speed:02}{tick}{speed:7F}どうす{keep:01}る？{speed:05}{tick}{speed:7F}{nl}何か食べていく{keep:02}か？」{dedent}{wait}		129
 03_03.DAT_021886	render	00B8C1		ここ{keep:01}は、{speed:04}{tick}{speed:7F}{pair}『{indent}ブ{keep:01}ルー・グラ{keep:01}ス』{dedent}{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}どうす{keep:01}る？{wait}		81
 03_03.DAT_0218DB	render	00B8FC		{keep:01}ポー{keep:01}チェと話す		20
-03_03.DAT_0218F3	render	00B90C		アルバイトをする		16
+03_03.DAT_0218F3	render	00B90C		アルバイトをする	Work part-time	16
 03_03.DAT_021907	render	00B91C		他へ行く		8
 03_03.DAT_021913	render	00BA23		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}あ、{speed:04}{tick}{speed:7F}{given:00}{keep:02}さん。{speed:04}{tick}{speed:7F}今日{keep:01}は、{speed:02}{tick}{speed:7F}{nl}どうされ{keep:01}たんです{keep:02}か？」{dedent}		118
 03_03.DAT_02198D	render	00BAB1		これから{keep:01}デートしない{keep:01}か？		30
@@ -494,19 +494,19 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_021EB1	render	00BFC2		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}あ、{speed:04}{tick}{speed:7F}マス{keep:01}ター{keep:01}が、{speed:04}{tick}{speed:7F}今日はお客{keep:01}さんがあまり{nl}いないか{keep:01}ら、{speed:02}{tick}{speed:7F}{keep:01}帰ってもい{keep:01}いって{keep:01}言ってくれ{nl}{spacing:00}まし{keep:01}た。{pause}		176
 03_03.DAT_021F65	render	00BFDE		それ{keep:01}じゃ{keep:01}あ、{spacing:01}{speed:04}{tick}{speed:7F}出かけま{keep:01}しょう{keep:02}か？」{dedent}{wait}		59
 03_03.DAT_021FA4	render	00C0D5		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ま{keep:01}あ、{speed:04}{tick}{speed:7F}{given:00}{keep:02}さん、{speed:02}{tick}{speed:7F}{nl}アルバイトをしてくれ{keep:01}るんです{keep:01}か？{page}{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}{keep:01}せっかくだか{keep:01}ら、{speed:02}{tick}{speed:7F}お願いし{keep:01}ちゃおう{nl}{spacing:00}かし{keep:01}ら。{speed:05}{tick}{speed:7F}あ{keep:01}の、{speed:04}{tick}{speed:7F}やり方は{spacing:01}わ{keep:01}かってますよ{keep:02}ね？」{dedent}		262
-03_03.DAT_0220AE	render	00C13F		説明を聞く		10
+03_03.DAT_0220AE	render	00C13F		説明を聞く	Hear about the job	10
 03_03.DAT_0220BC	render	00C14F		大丈夫		6
 03_03.DAT_0220C6	render	00C187		{keep:01}ポー{keep:01}チェ：{speed:05}{tick}{speed:7F}{nl}{pair}「{indent}は{keep:01}い。{speed:05}{tick}{speed:7F}それ{keep:01}じゃあ説明しま{keep:01}す。{page}いろいろな{keep:01}テーブルから{speed:03}{tick}{speed:7F}料理や{speed:02}{tick}{speed:7F}飲み物{nl}の注文が入りますか{keep:01}ら、{speed:03}{tick}{speed:7F}それを{keep:02}ちゃんと{nl}聞い{keep:01}て、{speed:04}{tick}{speed:7F}厨房から仕上がる料理を正しく{speed:02}{tick}{speed:7F}{nl}{keep:01}テーブルへ運{keep:01}ぶんで{keep:01}す。{pause}間違えないよう{nl}{keep:01}に、{speed:04}{tick}{speed:7F}正しく{keep:01}運んでください{keep:01}ね。{speed:05}{tick}{speed:7F}もう１{keep:01}度、{speed:03}{tick}{speed:7F}{nl}説明します{keep:02}か？」{dedent}		389
-03_03.DAT_02224F	render	00C1F1		お願いします		12
-03_03.DAT_02225F	render	00C201		もう大丈夫です		14
+03_03.DAT_02224F	render	00C1F1		お願いします	Yes, please	12
+03_03.DAT_02225F	render	00C201		もう大丈夫です	No, I've got it now	14
 03_03.DAT_022271	render	00C252		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}{keep:01}さっそくお願いします{keep:01}ね。{speed:04}{tick}{speed:7F}私は{nl}		98
 03_03.DAT_0222D7	render	00C276		自分の仕事があるの{keep:01}で、{speed:03}{tick}{speed:7F}またあとで話し{nl}ま{keep:01}しょう{keep:01}ね」{dedent}{wait}		71
-03_03.DAT_022322	render	00C382		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お疲れ様でし{keep:01}た、{speed:04}{tick}{speed:7F}{nl}{family:00}{keep:02}さん。{page}あの{keep:01}う、{speed:04}{tick}{speed:7F}マス{keep:01}ターから{speed:03}{tick}{speed:7F}今日のアルバイト料{nl}を預{keep:01}かってきまし{keep:01}た。{speed:05}{tick}{speed:7F}{keep:01}えー{keep:01}と、{speed:04}{tick}{speed:7F}注文を{nl}正しく取れたの{keep:01}が、{decimal:22}{keep:01}回、{speed:04}{tick}{speed:7F}{nl}		242
-03_03.DAT_022418	render	00C3A1		間違えたのが{decimal:22}{keep:01}回、{speed:04}{tick}{speed:7F}合計で……{page}		42
+03_03.DAT_022322	render	00C382		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お疲れ様でし{keep:01}た、{speed:04}{tick}{speed:7F}{nl}{family:00}{keep:02}さん。{page}あの{keep:01}う、{speed:04}{tick}{speed:7F}マス{keep:01}ターから{speed:03}{tick}{speed:7F}今日のアルバイト料{nl}を預{keep:01}かってきまし{keep:01}た。{speed:05}{tick}{speed:7F}{keep:01}えー{keep:01}と、{speed:04}{tick}{speed:7F}注文を{nl}正しく取れたの{keep:01}が、{decimal:22}{keep:01}回、{speed:04}{tick}{speed:7F}{nl}	Thank you for your hard work, [Thompson]-san.[page]Um, the owner gave me your pay for today. Let's see, orders you got right: [dec22],	242
+03_03.DAT_022418	render	00C3A1		間違えたのが{decimal:22}{keep:01}回、{speed:04}{tick}{speed:7F}合計で……{page}	orders you got wrong: [dec22], so in total...	42
 03_03.DAT_022446	render	00C3F7		{spacing:00}{decimal:22}{keep:01}ゴールドで{keep:01}す。{speed:05}{tick}{speed:7F}疲れ{spacing:01}ま{keep:01}せんでした{keep:02}か？」{dedent}{wait}		69
 03_03.DAT_02248F	render	00C426		{color:06}{given:00}：{color:07}{nl}{pair}「{indent}大丈夫だ{keep:01}よ。{speed:05}{tick}{speed:7F}ありがと{keep:01}う」{dedent}{wait}		61
 03_03.DAT_0224D0	render	00C45D		僕{keep:01}は、{speed:02}{tick}{speed:7F}{decimal:22}{keep:01}ゴールドを受け取{keep:01}り、{speed:03}{tick}{speed:7F}{nl}礼を{keep:01}言っ{keep:01}た。{wait}		76
-03_03.DAT_022520	render	00C4C7		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった		44
+03_03.DAT_022520	render	00C4C7		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった	Received [c6]"[dec22] gold"[/c].	44
 03_03.DAT_022556	render	00C503		{keep:01}あ、{speed:04}{tick}{speed:7F}あ{keep:01}の、{speed:04}{tick}{speed:7F}{keep:01}えーと…ご{keep:01}めんなさ{keep:01}い。{page}{given:00}{keep:02}さん、{speed:03}{tick}{speed:7F}失敗{keep:01}ばっかり{nl}でバイト料はありま{keep:01}せんでし{keep:01}た。{speed:05}{tick}{speed:7F}本当に{speed:02}{tick}{speed:7F}{nl}ご{keep:01}めんなさ{keep:01}い」{dedent}{wait}		186
 03_03.DAT_022614	render	00C532		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{spacing:00}{pair}「{indent}だめだな{keep:01}あ、{speed:04}{tick}{speed:7F}何度{keep:01}やっても{spacing:01}うまくいかない{nl}{keep:01}もん{keep:01}だ。{speed:05}{tick}{speed:7F}これ{keep:01}じゃ{keep:01}あ、{speed:02}{tick}{speed:7F}バイト失格だ{keep:01}な」{dedent}{wait}		158
 03_03.DAT_0226B6	render	00C575		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{spacing:00}{pair}「{indent}大丈夫です{keep:01}よ。{spacing:01}{given:00}{keep:01}さんは{nl}ドラ{keep:01}ゴンナイツの研修で頑{keep:01}張ってい{keep:01}るん{nl}ですか{keep:01}ら。{pause}誰{keep:01}だっ{keep:01}て、{speed:02}{tick}{speed:7F}苦手なものはあり{nl}ます{keep:01}し」{dedent}{wait}		188
@@ -515,14 +515,14 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_02287F	render	00C631		それか{keep:01}ら、{speed:02}{tick}{speed:7F}贈り物まであるみたい{nl}です{keep:01}よ。{speed:05}{tick}{speed:7F}これ{keep:01}は、{speed:02}{tick}{speed:7F}{pair}『{indent}手編みのマフ{keep:02}ラー』{dedent}{nl}です{keep:01}ね。{pause}		125
 03_03.DAT_022900	render	00C655		よ{keep:01}かったです{keep:01}ね、{speed:02}{tick}{speed:7F}{nl}{given:00}{keep:02}さん。{speed:05}{tick}{speed:7F}{keep:01}私、{speed:04}{tick}{speed:7F}感動し{keep:01}ちゃい{nl}まし{keep:01}た」{dedent}{wait}		99
 03_03.DAT_022967	render	00C684		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}{keep:01}やっ{keep:01}た！　{speed:05}{tick}{speed:7F}うれしい{keep:02}よ！」{dedent}{wait}		72
-03_03.DAT_0229B3	render	00C6DC		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった		44
+03_03.DAT_0229B3	render	00C6DC		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった	Received [c6]"[dec22] gold"[/c].	44
 03_03.DAT_0229E9	render	00C716		{color:06}{pair}「{indent}手編みのマフ{keep:02}ラー」{dedent}{color:7F}をも{keep:01}らった		48
 03_03.DAT_022A23	render	00C741		うれしいな{keep:01}あ、{speed:04}{tick}{speed:7F}１つも間違わないでできた{nl}{keep:01}なん{keep:01}て、{speed:03}{tick}{speed:7F}自分でも信じられな{keep:01}い。{wait}		100
 03_03.DAT_022A8B	render	00C7A7		{given:00}{keep:01}さん{keep:01}て、{speed:02}{tick}{speed:7F}本当に凄{keep:01}い{nl}んです{keep:01}ね。{speed:05}{tick}{speed:7F}私で{keep:01}も、{speed:02}{tick}{speed:7F}全部正しく運ぶのは{nl}{spacing:00}難しいの{keep:01}に、{speed:04}{tick}{speed:7F}何度も{spacing:01}成功させる{keep:01}なんて{keep:01}…。{page}		163
 03_03.DAT_022B32	render	00C7CB		{given:00}{keep:01}さん{keep:01}が、{speed:02}{tick}{speed:7F}{keep:02}ずーっとこの{nl}店で働いてくれた{keep:01}ら、{speed:03}{tick}{speed:7F}{keep:01}とってもい{keep:01}いんだ{nl}けれど{keep:01}…。{pause}		112
 03_03.DAT_022BA6	render	00C7F9		{keep:03}きゃっ、{speed:04}{tick}{speed:7F}ご{keep:01}めんなさい……{speed:05}{tick}{speed:7F}{nl}{spacing:00}すみま{keep:02}せん、{speed:04}{tick}{speed:7F}忘れてくださ{keep:01}い、{spacing:01}{speed:04}{tick}{speed:7F}今の言{keep:01}葉。{page}		119
 03_03.DAT_022C21	render	00C836		{given:00}{keep:01}さんに{keep:01}は、{speed:02}{tick}{speed:7F}大切な夢が{nl}あるの{keep:01}に、{speed:04}{tick}{speed:7F}本当にご{keep:01}めんなさ{keep:01}い。{speed:05}{tick}{speed:7F}{keep:01}えー{keep:01}と、{nl}全部で{decimal:22}{keep:01}ゴールドで{keep:01}す。{pause}		141
-03_03.DAT_022CB2	render	00C875		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった		44
+03_03.DAT_022CB2	render	00C875		{color:06}{pair}「{indent}{decimal:22}{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}も{keep:01}らった	Received [c6]"[dec22] gold"[/c].	44
 03_03.DAT_022CE8	render	00C8C4		{keep:01}あ、{speed:04}{tick}{speed:7F}今度も{nl}特別{keep:01}ボーナスが出てい{keep:01}るんです{keep:01}よ。{speed:04}{tick}{speed:7F}		72
 03_03.DAT_022D34	render	00C8F2		あ{keep:01}の、{speed:04}{tick}{speed:7F}{nl}これからも暇なとき{keep:01}は、{speed:02}{tick}{speed:7F}アルバイトを{nl}手{keep:01}伝ってくれるとうれしいで{keep:01}す。{pause}		104
 03_03.DAT_022DA0	render	00C916		…あ{keep:01}の、{speed:04}{tick}{speed:7F}{nl}本当に暇なときだけでいいですか{keep:01}ら」{dedent}{wait}		62
@@ -541,9 +541,9 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_023649	render	00D007		い{keep:01}や、別にないよ		19
 03_03.DAT_023660	render	00D017		{leading:01}よけれ{keep:01}ば、次の日曜{keep:01}日、{nl}どこかに行かない{keep:01}か？		56
 03_03.DAT_02369C	render	00D150		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}あ{keep:01}の、{speed:04}{tick}{speed:7F}もう帰{keep:01}るんです{keep:02}か？」{dedent}		77
-03_03.DAT_0236ED	render	00D1BA		もう帰ろう		10
+03_03.DAT_0236ED	render	00D1BA		もう帰ろう	Let's go home	10
 03_03.DAT_0236FB	render	00D1CA		まだ一緒にいよう		16
-03_03.DAT_02370F	render	00D1DA		また来週の日曜日も会えるか{keep:01}な？		33
+03_03.DAT_02370F	render	00D1DA		また来週の日曜日も会えるか{keep:01}な？	Can I see you next Sunday too?	33
 03_03.DAT_023734	render	00D285		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}なん{keep:01}だ、{speed:04}{tick}{speed:7F}{keep:01}びっくりし{keep:01}ちゃいまし{keep:01}た。{speed:05}{tick}{speed:7F}{nl}帰{keep:01}るん{keep:01}じゃなけれ{keep:01}ば、{speed:04}{tick}{speed:7F}ブ{keep:01}ルー・グラスに{nl}行く必要はないで{keep:01}す。{pause}{keep:01}せっかくですか{keep:01}ら、{speed:03}{tick}{speed:7F}{nl}どこか他へ行きま{keep:01}しょう{keep:01}よ」{dedent}{wait}		250
 03_03.DAT_023832	render	00D2C9		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}…そうです{keep:01}か」{dedent}{wait}		53
 03_03.DAT_02386B	render	00D2E5		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}今日は本当にありがとう{nl}ございまし{keep:01}た。{speed:05}{tick}{speed:7F}お暇がありました{keep:01}ら、{speed:02}{tick}{speed:7F}また{nl}{keep:01}誘ってください{keep:01}ね」{dedent}{wait}		172
@@ -570,7 +570,7 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_02416D	render	00D9F7		僕とチコ{keep:01}は、{speed:04}{tick}{speed:7F}肉と魚のフル・{keep:01}コースを食べる{nl}ことにし{keep:01}た。{speed:05}{tick}{speed:7F}まもなく料理が運ばれてき{keep:01}て、{speed:04}{tick}{speed:7F}{nl}チコは大喜びでそれを食べ{keep:01}た。{wait}		153
 03_03.DAT_02420A	render	00DA28		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}あー、{speed:04}{tick}{speed:7F}食{keep:01}た、{speed:02}{tick}{speed:7F}食{keep:01}た。{speed:05}{tick}{speed:7F}め{keep:01}ちゃめ{keep:01}ちゃ{nl}うま{keep:01}かった{keep:01}な。{speed:04}{tick}{speed:7F}{keep:01}ごっ{keep:01}つぉ{keep:02}さん、{speed:03}{tick}{speed:7F}{nl}{given:00}」{dedent}{wait}		163
 03_03.DAT_0242B1	render	00DA48		僕{keep:01}は、{speed:04}{tick}{speed:7F}食事代の１００{keep:01}ゴールドを払{keep:01}い、{speed:04}{tick}{speed:7F}{nl}{pair}『{indent}ブ{keep:01}ルー・グラ{keep:01}ス』{dedent}をあとにし{keep:01}た。{wait}		112
-03_03.DAT_024325	render	00DA7F		{color:06}{pair}「{indent}１００{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った		45
+03_03.DAT_024325	render	00DA7F		{color:06}{pair}「{indent}１００{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った	Paid [c6]"100 gold"[/c].	45
 03_03.DAT_02435C	render	00DB72		{keep:01}ボーボ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}お、{speed:04}{tick}{speed:7F}食事だ{keep:01}ね。{speed:05}{tick}{speed:7F}それはとてもうれしい{nl}な{keep:01}あ。{speed:05}{tick}{speed:7F}{keep:01}やっぱ{keep:01}り、{speed:03}{tick}{speed:7F}食事といえば魚だ{keep:01}な、{speed:04}{tick}{speed:7F}{nl}{keep:02}うん。{speed:05}{tick}{speed:7F}魚が１{keep:01}番。{pause}私はだね……{speed:04}{tick}{speed:7F}{keep:03}うーん、{speed:03}{tick}{speed:7F}{nl}迷う{keep:01}ぞ、{speed:04}{tick}{speed:7F}よ{keep:01}し、{speed:03}{tick}{speed:7F}魚のフル・{keep:01}コース７０{nl}{keep:01}ゴールド{keep:01}だ。{speed:05}{tick}{speed:7F}キミもそれにしたま{keep:01}え、{speed:04}{tick}{speed:7F}{keep:02}うん、{speed:03}{tick}{speed:7F}{nl}{spacing:00}それがい{keep:01}い。{pause}		393
 03_03.DAT_0244E9	render	00DB96		…ちなみ{keep:01}に、{speed:04}{tick}{speed:7F}私はお金を{keep:01}持って{spacing:01}{nl}いないのだ{keep:01}が、{speed:03}{tick}{speed:7F}{given:00}君は{nl}大丈夫{keep:02}か？」{dedent}		98
 03_03.DAT_02454F	render	00DC00		僕が出しま{keep:01}しょう		19
@@ -663,6 +663,6 @@ id	kind	refs	dup	jp	en	bytes
 03_03.DAT_026D58	render	00F591		{keep:01}オッ{keep:01}ケー{wait}		16
 03_03.DAT_026DCC	render	010284		画像選択エ{keep:01}ラー{pause}		19
 03_03.DAT_026DE3	render	010384		画像選択エ{keep:01}ラー{pause}		19
-03_03.DAT_026DFA	render	010FC7		{keep:01}セーブします{keep:01}か？		22
-03_03.DAT_026E14	render	010FFB		する		4
-03_03.DAT_026E1C	render	01100B		しない		6
+03_03.DAT_026DFA	render	010FC7		{keep:01}セーブします{keep:01}か？	Save your game?	22
+03_03.DAT_026E14	render	010FFB		する	Yes	4
+03_03.DAT_026E1C	render	01100B		しない	No	6

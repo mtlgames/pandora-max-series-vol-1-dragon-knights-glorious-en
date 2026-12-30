@@ -1,0 +1,48 @@
+image	jp	en	rects	font	size	fill	line	align	note
+GRAPH.GRP/LL13.DIV	しばらくお待ちください。	Please wait|a moment.	all						interstitial over blossom art
+GRAPH.GRP/LL00.DIV	急募：勇者若干名	Now Hiring:|A Few|Heroes	all						job-ad card
+GRAPH.GRP/LL01.DIV	経験：不問	Experience:|Not Needed	all						job-ad card
+GRAPH.GRP/LL02.DIV	業務：勧善懲悪	Duties:|Reward Good,|Punish Evil	all						job-ad card
+GRAPH.GRP/LL03.DIV	条件：美形！	Requirement:|Good Looks!	all						job-ad card
+GRAPH.GRP/LL04.DIV	就業：年中無休	Hours:|All Year,|No Days Off	all						job-ad card
+GRAPH.GRP/LL05.DIV	待遇：モテます	Perks:|Girls Will|Love You	all						job-ad card
+GRAPH.GRP/LL06.DIV	鋭意制作中！	Now in|Production!	all						-
+GRAPH.GRP/LL07.DIV	～イフレー村・ターレス村長は語る～	~ Chief Thales of Ifley Village Speaks ~	all						testimony caption
+GRAPH.GRP/LL08.DIV	～魔道師ステイン・エンデミオン氏の証言～	~ Testimony of the Mage Stein Endymion ~	all						testimony caption
+GRAPH.GRP/LL09.DIV	～修道女シルフィーの体験談～	~ Sister Sylphy Shares Her Story ~	all						testimony caption
+GRAPH.GRP/LL10.DIV	～彼を良く知るフォルキュアス氏～	~ Mr. Phorkyas, Who Knows Him Well ~	all						testimony caption
+GRAPH.GRP/LL11.DIV	～ターレス村長ふたたび語る～	~ Chief Thales Speaks Once More ~	all						testimony caption
+GRAPH.GRP/LL12.DIV	～渦中のイリーシャ・ミルスター嬢～	~ Miss Irisha Milstar, Caught in the Storm ~	all						testimony caption
+GRAPH.GRP/LL16.DIV	急募：若干名	Now Hiring:|Heroes	all						LL00 before its words pop in
+GRAPH.GRP/LL14.DIV	ラビッシュブレイズン	Rubbish Blazon	all						small logo plate; top line already English
+GRAPH.GRP/LL15.DIV	ラビッシュブレイズン	Rubbish Blazon	all						large logo plate; top line already English
+GRAPH.GRP/LL17.DIV	経験：	Experience:	all						LL01 before its words pop in
+GRAPH.GRP/LL18.DIV	業務：	Duties:	all						LL02 before its words pop in
+GRAPH.GRP/LL19.DIV	条件：	Requirement:	all						LL03 before its words pop in
+GRAPH.GRP/LL20.DIV	待遇：	Perks:	all						LL05 before its words pop in
+GRAPH.GRP/LL21.DIV	勇	A	all						pop-in word of LL00
+GRAPH.GRP/LL22.DIV	者	Few	all						pop-in word of LL00
+GRAPH.GRP/LL23.DIV	不	Not	all						pop-in word of LL01
+GRAPH.GRP/LL24.DIV	問	Needed	all						pop-in word of LL01
+GRAPH.GRP/LL25.DIV	勧	Reward	all						pop-in word of LL02
+GRAPH.GRP/LL26.DIV	善	Good,	all						pop-in word of LL02
+GRAPH.GRP/LL27.DIV	懲	Punish	all						pop-in word of LL02
+GRAPH.GRP/LL28.DIV	悪	Evil	all						pop-in word of LL02
+GRAPH.GRP/LL29.DIV	美	Good	all						pop-in word of LL03
+GRAPH.GRP/LL30.DIV	形！	Looks!	all						pop-in word of LL03
+GRAPH.GRP/LL31.DIV	モ	Girls	all						pop-in word of LL05
+GRAPH.GRP/LL32.DIV	テ	Will	all						pop-in word of LL05
+GRAPH.GRP/LL33.DIV	ま	Love	all						pop-in word of LL05
+GRAPH.GRP/LL34.DIV	す	You	all						pop-in word of LL05
+GRAPH.GRP/LL35.DIV	-	R	all						keep: English initial R
+GRAPH.GRP/LL36.DIV	-	P	all						keep: English initial P
+GRAPH.GRP/LL37.DIV	-	G	all						keep: English initial G
+GRAPH.GRP/LL38.DIV	-	ubbish Blazon	all						keep: already English
+GRAPH.GRP/LL39.DIV	-	andora Max	all						keep: already English
+GRAPH.GRP/LL40.DIV	-	ag Fantasy	all						keep: already English
+GRAPH.GRP/LL13改.DIV	しばらくおまちください	One Moment,|Please	all						interstitial with doves
+GRAPH.GRP/LL_45_00.DIV	モテモテだもんね～～ッ	Girls just love me~!	all						handwriting with hearts
+GRAPH.GRP/LL_41.DIV	村長ー！	Chief!!	all						brush shout
+GRAPH.GRP/LL_42.DIV	アルー！	Aaaal!!	all						brush shout; Al is a name
+GRAPH.GRP/LL_43.DIV	肉体美じゃあ！	What a|Physique!	all						brush shout
+GRAPH.GRP/LL_44.DIV	ぎゃあアッ！！	GYAAAH!!	all						comic shriek with beams

@@ -364,6 +364,6 @@ id	kind	refs	dup	jp	en	bytes
 04_01.DAT_01C50C	render	00D039		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}どないし{keep:01}た？{speed:05}{tick}{speed:7F}{nl}まさか諦め{keep:01}るん{keep:01}ちゃうやろ{keep:01}な！{page}まだ時間はよ～けあるやろ{keep:01}が。{speed:05}{tick}{speed:7F}{nl}{keep:01}なんぼでも付き合うたるさかい{keep:01}な」{dedent}{wait}		169
 04_01.DAT_01C619	render	00DE46		画像選択エ{keep:01}ラー{pause}		19
 04_01.DAT_01C630	render	00DF46		画像選択エ{keep:01}ラー{pause}		19
-04_01.DAT_01C647	render	00EB89		{keep:01}セーブします{keep:01}か？		22
-04_01.DAT_01C661	render	00EBBD		する		4
-04_01.DAT_01C669	render	00EBCD		しない		6
+04_01.DAT_01C647	render	00EB89		{keep:01}セーブします{keep:01}か？	Save your game?	22
+04_01.DAT_01C661	render	00EBBD		する	Yes	4
+04_01.DAT_01C669	render	00EBCD		しない	No	6

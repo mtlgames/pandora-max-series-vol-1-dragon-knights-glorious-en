@@ -21,6 +21,6 @@ D0_F.DAT_003526	render	000910		これ以上は捜しても何もないだろ{kee
 D0_F.DAT_00357B	render	00093C		２Ｄ{keep:01}マップに返ります{pause}		25
 D0_F.DAT_0035F8	render	001592		画像選択エ{keep:01}ラー{pause}		19
 D0_F.DAT_00360F	render	001692		画像選択エ{keep:01}ラー{pause}		19
-D0_F.DAT_003626	render	0022D5		{keep:01}セーブします{keep:01}か？		22
-D0_F.DAT_003640	render	002309		する		4
-D0_F.DAT_003648	render	002319		しない		6
+D0_F.DAT_003626	render	0022D5		{keep:01}セーブします{keep:01}か？	Save your game?	22
+D0_F.DAT_003640	render	002309		する	Yes	4
+D0_F.DAT_003648	render	002319		しない	No	6

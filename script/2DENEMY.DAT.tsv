@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
 2DENEMY.DAT_002474	render	00154C		画像選択エ{keep:01}ラー{pause}		19
 2DENEMY.DAT_00248B	render	00164C		画像選択エ{keep:01}ラー{pause}		19
-2DENEMY.DAT_0024A2	render	00228F		{keep:01}セーブします{keep:01}か？		22
-2DENEMY.DAT_0024BC	render	0022C3		する		4
-2DENEMY.DAT_0024C4	render	0022D3		しない		6
+2DENEMY.DAT_0024A2	render	00228F		{keep:01}セーブします{keep:01}か？	Save your game?	22
+2DENEMY.DAT_0024BC	render	0022C3		する	Yes	4
+2DENEMY.DAT_0024C4	render	0022D3		しない	No	6

@@ -1,139 +1,139 @@
 id	kind	refs	dup	jp	en	bytes
-SHIKEN02.DAT_0031E0	render	0001FF		第{zero:01}問		7
-SHIKEN02.DAT_0031EB	render	000211		第１０問		8
-SHIKEN02.DAT_0031F7	render	00021C		　ホルス・サラ{keep:01}シュ{keep:01}タンは{nl}第何王{keep:01}子？{nl}		47
-SHIKEN02.DAT_00322A	render	000239		１		2
-SHIKEN02.DAT_003230	render	000249		３		2
-SHIKEN02.DAT_003236	render	000259		５		2
-SHIKEN02.DAT_00323C	render	000269		６		2
-SHIKEN02.DAT_003242	render	00030B		第{zero:01}問		7
-SHIKEN02.DAT_00324D	render	00031D		第１０問		8
-SHIKEN02.DAT_003259	render	000328		　ホルスが{keep:01}持っていたとされる{nl}特殊能力{keep:01}は？{nl}		50
-SHIKEN02.DAT_00328F	render	000345		ドラ{keep:01}ゴンと会話ができること		29
-SHIKEN02.DAT_0032B0	render	000355		魔法		4
-SHIKEN02.DAT_0032B8	render	000365		人の心がよめること		18
-SHIKEN02.DAT_0032CE	render	000375		テレ{keep:01}ポート		13
-SHIKEN02.DAT_0032DF	render	000417		第{zero:01}問		7
-SHIKEN02.DAT_0032EA	render	000429		第１０問		8
-SHIKEN02.DAT_0032F6	render	000434		　ドラ{keep:01}ゴンが王国護衛団を{nl}壊滅させたときの王はサラ{keep:01}シュ{keep:01}タン{nl}何{keep:01}世？{nl}		80
-SHIKEN02.DAT_00334A	render	000451		３世		4
-SHIKEN02.DAT_003352	render	000461		８世		4
-SHIKEN02.DAT_00335A	render	000471		１５世		6
-SHIKEN02.DAT_003364	render	000481		２２世		6
-SHIKEN02.DAT_00336E	render	000523		第{zero:01}問		7
-SHIKEN02.DAT_003379	render	000535		第１０問		8
-SHIKEN02.DAT_003385	render	000540		　８００年ほど{keep:01}前、ドラ{keep:01}ゴンは{nl}何を守るために地上に現れ{keep:01}た？{nl}		69
-SHIKEN02.DAT_0033CE	render	00055D		自分たちの聖域		14
-SHIKEN02.DAT_0033E0	render	00056D		無駄な戦いを繰り返す人間たち		28
-SHIKEN02.DAT_003400	render	00057D		自然		4
-SHIKEN02.DAT_003408	render	00058D		カグ{keep:01}ランテス		15
-SHIKEN02.DAT_00341B	render	00062F		第{zero:01}問		7
-SHIKEN02.DAT_003426	render	000641		第１０問		8
-SHIKEN02.DAT_003432	render	00064C		　カグ{keep:01}ランテスは{nl}代表的な何国家として栄えてい{keep:01}る？{nl}		58
-SHIKEN02.DAT_003470	render	000669		軍事主義		8
-SHIKEN02.DAT_00347C	render	000679		平和主義		8
-SHIKEN02.DAT_003488	render	000689		社会主義		8
-SHIKEN02.DAT_003494	render	000699		無秩序		6
-SHIKEN02.DAT_00349E	render	00073B		第{zero:01}問		7
-SHIKEN02.DAT_0034A9	render	00074D		第１０問		8
-SHIKEN02.DAT_0034B5	render	000758		　ホルスの特殊能力を{nl}受け継ぐものは今まで何{keep:01}人？{nl}		53
-SHIKEN02.DAT_0034EE	render	000775		１人もいない		12
-SHIKEN02.DAT_0034FE	render	000785		２人		4
-SHIKEN02.DAT_003506	render	000795		３人		4
-SHIKEN02.DAT_00350E	render	0007A5		５人		4
-SHIKEN02.DAT_003516	render	000847		第{zero:01}問		7
-SHIKEN02.DAT_003521	render	000859		第１０問		8
-SHIKEN02.DAT_00352D	render	000864		　ドラ{keep:01}ゴンナイツの{nl}一員になることは{nl}どこに生まれた男子なら一度は描く{keep:01}夢？{nl}		82
-SHIKEN02.DAT_003583	render	000881		アルガルト		10
-SHIKEN02.DAT_003591	render	000891		オリビア		8
-SHIKEN02.DAT_00359D	render	0008A1		カグ{keep:01}ランテス		15
-SHIKEN02.DAT_0035B0	render	0008B1		トルメニア		10
-SHIKEN02.DAT_0035BE	render	000953		第{zero:01}問		7
-SHIKEN02.DAT_0035C9	render	000965		第１０問		8
-SHIKEN02.DAT_0035D5	render	000970		　ドラ{keep:01}ゴンナイツの{nl}花形といえばどこの{keep:01}隊？{nl}		50
-SHIKEN02.DAT_00360B	render	00098D		水竜隊		6
-SHIKEN02.DAT_003615	render	00099D		空竜隊		6
-SHIKEN02.DAT_00361F	render	0009AD		陸竜隊		6
-SHIKEN02.DAT_003629	render	0009BD		地竜隊		6
-SHIKEN02.DAT_003633	render	000A5F		第{zero:01}問		7
-SHIKEN02.DAT_00363E	render	000A71		第１０問		8
-SHIKEN02.DAT_00364A	render	000A7C		　{keep:01}ルー{keep:01}ベンガルツの駆る{nl}ドラ{keep:01}ゴンの種類{keep:01}は？{nl}		56
-SHIKEN02.DAT_003686	render	000A99		カイ{keep:01}ザードラ{keep:01}ゴン		22
-SHIKEN02.DAT_0036A0	render	000AA9		グ{keep:01}レートタスクドラ{keep:01}ゴン		28
-SHIKEN02.DAT_0036C0	render	000AB9		{keep:01}シーミストドラ{keep:01}ゴン		24
-SHIKEN02.DAT_0036DC	render	000AC9		ウ{keep:01}イングドラ{keep:01}ゴン{keep:01}キング		31
-SHIKEN02.DAT_0036FF	render	000B6B		第{zero:01}問		7
-SHIKEN02.DAT_00370A	render	000B7D		第１０問		8
-SHIKEN02.DAT_003716	render	000B88		　プロメテウスの自慢は{keep:01}何？{nl}		31
-SHIKEN02.DAT_003739	render	000BA5		音速を超えるほどの速度		22
-SHIKEN02.DAT_003753	render	000BB5		均整のとれたからだ		18
-SHIKEN02.DAT_003769	render	000BC5		長くて鋭い爪		12
-SHIKEN02.DAT_003779	render	000BD5		敵を震え上がらせる鳴き声		24
-SHIKEN02.DAT_003795	render	000C77		第{zero:01}問		7
-SHIKEN02.DAT_0037A0	render	000C89		第１０問		8
-SHIKEN02.DAT_0037AC	render	000C94		　プロメテウスの速度に{nl}耐えながら攻撃できるのは{nl}誰をおいて他にはいな{keep:01}い？{nl}		79
-SHIKEN02.DAT_0037FF	render	000CB1		マ{keep:01}ディ{keep:01}カン・クロウ		24
-SHIKEN02.DAT_00381B	render	000CC1		ギル{keep:01}ティ・{keep:01}ジャド		22
-SHIKEN02.DAT_003835	render	000CD1		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ		40
-SHIKEN02.DAT_003861	render	000CE1		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア		38
-SHIKEN02.DAT_00388B	render	000D83		第{zero:01}問		7
-SHIKEN02.DAT_003896	render	000D95		第１０問		8
-SHIKEN02.DAT_0038A2	render	000DA0		　ドラ{keep:01}ゴンナイツの中で{nl}最も隊員数が多い部隊{keep:01}は？{nl}		56
-SHIKEN02.DAT_0038DE	render	000DBD		風竜隊		6
-SHIKEN02.DAT_0038E8	render	000DCD		陸竜隊		6
-SHIKEN02.DAT_0038F2	render	000DDD		地竜隊		6
-SHIKEN02.DAT_0038FC	render	000DED		海竜隊		6
-SHIKEN02.DAT_003906	render	000E8F		第{zero:01}問		7
-SHIKEN02.DAT_003911	render	000EA1		第１０問		8
-SHIKEN02.DAT_00391D	render	000EAC		　ドラ{keep:01}ゴンナイツの中で{nl}最も出撃回数の多い部隊{keep:01}は？{nl}		58
-SHIKEN02.DAT_00395B	render	000EC9		陸竜隊		6
-SHIKEN02.DAT_003965	render	000ED9		地竜隊		6
-SHIKEN02.DAT_00396F	render	000EE9		海竜隊		6
-SHIKEN02.DAT_003979	render	000EF9		空竜隊		6
-SHIKEN02.DAT_003983	render	000F9B		第{zero:01}問		7
-SHIKEN02.DAT_00398E	render	000FAD		第１０問		8
-SHIKEN02.DAT_00399A	render	000FB8		　エ{keep:01}リート意識の高い{nl}ドラ{keep:01}ゴンナイツの中で比較的気さくで{nl}親しみやすい存在の部隊{keep:01}は？{nl}		95
-SHIKEN02.DAT_0039FD	render	000FD5		陸竜隊		6
-SHIKEN02.DAT_003A07	render	000FE5		海竜隊		6
-SHIKEN02.DAT_003A11	render	000FF5		空竜隊		6
-SHIKEN02.DAT_003A1B	render	001005		地竜隊		6
-SHIKEN02.DAT_003A25	render	0010A7		第{zero:01}問		7
-SHIKEN02.DAT_003A30	render	0010B9		第１０問		8
-SHIKEN02.DAT_003A3C	render	0010C4		　所属する全ての部下が{nl}彼のためならば命も惜しくないと{nl}{keep:01}慕っている隊長{keep:01}は？{nl}		82
-SHIKEN02.DAT_003A92	render	0010E1		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア		38
-SHIKEN02.DAT_003ABC	render	0010F1		{keep:01}ジョセフ・{keep:01}ロート{keep:01}レック		31
-SHIKEN02.DAT_003ADF	render	001101		ホルス・サラ{keep:01}シュ{keep:01}タン		26
-SHIKEN02.DAT_003AFD	render	001111		ギル{keep:01}ティ・{keep:01}ジャド		22
-SHIKEN02.DAT_003B17	render	0011B3		第{zero:01}問		7
-SHIKEN02.DAT_003B22	render	0011C5		第１０問		8
-SHIKEN02.DAT_003B2E	render	0011D0		　グ{keep:01}リッ{keep:01}ケンは何に重きを{nl}置く{keep:01}男？{nl}		45
-SHIKEN02.DAT_003B5F	render	0011ED		部下の育成		10
-SHIKEN02.DAT_003B6D	render	0011FD		罪を{keep:01}憎んで人を憎まないこと		29
-SHIKEN02.DAT_003B8E	render	00120D		義理人情		8
-SHIKEN02.DAT_003B9A	render	00121D		自己管理		8
-SHIKEN02.DAT_003BA6	render	0012BF		第{zero:01}問		7
-SHIKEN02.DAT_003BB1	render	0012D1		第１０問		8
-SHIKEN02.DAT_003BBD	render	0012DC		　ドラ{keep:01}ゴンナイツの中で{nl}最も隊員数の少ない部隊{keep:01}は？{nl}		58
-SHIKEN02.DAT_003BFB	render	0012F9		海竜隊		6
-SHIKEN02.DAT_003C05	render	001309		地竜隊		6
-SHIKEN02.DAT_003C0F	render	001319		空竜隊		6
-SHIKEN02.DAT_003C19	render	001329		陸竜隊		6
-SHIKEN02.DAT_003C23	render	0013CB		第{zero:01}問		7
-SHIKEN02.DAT_003C2E	render	0013DD		第１０問		8
-SHIKEN02.DAT_003C3A	render	0013E8		　ドラ{keep:01}ゴンナイツの中で{nl}最も目立たない部隊{keep:01}は？{nl}		54
-SHIKEN02.DAT_003C74	render	001405		陸竜隊		6
-SHIKEN02.DAT_003C7E	render	001415		水竜隊		6
-SHIKEN02.DAT_003C88	render	001425		地竜隊		6
-SHIKEN02.DAT_003C92	render	001435		海竜隊		6
-SHIKEN02.DAT_003C9C	render	0014D7		第{zero:01}問		7
-SHIKEN02.DAT_003CA7	render	0014E9		第１０問		8
-SHIKEN02.DAT_003CB3	render	0014F4		　ギル{keep:01}ティがバイ{keep:01}キング{nl}{pair}『{indent}{keep:01}バー{keep:01}バン{keep:01}ズ』{dedent}を初陣で撃破したのは{nl}何歳のと{keep:01}き？{nl}		98
-SHIKEN02.DAT_003D19	render	001511		１５歳		6
-SHIKEN02.DAT_003D23	render	001521		１７歳		6
-SHIKEN02.DAT_003D2D	render	001531		１８歳		6
-SHIKEN02.DAT_003D37	render	001541		２１歳		6
-SHIKEN02.DAT_003DA1	render	002266		画像選択エ{keep:01}ラー{pause}		19
-SHIKEN02.DAT_003DB8	render	002366		画像選択エ{keep:01}ラー{pause}		19
-SHIKEN02.DAT_003DCF	render	002FA9		{keep:01}セーブします{keep:01}か？		22
-SHIKEN02.DAT_003DE9	render	002FDD		する		4
-SHIKEN02.DAT_003DF1	render	002FED		しない		6
+SHIKEN02.DAT_0031E0	render	0001FF		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_0031EB	render	000211		第１０問	Question 10	8
+SHIKEN02.DAT_0031F7	render	00021C		　ホルス・サラ{keep:01}シュ{keep:01}タンは{nl}第何王{keep:01}子？{nl}	Horus Sarashtan was a prince. Which one, by number?	47
+SHIKEN02.DAT_00322A	render	000239		１	1	2
+SHIKEN02.DAT_003230	render	000249		３	3	2
+SHIKEN02.DAT_003236	render	000259		５	5	2
+SHIKEN02.DAT_00323C	render	000269		６	6	2
+SHIKEN02.DAT_003242	render	00030B		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_00324D	render	00031D		第１０問	Question 10	8
+SHIKEN02.DAT_003259	render	000328		　ホルスが{keep:01}持っていたとされる{nl}特殊能力{keep:01}は？{nl}	What special ability is Horus said to have had?	50
+SHIKEN02.DAT_00328F	render	000345		ドラ{keep:01}ゴンと会話ができること	Talking with dragons	29
+SHIKEN02.DAT_0032B0	render	000355		魔法	Magic	4
+SHIKEN02.DAT_0032B8	render	000365		人の心がよめること	Reading people's hearts	18
+SHIKEN02.DAT_0032CE	render	000375		テレ{keep:01}ポート	Teleportation	13
+SHIKEN02.DAT_0032DF	render	000417		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_0032EA	render	000429		第１０問	Question 10	8
+SHIKEN02.DAT_0032F6	render	000434		　ドラ{keep:01}ゴンが王国護衛団を{nl}壊滅させたときの王はサラ{keep:01}シュ{keep:01}タン{nl}何{keep:01}世？{nl}	Which Sarashtan was king when the dragons destroyed the Royal Guard?	80
+SHIKEN02.DAT_00334A	render	000451		３世	Sarashtan III	4
+SHIKEN02.DAT_003352	render	000461		８世	Sarashtan VIII	4
+SHIKEN02.DAT_00335A	render	000471		１５世	Sarashtan XV	6
+SHIKEN02.DAT_003364	render	000481		２２世	Sarashtan XXII	6
+SHIKEN02.DAT_00336E	render	000523		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003379	render	000535		第１０問	Question 10	8
+SHIKEN02.DAT_003385	render	000540		　８００年ほど{keep:01}前、ドラ{keep:01}ゴンは{nl}何を守るために地上に現れ{keep:01}た？{nl}	About 800 years ago, what did the dragons appear on the earth to protect?	69
+SHIKEN02.DAT_0033CE	render	00055D		自分たちの聖域	Their own sacred ground	14
+SHIKEN02.DAT_0033E0	render	00056D		無駄な戦いを繰り返す人間たち	Humans, who kept up futile battles	28
+SHIKEN02.DAT_003400	render	00057D		自然	Nature	4
+SHIKEN02.DAT_003408	render	00058D		カグ{keep:01}ランテス	Kaglantes	15
+SHIKEN02.DAT_00341B	render	00062F		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003426	render	000641		第１０問	Question 10	8
+SHIKEN02.DAT_003432	render	00064C		　カグ{keep:01}ランテスは{nl}代表的な何国家として栄えてい{keep:01}る？{nl}	What kind of nation does Kaglantes prosper as a leading example of?	58
+SHIKEN02.DAT_003470	render	000669		軍事主義	Militarist	8
+SHIKEN02.DAT_00347C	render	000679		平和主義	Pacifist	8
+SHIKEN02.DAT_003488	render	000689		社会主義	Socialist	8
+SHIKEN02.DAT_003494	render	000699		無秩序	Lawless	6
+SHIKEN02.DAT_00349E	render	00073B		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_0034A9	render	00074D		第１０問	Question 10	8
+SHIKEN02.DAT_0034B5	render	000758		　ホルスの特殊能力を{nl}受け継ぐものは今まで何{keep:01}人？{nl}	How many people have inherited Horus's special ability so far?	53
+SHIKEN02.DAT_0034EE	render	000775		１人もいない	No one	12
+SHIKEN02.DAT_0034FE	render	000785		２人	2 instructors	4
+SHIKEN02.DAT_003506	render	000795		３人	3 people	4
+SHIKEN02.DAT_00350E	render	0007A5		５人	5 people	4
+SHIKEN02.DAT_003516	render	000847		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003521	render	000859		第１０問	Question 10	8
+SHIKEN02.DAT_00352D	render	000864		　ドラ{keep:01}ゴンナイツの{nl}一員になることは{nl}どこに生まれた男子なら一度は描く{keep:01}夢？{nl}	To become one of the Dragon Knights is a dream had at least once by every boy born where?	82
+SHIKEN02.DAT_003583	render	000881		アルガルト	Algart	10
+SHIKEN02.DAT_003591	render	000891		オリビア	Olivia	8
+SHIKEN02.DAT_00359D	render	0008A1		カグ{keep:01}ランテス	Kaglantes	15
+SHIKEN02.DAT_0035B0	render	0008B1		トルメニア	Tolmenia	10
+SHIKEN02.DAT_0035BE	render	000953		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_0035C9	render	000965		第１０問	Question 10	8
+SHIKEN02.DAT_0035D5	render	000970		　ドラ{keep:01}ゴンナイツの{nl}花形といえばどこの{keep:01}隊？{nl}	Which corps are the stars of the Dragon Knights?	50
+SHIKEN02.DAT_00360B	render	00098D		水竜隊	Water Dragon Corps	6
+SHIKEN02.DAT_003615	render	00099D		空竜隊	Sky Dragon Corps	6
+SHIKEN02.DAT_00361F	render	0009AD		陸竜隊	Land Dragon Corps	6
+SHIKEN02.DAT_003629	render	0009BD		地竜隊	Earth Dragon Corps	6
+SHIKEN02.DAT_003633	render	000A5F		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_00363E	render	000A71		第１０問	Question 10	8
+SHIKEN02.DAT_00364A	render	000A7C		　{keep:01}ルー{keep:01}ベンガルツの駆る{nl}ドラ{keep:01}ゴンの種類{keep:01}は？{nl}	What kind of dragon does Rubengartz ride?	56
+SHIKEN02.DAT_003686	render	000A99		カイ{keep:01}ザードラ{keep:01}ゴン	Kaiser Dragon	22
+SHIKEN02.DAT_0036A0	render	000AA9		グ{keep:01}レートタスクドラ{keep:01}ゴン	Great Tusk Dragon	28
+SHIKEN02.DAT_0036C0	render	000AB9		{keep:01}シーミストドラ{keep:01}ゴン	Sea Mist Dragon	24
+SHIKEN02.DAT_0036DC	render	000AC9		ウ{keep:01}イングドラ{keep:01}ゴン{keep:01}キング	Wing Dragon King	31
+SHIKEN02.DAT_0036FF	render	000B6B		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_00370A	render	000B7D		第１０問	Question 10	8
+SHIKEN02.DAT_003716	render	000B88		　プロメテウスの自慢は{keep:01}何？{nl}	What is Prometheus's pride?	31
+SHIKEN02.DAT_003739	render	000BA5		音速を超えるほどの速度	Speed faster than sound	22
+SHIKEN02.DAT_003753	render	000BB5		均整のとれたからだ	A well-proportioned body	18
+SHIKEN02.DAT_003769	render	000BC5		長くて鋭い爪	Long, sharp claws	12
+SHIKEN02.DAT_003779	render	000BD5		敵を震え上がらせる鳴き声	A cry that makes its enemies tremble	24
+SHIKEN02.DAT_003795	render	000C77		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_0037A0	render	000C89		第１０問	Question 10	8
+SHIKEN02.DAT_0037AC	render	000C94		　プロメテウスの速度に{nl}耐えながら攻撃できるのは{nl}誰をおいて他にはいな{keep:01}い？{nl}	Who is the only human who can attack while withstanding the speed of Prometheus?	79
+SHIKEN02.DAT_0037FF	render	000CB1		マ{keep:01}ディ{keep:01}カン・クロウ	Madigan Crow	24
+SHIKEN02.DAT_00381B	render	000CC1		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
+SHIKEN02.DAT_003835	render	000CD1		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ	Rubengartz Hathaway	40
+SHIKEN02.DAT_003861	render	000CE1		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア	Glicken Backfire	38
+SHIKEN02.DAT_00388B	render	000D83		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003896	render	000D95		第１０問	Question 10	8
+SHIKEN02.DAT_0038A2	render	000DA0		　ドラ{keep:01}ゴンナイツの中で{nl}最も隊員数が多い部隊{keep:01}は？{nl}	Which corps has the most members in the Dragon Knights?	56
+SHIKEN02.DAT_0038DE	render	000DBD		風竜隊	Wind Dragon Corps	6
+SHIKEN02.DAT_0038E8	render	000DCD		陸竜隊	Land Dragon Corps	6
+SHIKEN02.DAT_0038F2	render	000DDD		地竜隊	Earth Dragon Corps	6
+SHIKEN02.DAT_0038FC	render	000DED		海竜隊	Sea Dragon Corps	6
+SHIKEN02.DAT_003906	render	000E8F		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003911	render	000EA1		第１０問	Question 10	8
+SHIKEN02.DAT_00391D	render	000EAC		　ドラ{keep:01}ゴンナイツの中で{nl}最も出撃回数の多い部隊{keep:01}は？{nl}	Which corps sorties the most often in the Dragon Knights?	58
+SHIKEN02.DAT_00395B	render	000EC9		陸竜隊	Land Dragon Corps	6
+SHIKEN02.DAT_003965	render	000ED9		地竜隊	Earth Dragon Corps	6
+SHIKEN02.DAT_00396F	render	000EE9		海竜隊	Sea Dragon Corps	6
+SHIKEN02.DAT_003979	render	000EF9		空竜隊	Sky Dragon Corps	6
+SHIKEN02.DAT_003983	render	000F9B		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_00398E	render	000FAD		第１０問	Question 10	8
+SHIKEN02.DAT_00399A	render	000FB8		　エ{keep:01}リート意識の高い{nl}ドラ{keep:01}ゴンナイツの中で比較的気さくで{nl}親しみやすい存在の部隊{keep:01}は？{nl}	Among the elite-minded Dragon Knights, which corps is relatively easygoing and approachable?	95
+SHIKEN02.DAT_0039FD	render	000FD5		陸竜隊	Land Dragon Corps	6
+SHIKEN02.DAT_003A07	render	000FE5		海竜隊	Sea Dragon Corps	6
+SHIKEN02.DAT_003A11	render	000FF5		空竜隊	Sky Dragon Corps	6
+SHIKEN02.DAT_003A1B	render	001005		地竜隊	Earth Dragon Corps	6
+SHIKEN02.DAT_003A25	render	0010A7		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003A30	render	0010B9		第１０問	Question 10	8
+SHIKEN02.DAT_003A3C	render	0010C4		　所属する全ての部下が{nl}彼のためならば命も惜しくないと{nl}{keep:01}慕っている隊長{keep:01}は？{nl}	Which captain is so loved that every man under him would gladly give his life for him?	82
+SHIKEN02.DAT_003A92	render	0010E1		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア	Glicken Backfire	38
+SHIKEN02.DAT_003ABC	render	0010F1		{keep:01}ジョセフ・{keep:01}ロート{keep:01}レック	Joseph Lautrec	31
+SHIKEN02.DAT_003ADF	render	001101		ホルス・サラ{keep:01}シュ{keep:01}タン	Horus Sarashtan	26
+SHIKEN02.DAT_003AFD	render	001111		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
+SHIKEN02.DAT_003B17	render	0011B3		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003B22	render	0011C5		第１０問	Question 10	8
+SHIKEN02.DAT_003B2E	render	0011D0		　グ{keep:01}リッ{keep:01}ケンは何に重きを{nl}置く{keep:01}男？{nl}	What does Glicken value above all?	45
+SHIKEN02.DAT_003B5F	render	0011ED		部下の育成	Training his men	10
+SHIKEN02.DAT_003B6D	render	0011FD		罪を{keep:01}憎んで人を憎まないこと	Hating the sin, not the sinner	29
+SHIKEN02.DAT_003B8E	render	00120D		義理人情	Duty and compassion	8
+SHIKEN02.DAT_003B9A	render	00121D		自己管理	Self-discipline	8
+SHIKEN02.DAT_003BA6	render	0012BF		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003BB1	render	0012D1		第１０問	Question 10	8
+SHIKEN02.DAT_003BBD	render	0012DC		　ドラ{keep:01}ゴンナイツの中で{nl}最も隊員数の少ない部隊{keep:01}は？{nl}	Which corps has the fewest members in the Dragon Knights?	58
+SHIKEN02.DAT_003BFB	render	0012F9		海竜隊	Sea Dragon Corps	6
+SHIKEN02.DAT_003C05	render	001309		地竜隊	Earth Dragon Corps	6
+SHIKEN02.DAT_003C0F	render	001319		空竜隊	Sky Dragon Corps	6
+SHIKEN02.DAT_003C19	render	001329		陸竜隊	Land Dragon Corps	6
+SHIKEN02.DAT_003C23	render	0013CB		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003C2E	render	0013DD		第１０問	Question 10	8
+SHIKEN02.DAT_003C3A	render	0013E8		　ドラ{keep:01}ゴンナイツの中で{nl}最も目立たない部隊{keep:01}は？{nl}	Which corps stands out the least in the Dragon Knights?	54
+SHIKEN02.DAT_003C74	render	001405		陸竜隊	Land Dragon Corps	6
+SHIKEN02.DAT_003C7E	render	001415		水竜隊	Water Dragon Corps	6
+SHIKEN02.DAT_003C88	render	001425		地竜隊	Earth Dragon Corps	6
+SHIKEN02.DAT_003C92	render	001435		海竜隊	Sea Dragon Corps	6
+SHIKEN02.DAT_003C9C	render	0014D7		第{zero:01}問	Question [zer01]	7
+SHIKEN02.DAT_003CA7	render	0014E9		第１０問	Question 10	8
+SHIKEN02.DAT_003CB3	render	0014F4		　ギル{keep:01}ティがバイ{keep:01}キング{nl}{pair}『{indent}{keep:01}バー{keep:01}バン{keep:01}ズ』{dedent}を初陣で撃破したのは{nl}何歳のと{keep:01}き？{nl}	How old was Guilty when he defeated the vikings 'Barbans' in his first battle?	98
+SHIKEN02.DAT_003D19	render	001511		１５歳	Age 15	6
+SHIKEN02.DAT_003D23	render	001521		１７歳	Age 17	6
+SHIKEN02.DAT_003D2D	render	001531		１８歳	Age 18	6
+SHIKEN02.DAT_003D37	render	001541		２１歳	Age 21	6
+SHIKEN02.DAT_003DA1	render	002266		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+SHIKEN02.DAT_003DB8	render	002366		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+SHIKEN02.DAT_003DCF	render	002FA9		{keep:01}セーブします{keep:01}か？	Save your game?	22
+SHIKEN02.DAT_003DE9	render	002FDD		する	Yes	4
+SHIKEN02.DAT_003DF1	render	002FED		しない	No	6

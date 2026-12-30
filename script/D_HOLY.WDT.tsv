@@ -1,9 +1,9 @@
 id	kind	refs	dup	jp	en	bytes
 D_HOLY.WDT_003008	render	0010B0		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 D_HOLY.WDT_00301F	render	0011B0		画像選択エ{keep:01}ラー{pause}	Image selection error	19
-D_HOLY.WDT_003036	render	001DF3		{keep:01}セーブします{keep:01}か？		22
-D_HOLY.WDT_003050	render	001E27		する		4
-D_HOLY.WDT_003058	render	001E37		しない		6
+D_HOLY.WDT_003036	render	001DF3		{keep:01}セーブします{keep:01}か？	Save your game?	22
+D_HOLY.WDT_003050	render	001E27		する	Yes	4
+D_HOLY.WDT_003058	render	001E37		しない	No	6
 D_HOLY.WDT_00306E	render	001F00		{speed:00}地竜エリア	Earth Dragon Area	13
 D_HOLY.WDT_00307F	render	002017		{speed:00}洞窟の出口	Cave Exit	13
 D_HOLY.WDT_003090	render	00212E		{speed:00}空竜エリア	Sky Dragon Area	13

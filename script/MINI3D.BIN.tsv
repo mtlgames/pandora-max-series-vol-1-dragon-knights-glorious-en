@@ -21,7 +21,7 @@ MINI3D.BIN_0003BC	labyrinth			{clear}ギブアップ{xy:1843}{color:02}取消{co
 MINI3D.BIN_0003D8	labyrinth			{clear}左回転{xy:4700}{color:02}右回転{color:07}	{clear}Turn left{xy:4700}{color:02}Turn right{color:07}	24
 MINI3D.BIN_0003F4	labyrinth			{clear}ヘルプ{xy:7400}{color:02}マーク{xy:7412}実行{color:07}	{clear}Help{xy:7400}{color:02}Place{xy:7412}mark{color:07}	32
 MINI3D.BIN_000418	labyrinth			ギブアップしますか？	Do you want to give up?	20
-MINI3D.BIN_000430	labyrinth			はい		4
+MINI3D.BIN_000430	labyrinth			はい	Yes	4
 MINI3D.BIN_000438	labyrinth			{color:06}いいえ{color:07}	{color:06}No{color:07}	12
 MINI3D.BIN_000448	labyrinth			{clear}{color:06}はい{color:07}	{clear}{color:06}Yes{color:07}	12
 MINI3D.BIN_000458	labyrinth			{clear}いいえ	{clear}No	8

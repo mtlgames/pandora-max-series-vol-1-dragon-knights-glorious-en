@@ -110,6 +110,8 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | シベール | Sybel | - | m, carpenter, the old woman's son | |
 | ゴッド・ボーイ | God Boy | - | Guilty's nickname | |
 | バーバンズ | Barbans | - | vikings | |
+| べリアル・シーパス | Belial Seapass | - |  | |
+| グッチ・ガニュエル | Gucci Ganuel | - |  | |
 
 ## Places and organisations
 | JP | EN | max | notes | Avoid |
@@ -177,6 +179,13 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | ババリーニの大樹 | Babarini's Great Tree | - |  | |
 | 猫目亭 | Cat's Eye Inn | - |  | |
 | ニューヨーク | New York | - |  | |
+| 寄宿舎 | dormitory | - |  | |
+| 竜舎 | dragon stables / stables | - |  | |
+| トレーニング・ルーム | training room | - |  | |
+| トレーニング場 | training grounds / training ground | - |  | |
+| 研修所 | training center | - |  | |
+| 資料室 | archives | - |  | |
+| 迷走の森 | Forest of Wandering | - |  | |
 
 ## Dragons and monsters
 | JP | EN | max | notes | Avoid |
@@ -288,5 +297,7 @@ Speaker labels are separate: `tbl/speakers.tsv`.
 | モットー | motto | - |  | |
 | スタンドプレイ | grandstanding | - |  | |
 | 親衛隊 | Bodyguard | - | Billy's gang | |
+| 実地訓練 | field training | - |  | |
+| レムの実 | Lem Fruit | - | item | |
 
 ## Decisions from earlier batches

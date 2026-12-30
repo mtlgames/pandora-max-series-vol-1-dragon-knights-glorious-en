@@ -1,139 +1,139 @@
 id	kind	refs	dup	jp	en	bytes
-SHIKEN03.DAT_0031E0	render	0001FF		第{zero:01}問		7
-SHIKEN03.DAT_0031EB	render	000211		第１０問		8
-SHIKEN03.DAT_0031F7	render	00021C		　{keep:01}カーベクス山から出ない{nl}ことでドラ{keep:01}ゴンたちの平和を守り{nl}我ら人間と共存共栄しているの{keep:01}は？{nl}		101
-SHIKEN03.DAT_003260	render	000239		カイ{keep:01}ザードラ{keep:01}ゴン		22
-SHIKEN03.DAT_00327A	render	000249		{keep:01}シーミストドラ{keep:01}ゴン		24
-SHIKEN03.DAT_003296	render	000259		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー		27
-SHIKEN03.DAT_0032B5	render	000269		ドラ{keep:01}ゴンサウルス		19
-SHIKEN03.DAT_0032CC	render	00030B		第{zero:01}問		7
-SHIKEN03.DAT_0032D7	render	00031D		第１０問		8
-SHIKEN03.DAT_0032E3	render	000328		　ドラ{keep:01}ゴンに子供ができると{nl}その面倒を見たり教育するの{keep:01}は？{nl}		66
-SHIKEN03.DAT_003329	render	000345		ウ{keep:01}イングドラ{keep:01}ゴン{keep:01}キング		31
-SHIKEN03.DAT_00334C	render	000355		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー		27
-SHIKEN03.DAT_00336B	render	000365		バタフライドラ{keep:01}ゴン		21
-SHIKEN03.DAT_003384	render	000375		カイ{keep:01}ザードラ{keep:01}ゴン		22
-SHIKEN03.DAT_00339E	render	000417		第{zero:01}問		7
-SHIKEN03.DAT_0033A9	render	000429		第１０問		8
-SHIKEN03.DAT_0033B5	render	000434		　任期が終わりドラ{keep:01}ゴンナイツを{nl}退団するときドラ{keep:01}ゴンを{nl}{keep:01}カーベクス山のどこに帰{keep:01}す？{nl}		96
-SHIKEN03.DAT_003419	render	000451		ふもとの洞窟		12
-SHIKEN03.DAT_003429	render	000461		頂上		4
-SHIKEN03.DAT_003431	render	000471		地底湖のほとり		14
-SHIKEN03.DAT_003443	render	000481		聖地		4
-SHIKEN03.DAT_00344B	render	000523		第{zero:01}問		7
-SHIKEN03.DAT_003456	render	000535		第１０問		8
-SHIKEN03.DAT_003462	render	000540		　{pair}『{indent}太陽の大虐{keep:01}殺』{dedent}という{nl}事件で何人に及ぶ研修生が殺傷され{keep:01}た？{nl}		76
-SHIKEN03.DAT_0034B2	render	00055D		７人		4
-SHIKEN03.DAT_0034BA	render	00056D		９３人		6
-SHIKEN03.DAT_0034C4	render	00057D		４２３人		8
-SHIKEN03.DAT_0034D0	render	00058D		２０００人		10
-SHIKEN03.DAT_0034DE	render	00062F		第{zero:01}問		7
-SHIKEN03.DAT_0034E9	render	000641		第１０問		8
-SHIKEN03.DAT_0034F5	render	00064C		　{pair}『{indent}{keep:01}ファイナル・{keep:01}ティ{keep:01}アーズ・{nl}セレモ{keep:02}ニー』{dedent}と{keep:01}は？{nl}		71
-SHIKEN03.DAT_003540	render	000669		別れの儀式		10
-SHIKEN03.DAT_00354E	render	000679		ドラ{keep:01}ゴンが{keep:01}死んだときの儀式		32
-SHIKEN03.DAT_003572	render	000689		ドラ{keep:01}ゴンナイツの隊員が{nl}{keep:01}死んだときの儀式		46
-SHIKEN03.DAT_0035A4	render	000699		入隊の儀式		10
-SHIKEN03.DAT_0035B2	render	00073B		第{zero:01}問		7
-SHIKEN03.DAT_0035BD	render	00074D		第１０問		8
-SHIKEN03.DAT_0035C9	render	000758		　ドラ{keep:01}ゴンナイツの隊員は{nl}どのようにしてドラ{keep:01}ゴンを{nl}手にいれるの{keep:01}か？{nl}		79
-SHIKEN03.DAT_00361C	render	000775		大金で買う		10
-SHIKEN03.DAT_00362A	render	000785		前任者から譲り受ける		20
-SHIKEN03.DAT_003642	render	000795		{keep:01}カーベクス山にある聖地を{nl}訪れて自ら手にいれる		49
-SHIKEN03.DAT_003677	render	0007A5		生け捕る		8
-SHIKEN03.DAT_003683	render	000847		第{zero:01}問		7
-SHIKEN03.DAT_00368E	render	000859		第１０問		8
-SHIKEN03.DAT_00369A	render	000864		　ドラ{keep:01}ゴンナイツの隊員の{nl}資格は何歳から得られ{keep:01}る？{nl}		58
-SHIKEN03.DAT_0036D8	render	000881		１３歳		6
-SHIKEN03.DAT_0036E2	render	000891		１５歳		6
-SHIKEN03.DAT_0036EC	render	0008A1		１８歳		6
-SHIKEN03.DAT_0036F6	render	0008B1		１９歳		6
-SHIKEN03.DAT_003700	render	000953		第{zero:01}問		7
-SHIKEN03.DAT_00370B	render	000965		第１０問		8
-SHIKEN03.DAT_003717	render	000970		　ドラ{keep:01}ゴンナイツの{nl}入隊試験の受験料{keep:01}は？{nl}		48
-SHIKEN03.DAT_00374B	render	00098D		無料		4
-SHIKEN03.DAT_003753	render	00099D		１５０{keep:01}ゴールド		17
-SHIKEN03.DAT_003768	render	0009AD		３７５{keep:01}ゴールド		17
-SHIKEN03.DAT_00377D	render	0009BD		５００{keep:01}ゴールド		17
-SHIKEN03.DAT_003792	render	000A5F		第{zero:01}問		7
-SHIKEN03.DAT_00379D	render	000A71		第１０問		8
-SHIKEN03.DAT_0037A9	render	000A7C		　ドラ{keep:01}ゴンナイツ潰しのため{nl}自国の若者を何千人も送り{keep:01}こんできた{nl}のは敵国の一つである何という{keep:01}国？{nl}		107
-SHIKEN03.DAT_003818	render	000A99		オリビア国		10
-SHIKEN03.DAT_003826	render	000AA9		アルガルト国		12
-SHIKEN03.DAT_003836	render	000AB9		トルメニア国		12
-SHIKEN03.DAT_003846	render	000AC9		カグ{keep:01}ランテス国		17
-SHIKEN03.DAT_00385B	render	000B6B		第{zero:01}問		7
-SHIKEN03.DAT_003866	render	000B7D		第１０問		8
-SHIKEN03.DAT_003872	render	000B88		　入試試験のシステムを{nl}大きく変える{keep:01}きっかけと{keep:01}なった{nl}事件{keep:01}は？{nl}		73
-SHIKEN03.DAT_0038BF	render	000BA5		トルメニアの大侵略		18
-SHIKEN03.DAT_0038D5	render	000BB5		太陽の大虐殺		12
-SHIKEN03.DAT_0038E5	render	000BC5		月夜の大悲劇		12
-SHIKEN03.DAT_0038F5	render	000BD5		ドラ{keep:01}ゴンナイツ事件		21
-SHIKEN03.DAT_00390E	render	000C77		第{zero:01}問		7
-SHIKEN03.DAT_003919	render	000C89		第１０問		8
-SHIKEN03.DAT_003925	render	000C94		　入試試験が無料{keep:01}だったのは{nl}何年前ま{keep:01}で？{nl}		48
-SHIKEN03.DAT_003959	render	000CB1		２３年前まで		12
-SHIKEN03.DAT_003969	render	000CC1		４１年前まで		12
-SHIKEN03.DAT_003979	render	000CD1		７３年前まで		12
-SHIKEN03.DAT_003989	render	000CE1		１００年前まで		14
-SHIKEN03.DAT_00399B	render	000D83		第{zero:01}問		7
-SHIKEN03.DAT_0039A6	render	000D95		第１０問		8
-SHIKEN03.DAT_0039B2	render	000DA0		　入試試験に挑戦できるのは{nl}何度ま{keep:01}で？{nl}		43
-SHIKEN03.DAT_0039E1	render	000DBD		１度だけ		8
-SHIKEN03.DAT_0039ED	render	000DCD		２度まで		8
-SHIKEN03.DAT_0039F9	render	000DDD		５度まで		8
-SHIKEN03.DAT_003A05	render	000DED		何度でもいい		12
-SHIKEN03.DAT_003A15	render	000E8F		第{zero:01}問		7
-SHIKEN03.DAT_003A20	render	000EA1		第１０問		8
-SHIKEN03.DAT_003A2C	render	000EAC		　昨年度の受験者数{keep:01}は？{nl}		27
-SHIKEN03.DAT_003A4B	render	000EC9		２２８７名		10
-SHIKEN03.DAT_003A59	render	000ED9		３３３４名		10
-SHIKEN03.DAT_003A67	render	000EE9		５４９３名		10
-SHIKEN03.DAT_003A75	render	000EF9		７８９１名		10
-SHIKEN03.DAT_003A83	render	000F9B		第{zero:01}問		7
-SHIKEN03.DAT_003A8E	render	000FAD		第１０問		8
-SHIKEN03.DAT_003A9A	render	000FB8		　今年のドラ{keep:01}ゴンナイツの{nl}隊員の採用規定人数は何{keep:01}名？{nl}		60
-SHIKEN03.DAT_003ADA	render	000FD5		４名		4
-SHIKEN03.DAT_003AE2	render	000FE5		１３名		6
-SHIKEN03.DAT_003AEC	render	000FF5		２１名		6
-SHIKEN03.DAT_003AF6	render	001005		４９名		6
-SHIKEN03.DAT_003B00	render	0010A7		第{zero:01}問		7
-SHIKEN03.DAT_003B0B	render	0010B9		第１０問		8
-SHIKEN03.DAT_003B17	render	0010C4		　近く{pair}『{indent}暁の三竜{keep:01}士』{dedent}の像が{nl}建設されるのはど{keep:01}こ？{nl}		62
-SHIKEN03.DAT_003B59	render	0010E1		ビビの噴水広場		14
-SHIKEN03.DAT_003B6B	render	0010F1		詩人館		6
+SHIKEN03.DAT_0031E0	render	0001FF		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_0031EB	render	000211		第１０問	Question 10	8
+SHIKEN03.DAT_0031F7	render	00021C		　{keep:01}カーベクス山から出ない{nl}ことでドラ{keep:01}ゴンたちの平和を守り{nl}我ら人間と共存共栄しているの{keep:01}は？{nl}	By never leaving Mount Carbex, who protects the peace of the dragons and lives in harmony with us humans?	101
+SHIKEN03.DAT_003260	render	000239		カイ{keep:01}ザードラ{keep:01}ゴン	Kaiser Dragon	22
+SHIKEN03.DAT_00327A	render	000249		{keep:01}シーミストドラ{keep:01}ゴン	Sea Mist Dragon	24
+SHIKEN03.DAT_003296	render	000259		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー	Dragon Fairy	27
+SHIKEN03.DAT_0032B5	render	000269		ドラ{keep:01}ゴンサウルス	Dragonsaurus	19
+SHIKEN03.DAT_0032CC	render	00030B		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_0032D7	render	00031D		第１０問	Question 10	8
+SHIKEN03.DAT_0032E3	render	000328		　ドラ{keep:01}ゴンに子供ができると{nl}その面倒を見たり教育するの{keep:01}は？{nl}	When dragons have young, who looks after them and teaches them?	66
+SHIKEN03.DAT_003329	render	000345		ウ{keep:01}イングドラ{keep:01}ゴン{keep:01}キング	Wing Dragon King	31
+SHIKEN03.DAT_00334C	render	000355		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー	Dragon Fairy	27
+SHIKEN03.DAT_00336B	render	000365		バタフライドラ{keep:01}ゴン	Butterfly Dragon	21
+SHIKEN03.DAT_003384	render	000375		カイ{keep:01}ザードラ{keep:01}ゴン	Kaiser Dragon	22
+SHIKEN03.DAT_00339E	render	000417		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_0033A9	render	000429		第１０問	Question 10	8
+SHIKEN03.DAT_0033B5	render	000434		　任期が終わりドラ{keep:01}ゴンナイツを{nl}退団するときドラ{keep:01}ゴンを{nl}{keep:01}カーベクス山のどこに帰{keep:01}す？{nl}	When a member's term ends and he leaves the Dragon Knights, where on Mount Carbex does he return his dragon?	96
+SHIKEN03.DAT_003419	render	000451		ふもとの洞窟	The cave at the foot	12
+SHIKEN03.DAT_003429	render	000461		頂上	The summit	4
+SHIKEN03.DAT_003431	render	000471		地底湖のほとり	The shore of the cave lake	14
+SHIKEN03.DAT_003443	render	000481		聖地	The sanctuary	4
+SHIKEN03.DAT_00344B	render	000523		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003456	render	000535		第１０問	Question 10	8
+SHIKEN03.DAT_003462	render	000540		　{pair}『{indent}太陽の大虐{keep:01}殺』{dedent}という{nl}事件で何人に及ぶ研修生が殺傷され{keep:01}た？{nl}	How many trainees were killed or wounded in the incident called the 'Massacre of the Sun'?	76
+SHIKEN03.DAT_0034B2	render	00055D		７人	7 instructors	4
+SHIKEN03.DAT_0034BA	render	00056D		９３人	93 trainees	6
+SHIKEN03.DAT_0034C4	render	00057D		４２３人	423 trainees	8
+SHIKEN03.DAT_0034D0	render	00058D		２０００人	2,000 trainees	10
+SHIKEN03.DAT_0034DE	render	00062F		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_0034E9	render	000641		第１０問	Question 10	8
+SHIKEN03.DAT_0034F5	render	00064C		　{pair}『{indent}{keep:01}ファイナル・{keep:01}ティ{keep:01}アーズ・{nl}セレモ{keep:02}ニー』{dedent}と{keep:01}は？{nl}	What is the 'Final Tears Ceremony'?	71
+SHIKEN03.DAT_003540	render	000669		別れの儀式	A farewell ceremony	10
+SHIKEN03.DAT_00354E	render	000679		ドラ{keep:01}ゴンが{keep:01}死んだときの儀式	A ceremony held when a dragon dies	32
+SHIKEN03.DAT_003572	render	000689		ドラ{keep:01}ゴンナイツの隊員が{nl}{keep:01}死んだときの儀式	A ceremony held when a member of[n]the Dragon Knights dies	46
+SHIKEN03.DAT_0035A4	render	000699		入隊の儀式	A joining ceremony	10
+SHIKEN03.DAT_0035B2	render	00073B		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_0035BD	render	00074D		第１０問	Question 10	8
+SHIKEN03.DAT_0035C9	render	000758		　ドラ{keep:01}ゴンナイツの隊員は{nl}どのようにしてドラ{keep:01}ゴンを{nl}手にいれるの{keep:01}か？{nl}	How do members of the Dragon Knights obtain their dragons?	79
+SHIKEN03.DAT_00361C	render	000775		大金で買う	They buy them for a fortune	10
+SHIKEN03.DAT_00362A	render	000785		前任者から譲り受ける	Their predecessors hand them down	20
+SHIKEN03.DAT_003642	render	000795		{keep:01}カーベクス山にある聖地を{nl}訪れて自ら手にいれる	They visit the sanctuary on Mount[n]Carbex and obtain them themselves	49
+SHIKEN03.DAT_003677	render	0007A5		生け捕る	They capture them alive	8
+SHIKEN03.DAT_003683	render	000847		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_00368E	render	000859		第１０問	Question 10	8
+SHIKEN03.DAT_00369A	render	000864		　ドラ{keep:01}ゴンナイツの隊員の{nl}資格は何歳から得られ{keep:01}る？{nl}	From what age can you qualify as a member of the Dragon Knights?	58
+SHIKEN03.DAT_0036D8	render	000881		１３歳	Age 13	6
+SHIKEN03.DAT_0036E2	render	000891		１５歳	Age 15	6
+SHIKEN03.DAT_0036EC	render	0008A1		１８歳	Age 18	6
+SHIKEN03.DAT_0036F6	render	0008B1		１９歳	Age 19	6
+SHIKEN03.DAT_003700	render	000953		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_00370B	render	000965		第１０問	Question 10	8
+SHIKEN03.DAT_003717	render	000970		　ドラ{keep:01}ゴンナイツの{nl}入隊試験の受験料{keep:01}は？{nl}	What is the exam fee for the Dragon Knights entrance exam?	48
+SHIKEN03.DAT_00374B	render	00098D		無料	Free	4
+SHIKEN03.DAT_003753	render	00099D		１５０{keep:01}ゴールド	150 gold	17
+SHIKEN03.DAT_003768	render	0009AD		３７５{keep:01}ゴールド	375 gold	17
+SHIKEN03.DAT_00377D	render	0009BD		５００{keep:01}ゴールド	500 gold	17
+SHIKEN03.DAT_003792	render	000A5F		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_00379D	render	000A71		第１０問	Question 10	8
+SHIKEN03.DAT_0037A9	render	000A7C		　ドラ{keep:01}ゴンナイツ潰しのため{nl}自国の若者を何千人も送り{keep:01}こんできた{nl}のは敵国の一つである何という{keep:01}国？{nl}	Which enemy nation sent in thousands of its own young people to crush the Dragon Knights?	107
+SHIKEN03.DAT_003818	render	000A99		オリビア国	Olivia	10
+SHIKEN03.DAT_003826	render	000AA9		アルガルト国	Algart	12
+SHIKEN03.DAT_003836	render	000AB9		トルメニア国	Tolmenia	12
+SHIKEN03.DAT_003846	render	000AC9		カグ{keep:01}ランテス国	Kaglantes	17
+SHIKEN03.DAT_00385B	render	000B6B		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003866	render	000B7D		第１０問	Question 10	8
+SHIKEN03.DAT_003872	render	000B88		　入試試験のシステムを{nl}大きく変える{keep:01}きっかけと{keep:01}なった{nl}事件{keep:01}は？{nl}	Which incident greatly changed the entrance exam system?	73
+SHIKEN03.DAT_0038BF	render	000BA5		トルメニアの大侵略	Great Tolmenian Invasion	18
+SHIKEN03.DAT_0038D5	render	000BB5		太陽の大虐殺	Massacre of the Sun	12
+SHIKEN03.DAT_0038E5	render	000BC5		月夜の大悲劇	Tragedy of the Moonlit Night	12
+SHIKEN03.DAT_0038F5	render	000BD5		ドラ{keep:01}ゴンナイツ事件	Dragon Knights Incident	21
+SHIKEN03.DAT_00390E	render	000C77		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003919	render	000C89		第１０問	Question 10	8
+SHIKEN03.DAT_003925	render	000C94		　入試試験が無料{keep:01}だったのは{nl}何年前ま{keep:01}で？{nl}	Until how many years ago was the entrance exam free?	48
+SHIKEN03.DAT_003959	render	000CB1		２３年前まで	Until 23 years ago	12
+SHIKEN03.DAT_003969	render	000CC1		４１年前まで	Until 41 years ago	12
+SHIKEN03.DAT_003979	render	000CD1		７３年前まで	Until 73 years ago	12
+SHIKEN03.DAT_003989	render	000CE1		１００年前まで	Until 100 years ago	14
+SHIKEN03.DAT_00399B	render	000D83		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_0039A6	render	000D95		第１０問	Question 10	8
+SHIKEN03.DAT_0039B2	render	000DA0		　入試試験に挑戦できるのは{nl}何度ま{keep:01}で？{nl}	How many chances do you get to take the entrance exam?	43
+SHIKEN03.DAT_0039E1	render	000DBD		１度だけ	Only 1 chance	8
+SHIKEN03.DAT_0039ED	render	000DCD		２度まで	Up to 2 chances	8
+SHIKEN03.DAT_0039F9	render	000DDD		５度まで	Up to 5 chances	8
+SHIKEN03.DAT_003A05	render	000DED		何度でもいい	As many as you like	12
+SHIKEN03.DAT_003A15	render	000E8F		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003A20	render	000EA1		第１０問	Question 10	8
+SHIKEN03.DAT_003A2C	render	000EAC		　昨年度の受験者数{keep:01}は？{nl}	What was last year's number of examinees?	27
+SHIKEN03.DAT_003A4B	render	000EC9		２２８７名	2,287	10
+SHIKEN03.DAT_003A59	render	000ED9		３３３４名	3,334	10
+SHIKEN03.DAT_003A67	render	000EE9		５４９３名	5,493	10
+SHIKEN03.DAT_003A75	render	000EF9		７８９１名	7,891	10
+SHIKEN03.DAT_003A83	render	000F9B		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003A8E	render	000FAD		第１０問	Question 10	8
+SHIKEN03.DAT_003A9A	render	000FB8		　今年のドラ{keep:01}ゴンナイツの{nl}隊員の採用規定人数は何{keep:01}名？{nl}	What is this year's quota for new members of the Dragon Knights?	60
+SHIKEN03.DAT_003ADA	render	000FD5		４名	4 people	4
+SHIKEN03.DAT_003AE2	render	000FE5		１３名	13 people	6
+SHIKEN03.DAT_003AEC	render	000FF5		２１名	21 people	6
+SHIKEN03.DAT_003AF6	render	001005		４９名	49 people	6
+SHIKEN03.DAT_003B00	render	0010A7		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003B0B	render	0010B9		第１０問	Question 10	8
+SHIKEN03.DAT_003B17	render	0010C4		　近く{pair}『{indent}暁の三竜{keep:01}士』{dedent}の像が{nl}建設されるのはど{keep:01}こ？{nl}	Where are statues of the 'Three Dragoons of Dawn' soon to be built?	62
+SHIKEN03.DAT_003B59	render	0010E1		ビビの噴水広場	Vivi's Fountain Plaza	14
+SHIKEN03.DAT_003B6B	render	0010F1		詩人館	Poets' Hall	6
 SHIKEN03.DAT_003B75	render	001101		サラ{keep:01}シュ{keep:01}タン城		20
 SHIKEN03.DAT_003B8D	render	001111		{keep:01}デュ{keep:01}ポン大公園		20
-SHIKEN03.DAT_003BA5	render	0011B3		第{zero:01}問		7
-SHIKEN03.DAT_003BB0	render	0011C5		第１０問		8
-SHIKEN03.DAT_003BBC	render	0011D0		　{keep:01}ルー{keep:01}ベンガルツの{keep:01}後、{nl}隊長候補なの{keep:01}は？{nl}		54
-SHIKEN03.DAT_003BF6	render	0011ED		{keep:01}バー{keep:01}ナード・{keep:01}カー{keep:01}ニー		32
-SHIKEN03.DAT_003C1A	render	0011FD		マイケル・{keep:01}シュ{keep:01}ワンツ		26
-SHIKEN03.DAT_003C38	render	00120D		マ{keep:01}ディ{keep:01}カン・クロウ		24
-SHIKEN03.DAT_003C54	render	00121D		シグナス・ブライ{keep:01}トン		23
-SHIKEN03.DAT_003C6F	render	0012BF		第{zero:01}問		7
-SHIKEN03.DAT_003C7A	render	0012D1		第１０問		8
-SHIKEN03.DAT_003C86	render	0012DC		　{keep:01}シュ{keep:01}ワンツ家は{nl}親子何代にわ{keep:01}たって空竜隊出{keep:01}身？{nl}		62
-SHIKEN03.DAT_003CC8	render	0012F9		３代		4
-SHIKEN03.DAT_003CD0	render	001309		４代		4
-SHIKEN03.DAT_003CD8	render	001319		７代		4
-SHIKEN03.DAT_003CE0	render	001329		１１代		6
-SHIKEN03.DAT_003CEA	render	0013CB		第{zero:01}問		7
-SHIKEN03.DAT_003CF5	render	0013DD		第１０問		8
-SHIKEN03.DAT_003D01	render	0013E8		　{pair}『{indent}プロメテウ{keep:01}ス』{dedent}は{nl}何ドラ{keep:01}ゴンの変種{keep:01}体？{nl}		59
-SHIKEN03.DAT_003D40	render	001405		ドラ{keep:01}ゴンフライ		17
-SHIKEN03.DAT_003D55	render	001415		スカイドラ{keep:01}ゴン		17
-SHIKEN03.DAT_003D6A	render	001425		ウ{keep:01}イングドラ{keep:01}ゴン		22
-SHIKEN03.DAT_003D84	render	001435		ドラ{keep:01}ゴンサウルス		19
-SHIKEN03.DAT_003D9B	render	0014D7		第{zero:01}問		7
-SHIKEN03.DAT_003DA6	render	0014E9		第１０問		8
-SHIKEN03.DAT_003DB2	render	0014F4		　ホルスがわずかな騎士と{nl}ともにカイ{keep:01}ザードラ{keep:01}ゴンを倒しに{nl}{keep:01}いったとき戦いはどのくらい続い{keep:01}た？{nl}		106
-SHIKEN03.DAT_003E20	render	001511		半日ももたな{keep:01}かっ{keep:01}た。		26
-SHIKEN03.DAT_003E3E	render	001521		２日間		6
-SHIKEN03.DAT_003E48	render	001531		３日３晩		8
-SHIKEN03.DAT_003E54	render	001541		５日間		6
-SHIKEN03.DAT_003EBE	render	002266		画像選択エ{keep:01}ラー{pause}		19
-SHIKEN03.DAT_003ED5	render	002366		画像選択エ{keep:01}ラー{pause}		19
-SHIKEN03.DAT_003EEC	render	002FA9		{keep:01}セーブします{keep:01}か？		22
-SHIKEN03.DAT_003F06	render	002FDD		する		4
-SHIKEN03.DAT_003F0E	render	002FED		しない		6
+SHIKEN03.DAT_003BA5	render	0011B3		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003BB0	render	0011C5		第１０問	Question 10	8
+SHIKEN03.DAT_003BBC	render	0011D0		　{keep:01}ルー{keep:01}ベンガルツの{keep:01}後、{nl}隊長候補なの{keep:01}は？{nl}	Who is a candidate for next captain after Rubengartz?	54
+SHIKEN03.DAT_003BF6	render	0011ED		{keep:01}バー{keep:01}ナード・{keep:01}カー{keep:01}ニー	Bernard Carney	32
+SHIKEN03.DAT_003C1A	render	0011FD		マイケル・{keep:01}シュ{keep:01}ワンツ	Michael Schwantz	26
+SHIKEN03.DAT_003C38	render	00120D		マ{keep:01}ディ{keep:01}カン・クロウ	Madigan Crow	24
+SHIKEN03.DAT_003C54	render	00121D		シグナス・ブライ{keep:01}トン	Cygnus Brighton	23
+SHIKEN03.DAT_003C6F	render	0012BF		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003C7A	render	0012D1		第１０問	Question 10	8
+SHIKEN03.DAT_003C86	render	0012DC		　{keep:01}シュ{keep:01}ワンツ家は{nl}親子何代にわ{keep:01}たって空竜隊出{keep:01}身？{nl}	For how many generations has the Schwantz family been in the Sky Dragon Corps?	62
+SHIKEN03.DAT_003CC8	render	0012F9		３代	3 generations	4
+SHIKEN03.DAT_003CD0	render	001309		４代	4 generations	4
+SHIKEN03.DAT_003CD8	render	001319		７代	7 generations	4
+SHIKEN03.DAT_003CE0	render	001329		１１代	11 generations	6
+SHIKEN03.DAT_003CEA	render	0013CB		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003CF5	render	0013DD		第１０問	Question 10	8
+SHIKEN03.DAT_003D01	render	0013E8		　{pair}『{indent}プロメテウ{keep:01}ス』{dedent}は{nl}何ドラ{keep:01}ゴンの変種{keep:01}体？{nl}	'Prometheus' is a variant of which dragon?	59
+SHIKEN03.DAT_003D40	render	001405		ドラ{keep:01}ゴンフライ	Dragonfly	17
+SHIKEN03.DAT_003D55	render	001415		スカイドラ{keep:01}ゴン	Sky Dragon	17
+SHIKEN03.DAT_003D6A	render	001425		ウ{keep:01}イングドラ{keep:01}ゴン	Wing Dragon	22
+SHIKEN03.DAT_003D84	render	001435		ドラ{keep:01}ゴンサウルス	Dragonsaurus	19
+SHIKEN03.DAT_003D9B	render	0014D7		第{zero:01}問	Question [zer01]	7
+SHIKEN03.DAT_003DA6	render	0014E9		第１０問	Question 10	8
+SHIKEN03.DAT_003DB2	render	0014F4		　ホルスがわずかな騎士と{nl}ともにカイ{keep:01}ザードラ{keep:01}ゴンを倒しに{nl}{keep:01}いったとき戦いはどのくらい続い{keep:01}た？{nl}	When Horus went with just a few knights to slay the Kaiser Dragon, how long did the battle last?	106
+SHIKEN03.DAT_003E20	render	001511		半日ももたな{keep:01}かっ{keep:01}た。	Not even half a day.	26
+SHIKEN03.DAT_003E3E	render	001521		２日間	2 days	6
+SHIKEN03.DAT_003E48	render	001531		３日３晩	3 days and 3 nights	8
+SHIKEN03.DAT_003E54	render	001541		５日間	5 days	6
+SHIKEN03.DAT_003EBE	render	002266		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+SHIKEN03.DAT_003ED5	render	002366		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+SHIKEN03.DAT_003EEC	render	002FA9		{keep:01}セーブします{keep:01}か？	Save your game?	22
+SHIKEN03.DAT_003F06	render	002FDD		する	Yes	4
+SHIKEN03.DAT_003F0E	render	002FED		しない	No	6

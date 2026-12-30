@@ -10,6 +10,6 @@ MF013.DAT_003FAA	render	000A3E		{color:06}{given:00}：{speed:04}{tick}{speed:7F
 MF013.DAT_003FDA	render	000AEA		声をかける間もな{keep:01}かっ{keep:01}た。{speed:05}{tick}{speed:7F}リリス{keep:01}は、{speed:02}{tick}{speed:7F}{nl}輪の１つに{keep:01}乗っかると{speed:02}{tick}{speed:7F}{nl}そのまま消えてし{keep:01}まっ{keep:01}た。{speed:05}{tick}{speed:7F}…{keep:01}まった{keep:01}く、{speed:03}{tick}{speed:7F}{nl}リリスの{keep:01}奴。{speed:05}{tick}{speed:7F}この前といい今回とい{keep:01}い、{speed:04}{tick}{speed:7F}{nl}これ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}役に{keep:01}立ってい{keep:01}るんだか{nl}いな{keep:01}いんだ{keep:01}か、{speed:03}{tick}{speed:7F}わからない{keep:01}じゃない{keep:01}か。{wait}リリスのこと{keep:01}だ、{speed:03}{tick}{speed:7F}またどこかで何か食べ{keep:01}て、{speed:03}{tick}{speed:7F}ケタケタ{keep:01}笑ってるに違いな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}先{keep:01}に、{speed:03}{tick}{speed:7F}教官のところを目指した方が早そうだ{keep:01}な。{wait}		498
 MF013.DAT_004230	render	001947		画像選択エ{keep:01}ラー{pause}		19
 MF013.DAT_004247	render	001A47		画像選択エ{keep:01}ラー{pause}		19
-MF013.DAT_00425E	render	00268A		{keep:01}セーブします{keep:01}か？		22
-MF013.DAT_004278	render	0026BE		する		4
-MF013.DAT_004280	render	0026CE		しない		6
+MF013.DAT_00425E	render	00268A		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF013.DAT_004278	render	0026BE		する	Yes	4
+MF013.DAT_004280	render	0026CE		しない	No	6

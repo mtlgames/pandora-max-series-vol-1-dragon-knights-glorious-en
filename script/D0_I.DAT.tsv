@@ -22,6 +22,6 @@ D0_I.DAT_0029C5	render	000595		もう目的は果たしたし{speed:02}{tick}{sp
 D0_I.DAT_002A7D	render	000662		{keep:02}ふぅ、{speed:04}{tick}{speed:7F}外の空気は新鮮で気持ちいい{keep:01}や。{page}さあ行く{keep:01}か、{speed:04}{tick}{speed:7F}ハルキリアス{keep:01}へ。{speed:05}{tick}{speed:7F}{nl}めざすはドラ{keep:01}ゴンナイツ{keep:01}だ！{wait}		138
 D0_I.DAT_002B6B	render	00134F		画像選択エ{keep:01}ラー{pause}		19
 D0_I.DAT_002B82	render	00144F		画像選択エ{keep:01}ラー{pause}		19
-D0_I.DAT_002B99	render	002092		{keep:01}セーブします{keep:01}か？		22
-D0_I.DAT_002BB3	render	0020C6		する		4
-D0_I.DAT_002BBB	render	0020D6		しない		6
+D0_I.DAT_002B99	render	002092		{keep:01}セーブします{keep:01}か？	Save your game?	22
+D0_I.DAT_002BB3	render	0020C6		する	Yes	4
+D0_I.DAT_002BBB	render	0020D6		しない	No	6

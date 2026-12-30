@@ -22,6 +22,11 @@ GROUPS = {
     "rubbish": [("GRAPH.GRP", r"LL(\d\d(改)?|_4[1-5](_\d+)?)\.DIV", None)],
     "catch": [("DKGD.BIN", r"(CATCH|CYOKOKU\w|LO000)\.TIM", None)],
     "sanagi": [("DKGD.BIN", r"Y00\d\d\.TIM", None), ("DKGD.BIN", r"(MS|YAM)\.FUS", range(99))],
+    # missed by the phase 1 survey, found by looking at every decoded image
+    "sfx": [("GRAPH.GRP", r"(KE00[34]|KK0(0[15-9]|1[0234]|2[56]|3[013-6]|5[346]|6[23]))_0\.DIV", None),
+            ("GRAPH.GRP", r"LO031\.DIV", None)],
+    "logos": [("DKGT.BIN", r"(AP00|DKG640)\.TIM", None), ("DKGD.BIN", r"(Y002|TIT|DR0[04]_0)\.TIM", None),
+              ("DATA.GRP/HARUKI_2.PCK", r"N-827\.DIV", None), ("DATA.GRP/D_HOLY.PCK", r"N-828\.DIV", None)],
     "risutora": [("DKGD.BIN", r"(LI0\d\d|TITL|WINL)\.TIM", None), ("DKGD.BIN", r"(LIFONT[AB]?|LAFONT)\.FUS", range(99))],
 }
 

@@ -1,12 +1,12 @@
 id	kind	refs	dup	jp	en	bytes
-TAKARA.DAT_009FEC	render	0000F1		{color:06}{pair}「{indent}宝{keep:01}箱」{dedent}{color:7F}を手に入れ{keep:01}た！		40
-TAKARA.DAT_00A01E	render	000136		危ない目に会うくらいな{keep:01}ら、{nl}アイテムは諦めよ{keep:01}う。{page}この宝箱は{keep:01}放っておい{keep:01}て、{nl}冒険を続ける{keep:01}ぞ。{wait}		109
-TAKARA.DAT_00A08F	render	000166		{keep:01}こんな所で{nl}時間を取られるわけにはいかない{keep:01}よ。{nl}宝物は諦め{keep:01}て、先を急ご{keep:01}う！{wait}		88
-TAKARA.DAT_00A0EB	render	00018F		{pair}「{indent}よ{keep:01}し、開けてみよ{keep:02}う！」{dedent}{nl}僕{keep:01}は、目の前におかれた{nl}宝箱を調べた…{wait}		81
-TAKARA.DAT_00A140	render	00026F		宝箱に{keep:01}は、{nl}{color:04}赤{color:07}と{color:01}青{color:07}のボ{keep:01}タンが付いてい{keep:01}る。{page}正しい方のボ{keep:01}タンを押せば{nl}宝箱は開{keep:01}き、中の物を取り出せる{nl}ように{keep:01}なって{keep:01}るん{keep:01}だ。{page}さ{keep:01}あ、{keep:01}どっちの色を押そうか{keep:01}な？{page}		199
-TAKARA.DAT_00A20B	render	000281		宝箱に{keep:01}は、{nl}{color:04}赤{color:07}と{color:01}青{color:07}のボ{keep:01}タンが付いてい{keep:01}る。{nl}さ{keep:01}あ、{keep:01}どっちの色を押そうか{keep:01}な？{page}		104
-TAKARA.DAT_00A277	render	0002A9		{color:04}赤{color:7F}		8
-TAKARA.DAT_00A283	render	0002B9		{color:01}青{color:7F}		8
+TAKARA.DAT_009FEC	render	0000F1		{color:06}{pair}「{indent}宝{keep:01}箱」{dedent}{color:7F}を手に入れ{keep:01}た！	Got [c6]"Treasure Chest"[/c]!	40
+TAKARA.DAT_00A01E	render	000136		危ない目に会うくらいな{keep:01}ら、{nl}アイテムは諦めよ{keep:01}う。{page}この宝箱は{keep:01}放っておい{keep:01}て、{nl}冒険を続ける{keep:01}ぞ。{wait}	If it means getting into danger, I'd rather give up on the item.[page]I'll leave this chest alone and get on with the adventure.	109
+TAKARA.DAT_00A08F	render	000166		{keep:01}こんな所で{nl}時間を取られるわけにはいかない{keep:01}よ。{nl}宝物は諦め{keep:01}て、先を急ご{keep:01}う！{wait}	I can't afford to waste time in a place like this. I'll give up on the treasure and hurry on!	88
+TAKARA.DAT_00A0EB	render	00018F		{pair}「{indent}よ{keep:01}し、開けてみよ{keep:02}う！」{dedent}{nl}僕{keep:01}は、目の前におかれた{nl}宝箱を調べた…{wait}	"All right, let's open it!"[n]I examined the treasure chest in front of me...	81
+TAKARA.DAT_00A140	render	00026F		宝箱に{keep:01}は、{nl}{color:04}赤{color:07}と{color:01}青{color:07}のボ{keep:01}タンが付いてい{keep:01}る。{page}正しい方のボ{keep:01}タンを押せば{nl}宝箱は開{keep:01}き、中の物を取り出せる{nl}ように{keep:01}なって{keep:01}るん{keep:01}だ。{page}さ{keep:01}あ、{keep:01}どっちの色を押そうか{keep:01}な？{page}	The chest has a [c4]red[/c] button and a [c1]blue[/c] button.[page]Press the right one, and the chest opens so I can take out what's inside.[page]Now, which color should I press?	199
+TAKARA.DAT_00A20B	render	000281		宝箱に{keep:01}は、{nl}{color:04}赤{color:07}と{color:01}青{color:07}のボ{keep:01}タンが付いてい{keep:01}る。{nl}さ{keep:01}あ、{keep:01}どっちの色を押そうか{keep:01}な？{page}	The chest has a [c4]red[/c] button and a [c1]blue[/c] button. Now, which color should I press?	104
+TAKARA.DAT_00A277	render	0002A9		{color:04}赤{color:7F}	Red	8
+TAKARA.DAT_00A283	render	0002B9		{color:01}青{color:7F}	Blue	8
 TAKARA.DAT_00A28F	render	0002C9		{keep:01}やっぱ{keep:01}り、やめる		22
 TAKARA.DAT_00A2A9	render	000328		宝箱に{keep:01}は、{nl}不思議な模様が刻まれてい{keep:01}る。{nl}この模様の形に{keep:01}よっ{keep:01}て、{nl}仕掛けられたワナの種類が分か{keep:01}るん{keep:01}だ。{wait}模様による{keep:01}と、た{keep:01}ぶん{nl}この宝箱に仕掛けられたワナは{nl}		180
 TAKARA.DAT_00A361	render	00036A		だ{keep:01}な。{page}開けても大丈夫なのか{keep:01}な？{wait}		40
@@ -21,7 +21,7 @@ TAKARA.DAT_00A425	render	000416		{color:04}“ＴＰ吸収”{color:07}		18
 TAKARA.DAT_00A43B	render	000451		宝箱に{keep:01}は、{nl}{color:04}赤{color:07}と{color:01}青{color:07}と{color:06}黄色{color:07}のボ{keep:01}タンが付いてい{keep:01}る。{page}正しいボ{keep:01}タンを押せば宝箱は開{keep:01}き、{nl}中の物を取り出せるように{nl}{keep:01}なって{keep:01}るん{keep:01}だ。{page}どの色を押そうか{keep:01}な？{wait}		191
 TAKARA.DAT_00A4FE	render	000463		宝箱に{keep:01}は、{nl}{color:04}赤{color:07}と{color:01}青{color:07}と{color:06}黄色{color:07}のボ{keep:01}タンが付いてい{keep:01}る。{page}どの色を押そうか{keep:01}な？{wait}		100
 TAKARA.DAT_00A566	render	00048B		{leading:05}{color:04}赤{color:7F}		11
-TAKARA.DAT_00A575	render	00049B		{color:01}青{color:7F}		8
+TAKARA.DAT_00A575	render	00049B		{color:01}青{color:7F}	Blue	8
 TAKARA.DAT_00A581	render	0004AB		{color:06}黄{color:7F}		8
 TAKARA.DAT_00A58D	render	0004BB		{keep:01}やっぱ{keep:01}り、やめる		22
 TAKARA.DAT_00A5A7	render	0004DC		宝箱に{keep:01}は、{nl}全く仕掛けが無いみたい{keep:01}だ。{nl}早{keep:01}速、開けてみる{keep:01}ぞ。{wait}		74
@@ -42,7 +42,7 @@ TAKARA.DAT_00AA9F	render	0007A9		宝箱に{keep:01}は、{nl}{color:04}赤{color
 TAKARA.DAT_00ABB4	render	0007BB		宝箱に{keep:01}は、{nl}{color:04}赤{color:07}と{color:01}青{color:07}のボ{keep:01}タンが付いてい{keep:01}る。{nl}…あ{keep:01}れ!?{nl}この宝{keep:01}箱、{nl}いつもより大きい気がする{keep:01}ぞ？{wait}ま{keep:01}あ、いい{keep:01}か！{nl}ボ{keep:01}タンを押してみよ{keep:01}う！{wait}		176
 TAKARA.DAT_00AC68	render	0007DC		赤		2
 TAKARA.DAT_00AC6E	render	0007EC		青		2
-TAKARA.DAT_00AC74	render	0007FC		{keep:01}やっぱりやめる		17
+TAKARA.DAT_00AC74	render	0007FC		{keep:01}やっぱりやめる	On second thought, no	17
 TAKARA.DAT_00AC89	render	000856		僕は{nl}{color:04}赤{color:07}のボ{keep:01}タンを押し{keep:01}た。{wait}		40
 TAKARA.DAT_00ACB5	render	0008BC		僕は{nl}{color:01}青{color:07}のボ{keep:01}タンを押し{keep:01}た。{wait}		40
 TAKARA.DAT_00ACE1	render	000922		僕は{nl}{color:06}黄色{color:07}のボ{keep:01}タンを押し{keep:01}た。{wait}		42
@@ -67,17 +67,17 @@ TAKARA.DAT_00B301	render	00119B		{keep:03}うーん、どの鍵を使おう{keep
 TAKARA.DAT_00B327	render	0012F7		太陽の鍵	Sun Key	8
 TAKARA.DAT_00B333	render	00132A		月の鍵	Moon Key	6
 TAKARA.DAT_00B33D	render	00135D		星の鍵	Star Key	6
-TAKARA.DAT_00B347	render	00136D		{keep:01}やっぱりやめる		17
+TAKARA.DAT_00B347	render	00136D		{keep:01}やっぱりやめる	On second thought, no	17
 TAKARA.DAT_00B35C	render	001394		{leading:05}太陽の鍵		11
 TAKARA.DAT_00B36B	render	0013A4		月の鍵	Moon Key	6
 TAKARA.DAT_00B375	render	0013B4		星の鍵	Star Key	6
-TAKARA.DAT_00B37F	render	0013C4		{keep:01}やっぱりやめる		17
+TAKARA.DAT_00B37F	render	0013C4		{keep:01}やっぱりやめる	On second thought, no	17
 TAKARA.DAT_00B394	render	00144F		{keep:01}今、僕が{keep:01}持っている鍵{keep:01}は、{nl}		35
 TAKARA.DAT_00B3BB	render	00148C		{color:06}太陽の鍵{color:7F}		14
 TAKARA.DAT_00B3CD	render	0014D0		{color:06}月の鍵{color:7F}		12
 TAKARA.DAT_00B3DD	render	001514		{color:06}星の鍵{color:7F}		12
 TAKARA.DAT_00B3ED	render	00151F		だけ{keep:01}だ。{nl}この鍵を{keep:01}使ってみよ{keep:01}う。{wait}		43
-TAKARA.DAT_00B41C	render	001C89		これでＯＫ		10
+TAKARA.DAT_00B41C	render	001C89		これでＯＫ	These will do	10
 TAKARA.DAT_00B42A	render	001C99		{keep:01}やっぱり変える		17
 TAKARA.DAT_00B43F	render	001E55		{pair}「{indent}うれしいな～{keep:01}～！ありがとう{keep:02}～！」{dedent}{nl}{keep:01}しゃべる宝箱{keep:01}は、本当に嬉しそう{keep:01}だ。{nl}{pair}「{indent}{keep:01}じゃあね{keep:01}～、そうだな～{nl}{color:04}＜仕掛け＞{color:07}で遊ぼう{keep:02}か！」{dedent}		164
 TAKARA.DAT_00B4E7	render	002006		は{nl}{decimal:22}のダ{keep:01}メージを受け{keep:01}た。{page}		35
@@ -222,6 +222,6 @@ TAKARA.DAT_00D97C	render	007E3F		{clear}{xy16:00000000}{color:03}Ｒ１{color:7F
 TAKARA.DAT_00D9A0	render	007E79		で{keep:01}も、多すぎて持ち切れない{keep:01}や。{nl}しかたがな{keep:01}い、あきらめよ{keep:01}う。{wait}		74
 TAKARA.DAT_00DA4E	render	008ACA		画像選択エ{keep:01}ラー{pause}		19
 TAKARA.DAT_00DA65	render	008BCA		画像選択エ{keep:01}ラー{pause}		19
-TAKARA.DAT_00DA7C	render	00980D		{keep:01}セーブします{keep:01}か？		22
-TAKARA.DAT_00DA96	render	009841		する		4
-TAKARA.DAT_00DA9E	render	009851		しない		6
+TAKARA.DAT_00DA7C	render	00980D		{keep:01}セーブします{keep:01}か？	Save your game?	22
+TAKARA.DAT_00DA96	render	009841		する	Yes	4
+TAKARA.DAT_00DA9E	render	009851		しない	No	6

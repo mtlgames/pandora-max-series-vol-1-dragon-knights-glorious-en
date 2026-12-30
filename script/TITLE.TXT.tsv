@@ -1,6 +1,6 @@
 id	kind	refs	dup	jp	en	bytes
 TITLE.TXT_000000	title			１章・妖精の少女	Chapter 1: The Fairy Girl	16
-TITLE.TXT_000012	title			１章・２週間前…	Chapter 1: Two Weeks Earlier...	16
+TITLE.TXT_000012	title			１章・２週間前…	Chapter 1: 2 Weeks Earlier...	16
 TITLE.TXT_000024	title			１章・旅立ち！	Chapter 1: Setting Out!	14
 TITLE.TXT_000034	title			１章・夢の前の清算	Chapter 1: Settling Up Before the Dream	18
 TITLE.TXT_000048	title			１章・夢の前の屈辱	Chapter 1: Humiliation Before the Dream	18
@@ -9,14 +9,14 @@ TITLE.TXT_000074	title			１章・サハギンの洞窟前	Chapter 1: Outside th
 TITLE.TXT_00008C	title			１章・サハギンの洞窟内	Chapter 1: Inside the Sahagin Cave	22
 TITLE.TXT_0000A4	title			１章・さらばボーヘイム（くもりなき出発）	Chapter 1: Farewell, Boheim (A Clear Start)	40
 TITLE.TXT_0000CE	title			１章・さらばボーヘイム（封印された宝箱）	Chapter 1: Farewell, Boheim (Sealed Chest)	40
-TITLE.TXT_0000F8	title			１章・さらばボーヘイム（箱の中身は…？）	Chapter 1: Farewell, Boheim (In the Box...?)	40
-TITLE.TXT_000122	title			１章・さらばボーヘイム（美少女は食い逃げ犯）	Chapter 1: Farewell, Boheim (Dashing Diner)	44
+TITLE.TXT_0000F8	title			１章・さらばボーヘイム（箱の中身は…？）	Chapter 1: Farewell, Boheim (What's Inside?)	40
+TITLE.TXT_000122	title			１章・さらばボーヘイム（美少女は食い逃げ犯）	Chapter 1: Farewell, Boheim (Dine and Dash)	44
 TITLE.TXT_000150	title			１章・さらばボーヘイム（失った父の志）	Chapter 1: Farewell, Boheim (Dad's Lost Gift)	38
 TITLE.TXT_000178	title			１章・さらばボーヘイム（争いを避けて）	Chapter 1: Farewell, Boheim (Fight Avoided)	38
 TITLE.TXT_0001A0	title			１章・さらばボーヘイム（屈辱を背に）	Chapter 1: Farewell, Boheim (Bearing Shame)	36
-TITLE.TXT_0001C6	title			１章・さらばボーヘイム（もう一押しの勇気）	Chapter 1: Farewell, Boheim (One Brave Push)	42
+TITLE.TXT_0001C6	title			１章・さらばボーヘイム（もう一押しの勇気）	Chapter 1: Farewell, Boheim (More Courage)	42
 TITLE.TXT_0001F2	title			１章・さらばボーヘイム（下山）	Chapter 1: Farewell, Boheim (The Descent)	30
-TITLE.TXT_000212	title			１章・さらばライアン二等兵（エンディング１５）	Chapter 1: Farewell Private Ryan (Ending 15)	46
+TITLE.TXT_000212	title			１章・さらばライアン二等兵（エンディング１５）	Chapter 1: Farewell, Pvt. Ryan (Ending 15)	46
 TITLE.TXT_000242	title			１章・さらばボーヘイム（探索を打ち切って）	Chapter 1: Farewell, Boheim (Search Halted)	42
 TITLE.TXT_00026E	title			１章・さらばボーヘイム（探索完了！）	Chapter 1: Farewell, Boheim (Search Done!)	36
 TITLE.TXT_000294	title			２章・ハルキリアス全図	Chapter 2: Full Map of Harkilias	22
@@ -25,8 +25,8 @@ TITLE.TXT_0002C6	title			２章・竜の声を聞いて	Chapter 2: Hearing the D
 TITLE.TXT_0002DC	title			２章・ブルーグラス（到着初日）	Chapter 2: Blue Grass (Day 1)	30
 TITLE.TXT_0002FC	title			２章・スラムの若き帝王（エンディング０６）	Chapter 2: Young Slum King (Ending 06)	42
 TITLE.TXT_000328	title			２章・閉ざされた前途	Chapter 2: The Way Ahead Is Closed	20
-TITLE.TXT_00033E	title			２章・きっとこの子も（エンディング０１）	Chapter 2: Surely This Child, Too (Ending 01)	40
-TITLE.TXT_000368	title			２章・怪獣王ここにあり（エンディング０２）	Chapter 2: Monster King Is Here (Ending 02)	42
+TITLE.TXT_00033E	title			２章・きっとこの子も（エンディング０１）	Chapter 2: My Son Will Dream Too (Ending 01)	40
+TITLE.TXT_000368	title			２章・怪獣王ここにあり（エンディング０２）	Chapter 2: Hail the Monster King (Ending 02)	42
 TITLE.TXT_000394	title			２章・子供も伴侶も…（エンディング０３）	Chapter 2: No Child, No Spouse... (Ending 03)	40
 TITLE.TXT_0003BE	title			２章・文通の末に（エンディング０８）	Chapter 2: After Many Letters (Ending 08)	36
 TITLE.TXT_0003E4	title			２章・名店ブルーグラス（エンディング０５）	Chapter 2: The Famous Blue Grass (Ending 05)	42
@@ -41,7 +41,7 @@ TITLE.TXT_0004C2	title			３章・ヴィゴの岸壁	Chapter 3: Vigo Cliffs	18
 TITLE.TXT_0004D6	title			３章・タッタリア遺跡	Chapter 3: Tattaria Ruins	20
 TITLE.TXT_0004EC	title			３章・キロックリフの森	Chapter 3: Kirocliff Forest	22
 TITLE.TXT_000504	title			３章・完	Chapter 3: End	8
-TITLE.TXT_00050E	title			３章・壊れた連帯（エンディング２３）	Chapter 3: Broken Solidarity (Ending 23)	36
+TITLE.TXT_00050E	title			３章・壊れた連帯（エンディング２３）	Chapter 3: Broken Bonds (Ending 23)	36
 TITLE.TXT_000534	title			３章・不良リベンジ（エンディング１０）	Chapter 3: The Punks' Revenge (Ending 10)	38
 TITLE.TXT_00055C	title			３章・逆襲のマディガン（エンディング１８）	Chapter 3: Madigan Strikes Back (Ending 18)	42
 TITLE.TXT_000588	title			３章・最悪だ…（エンディング１７）	Chapter 3: This Is the Worst... (Ending 17)	34
@@ -55,14 +55,14 @@ TITLE.TXT_000662	title			最終章・竜を駆る男たち（エンディング�
 TITLE.TXT_00068E	title			最終章・さらばパトリシア（エンディング０７）	Final Chapter: Goodbye, Patricia (Ending 07)	44
 TITLE.TXT_0006BC	title			最終章・パトリシアの勇者（エンディング２４）	Final Chapter: Patricia's Hero (Ending 24)	44
 TITLE.TXT_0006EA	title			最終章・リリスを待つ日々（エンディング１９）	Final Chapter: Waiting for Lilith (Ending 19)	44
-TITLE.TXT_000718	title			最終章・ポーチェの笑顔に（エンディング０４）	Final Chapter: To Porche's Smile (Ending 04)	44
+TITLE.TXT_000718	title			最終章・ポーチェの笑顔に（エンディング０４）	Final Chapter: Porche's Smile (Ending 04)	44
 TITLE.TXT_000746	title			最終章・マリアンとの家庭（エンディング１２）	Final Chapter: Home with Marian (Ending 12)	44
-TITLE.TXT_000774	title			最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina's Fiery Love (Ending 25)	44
+TITLE.TXT_000774	title			最終章・ティナの熱烈求愛（エンディング２５）	Final Chapter: Tina Won't Quit (Ending 25)	44
 TITLE.TXT_0007A2	title			最終章・ポーチェとの旅立ち（エンディング１４）	Final Chapter: Off with Porche (Ending 14)	46
 TITLE.TXT_0007D2	title			最終章・仲間と共に（エンディング０９）	Final Chapter: With My Friends (Ending 09)	38
 TITLE.TXT_0007FA	title			最終章・窮鼠のひと噛み	Final Chapter: A Cornered Rat's Bite	22
 TITLE.TXT_000812	title			最終章・雑草の実力	Final Chapter: The Strength of Weeds	18
-TITLE.TXT_000826	title			最終章・超える者の名	Final Chapter: Name of One Who Surpasses	20
+TITLE.TXT_000826	title			最終章・超える者の名	Final Chapter: The Victor's Name	20
 TITLE.TXT_00083C	title			１章・親友グーリコ	Chapter 1: My Best Friend Gooriko	18
 TITLE.TXT_000850	title			２章・熱い男（ホテルローズロッサ）	Chapter 2: The Fiery Man (Hotel Rosa Rossa)	34
 TITLE.TXT_000874	title			２章・冷たい男（猫目亭）	Chapter 2: The Cold Man (Cat's Eye Inn)	24
@@ -99,7 +99,7 @@ TITLE.TXT_000BA6	title		TITLE.TXT_0004D6	３章・タッタリア遺跡	Chapter 
 TITLE.TXT_000BBC	title		TITLE.TXT_0004EC	３章・キロックリフの森	Chapter 3: Kirocliff Forest	22
 TITLE.TXT_000BD4	title		TITLE.TXT_0005F8	最終章・いざ、聖地へ！	Final Chapter: On to the Sanctuary!	22
 TITLE.TXT_000BEC	title		TITLE.TXT_000610	最終章・ドラゴンの聖地	Final Chapter: Dragon Sanctuary	22
-TITLE.TXT_000C04	title			最終章・ホルスとの誓い	Final Chapter: The Vow with Horus	22
+TITLE.TXT_000C04	title			最終章・ホルスとの誓い	Final Chapter: The Vow We Made with Horus	22
 TITLE.TXT_000C1C	title			最終章・日曜日の朝	Final Chapter: Sunday Morning	18
 TITLE.TXT_000C30	title			最終章・ソウルラバーズ	Final Chapter: Soul Lovers	22
 TITLE.TXT_000C48	title			１章・完	Chapter 1: End	8

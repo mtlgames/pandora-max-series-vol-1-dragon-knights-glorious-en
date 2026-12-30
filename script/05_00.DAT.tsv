@@ -144,6 +144,6 @@ id	kind	refs	dup	jp	en	bytes
 05_00.DAT_00E25B	render	0037EC		カグ{keep:01}ランテスを後にし{keep:01}た。{spacing:01}{wait}こうし{keep:01}て、{speed:03}{tick}{speed:7F}また１人の青年が旅{keep:01}立ってい{keep:01}く。{page}ビ{keep:01}リーもまた彼の人生においては主役{nl}なの{keep:01}だ。{page}この世に生まれた人の数だ{keep:01}け、{speed:03}{tick}{speed:7F}物語はある{nl}のだか{keep:01}ら。{wait}		212
 05_00.DAT_00E393	render	004773		画像選択エ{keep:01}ラー{pause}		19
 05_00.DAT_00E3AA	render	004873		画像選択エ{keep:01}ラー{pause}		19
-05_00.DAT_00E3C1	render	0054B6		{keep:01}セーブします{keep:01}か？		22
-05_00.DAT_00E3DB	render	0054EA		する		4
-05_00.DAT_00E3E3	render	0054FA		しない		6
+05_00.DAT_00E3C1	render	0054B6		{keep:01}セーブします{keep:01}か？	Save your game?	22
+05_00.DAT_00E3DB	render	0054EA		する	Yes	4
+05_00.DAT_00E3E3	render	0054FA		しない	No	6

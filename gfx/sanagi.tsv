@@ -1,0 +1,24 @@
+image	jp	en	rects	font	size	fill	line	align	note
+DKGD.BIN/Y0000.TIM	闇|闇|闇|闇	DARK|DARK|DARK|DARK	all						four sizes, one in each 128x128 quadrant
+DKGD.BIN/Y0001.TIM	私は、誰だ…	Who|am I...?	all						"Who" red as the original 誰; vertical set as two lines
+DKGD.BIN/Y0002.TIM	ここは、どこだ…	Where is this...?	all						-
+DKGD.BIN/Y0003.TIM	闇	DARK	all						-
+DKGD.BIN/Y0004.TIM	闇（タイル）	DARK (tiled)	all						-
+DKGD.BIN/Y0005.TIM	闇（タイル）	DARK (tiled)	all						-
+DKGD.BIN/Y0006.TIM	-	-	all						keep: 3D art of a bed, no text
+DKGD.BIN/Y0007.TIM	-	-	all						keep: 3D art of a desk, no text
+DKGD.BIN/Y0008.TIM	五感を直撃する圧倒的恐怖|恐怖	Assaulting your senses:|PURE TERROR|TERROR	all						two halves slide in; last block is the zoomed copy of the last word
+DKGD.BIN/Y0009.TIM	ダク	THUD!	all						sound effect over the desk; reading uncertain
+DKGD.BIN/Y0010.TIM	闇にすべてを委ねるのだ。そうすれば…とても楽になる。	Surrender everything to the darkness.|Then... you will find such peace.	all						-
+DKGD.BIN/Y0011.TIM	精神をゆっくりと浸食していく闇の恐怖。|縦横無尽に張り巡らされたトリックを|あなたは解くことができるか…。|二転三転する先の見えない恐怖と真実。|真実が見えてくればくるほど、|きっとあなたは後悔し、絶望する。	Darkness slowly eats away at your mind.|Its tricks are woven through every corner.|Can you solve them all...?|Twist upon twist: unseen terror and truth.|And the more of the truth you see,|the more surely you will regret and despair.	all						lines turned a quarter to keep the six columns that fade in right to left
+DKGD.BIN/Y0012.TIM	2000年、春、あなたの元にとっておきの恐怖を…	Spring 2000: a very special terror|is coming to you...	all						-
+DKGD.BIN/MS.FUS#0	完全な密室に閉じこめられた|記憶のないあなた…	Trapped in a perfectly sealed room,|with no memory of who you are...	all						swirl frame 1 of MS.FUS#3
+DKGD.BIN/MS.FUS#1	完全な密室に閉じこめられた|記憶のないあなた…	Trapped in a perfectly sealed room,|with no memory of who you are...	all						swirl frame 2
+DKGD.BIN/MS.FUS#2	完全な密室に閉じこめられた|記憶のないあなた…	Trapped in a perfectly sealed room,|with no memory of who you are...	all						swirl frame 3
+DKGD.BIN/MS.FUS#3	完全な密室に閉じこめられた|記憶のないあなた…	Trapped in a perfectly sealed room,|with no memory of who you are...	all						-
+DKGD.BIN/YAM.FUS#0	闇が…すべてを包み込む。	Darkness... swallows all.	all						drip frame 1 of YAM.FUS#5
+DKGD.BIN/YAM.FUS#1	闇が…すべてを包み込む。	Darkness... swallows all.	all						drip frame 2
+DKGD.BIN/YAM.FUS#2	闇が…すべてを包み込む。	Darkness... swallows all.	all						drip frame 3
+DKGD.BIN/YAM.FUS#3	闇が…すべてを包み込む。	Darkness... swallows all.	all						drip frame 4
+DKGD.BIN/YAM.FUS#4	闇が…すべてを包み込む。	Darkness... swallows all.	all						drip frame 5
+DKGD.BIN/YAM.FUS#5	闇が…すべてを包み込む。	Darkness... swallows all.	all						-

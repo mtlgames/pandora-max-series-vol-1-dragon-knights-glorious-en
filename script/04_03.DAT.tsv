@@ -322,12 +322,12 @@ id	kind	refs	dup	jp	en	bytes
 04_03.DAT_01999E	render	0090AC		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}…{keep:01}悩んで{keep:01}なんかいる{keep:01}もん{keep:01}か。{speed:05}{tick}{speed:7F}{nl}うれしく{keep:01}て、{speed:04}{tick}{speed:7F}涙が止まらな{keep:01}いんだ{keep:01}よ。{page}{keep:01}みん{keep:01}な、{speed:04}{tick}{speed:7F}ありがと{keep:01}う。{speed:05}{tick}{speed:7F}一緒に行こ{keep:01}う。{speed:05}{tick}{speed:7F}{page}僕{keep:01}は、{speed:03}{tick}{speed:7F}バムルの子が大きくなるま{keep:01}で、{speed:04}{tick}{speed:7F}{nl}ドラ{keep:01}ゴンスレイ{keep:01}ヤーから守るために{speed:02}{tick}{speed:7F}放浪の{nl}旅を続け{keep:01}るん{keep:01}だ。{page}{keep:01}みんながいてくれれ{keep:01}ば、{speed:04}{tick}{speed:7F}{keep:01}こんなに心強い{nl}ことはない{keep:01}よ。{speed:05}{tick}{speed:7F}ありがと{keep:02}う！」{dedent}{wait}		437
 04_03.DAT_019B57	render	00918E		僕たちは港に行{keep:01}き、{speed:04}{tick}{speed:7F}そのまま海を越えて{nl}他の国へ行くことにし{keep:01}た。{speed:05}{tick}{speed:7F}{nl}パトリシアの案{keep:01}だっ{keep:01}た。{wait}{spacing:00}確か{keep:01}に、{speed:03}{tick}{speed:7F}その方が敵に襲われにくい{keep:01}し、{speed:04}{tick}{speed:7F}空竜隊{spacing:01}{nl}と海竜隊の追撃を逃れるためでも{keep:01}あっ{keep:01}た。{page}他国に逃げてしまえ{keep:01}ば、{speed:04}{tick}{speed:7F}ドラ{keep:01}ゴンナイツは{nl}手を出せないはず{keep:01}だ。{wait}		313
 04_03.DAT_019C94	render	009212		こうし{keep:01}て、{speed:04}{tick}{speed:7F}僕たちの長い放浪の旅は幕を{nl}開け{keep:01}た。{pause}この{keep:01}先、{speed:03}{tick}{speed:7F}{keep:01}どんな困難が待ちうけて{nl}いるの{keep:01}か、{speed:04}{tick}{speed:7F}それは誰にもわからな{keep:01}い。{wait}で{keep:01}も、{speed:04}{tick}{speed:7F}{keep:01}どんなことにも僕は立ち向{keep:01}かって{nl}いけ{keep:01}る。{page}{spacing:00}{keep:01}だっ{keep:01}て、{speed:04}{tick}{speed:7F}{keep:01}こんなに素晴らしい仲間たちが一緒に{spacing:01}{nl}いるのだから{keep:01}…。{wait}		314
-04_03.DAT_019DD2	render	009424		現在の状態から{keep:01}データ{keep:01}ロードせずに{nl}{pair}『{indent}はじめか{keep:01}ら』{dedent}を選ぶ{keep:01}か、今{keep:01}セーブし{keep:01}て、{nl}後で改めて{keep:01}データ{keep:01}ロードする{keep:01}と、{nl}以下の情報を引き継い{keep:01}で、{nl}{keep:01}ゲームを始めからプレイできま{keep:01}す。{wait}{color:06}・{keep:01}キャラク{keep:01}ターのパラ{keep:01}メータ{nl}・一部を除くアイテ{keep:01}ム、装備品{nl}・所持金{nl}・ミニ{keep:01}ゲー{keep:01}ム、詩人{keep:01}館、絵描きどころの内容{color:7F}{wait}		345
-04_03.DAT_019F2F	render	009463		{keep:01}セーブしてタイトルへ		23
-04_03.DAT_019F4A	render	009473		{keep:01}ロードして再挑戦		19
-04_03.DAT_019F61	render	009483		{keep:01}セーブせずにタイトルへ		25
+04_03.DAT_019DD2	render	009424		現在の状態から{keep:01}データ{keep:01}ロードせずに{nl}{pair}『{indent}はじめか{keep:01}ら』{dedent}を選ぶ{keep:01}か、今{keep:01}セーブし{keep:01}て、{nl}後で改めて{keep:01}データ{keep:01}ロードする{keep:01}と、{nl}以下の情報を引き継い{keep:01}で、{nl}{keep:01}ゲームを始めからプレイできま{keep:01}す。{wait}{color:06}・{keep:01}キャラク{keep:01}ターのパラ{keep:01}メータ{nl}・一部を除くアイテ{keep:01}ム、装備品{nl}・所持金{nl}・ミニ{keep:01}ゲー{keep:01}ム、詩人{keep:01}館、絵描きどころの内容{color:7F}{wait}	If you choose "New Game" now without loading any data, or save now and load that data later, you can play the game from the beginning with the following carried over.[wait][c6]- Character stats[n]- Items and equipment, with some exceptions[n]- Money[n]- Progress in the minigames, the Poets' Hall and the painter's place	345
+04_03.DAT_019F2F	render	009463		{keep:01}セーブしてタイトルへ	Save and go to title	23
+04_03.DAT_019F4A	render	009473		{keep:01}ロードして再挑戦	Load and try again	19
+04_03.DAT_019F61	render	009483		{keep:01}セーブせずにタイトルへ	Go to title without saving	25
 04_03.DAT_019FF0	render	00A21B		画像選択エ{keep:01}ラー{pause}		19
 04_03.DAT_01A007	render	00A31B		画像選択エ{keep:01}ラー{pause}		19
-04_03.DAT_01A01E	render	00AF5E		{keep:01}セーブします{keep:01}か？		22
-04_03.DAT_01A038	render	00AF92		する		4
-04_03.DAT_01A040	render	00AFA2		しない		6
+04_03.DAT_01A01E	render	00AF5E		{keep:01}セーブします{keep:01}か？	Save your game?	22
+04_03.DAT_01A038	render	00AF92		する	Yes	4
+04_03.DAT_01A040	render	00AFA2		しない	No	6

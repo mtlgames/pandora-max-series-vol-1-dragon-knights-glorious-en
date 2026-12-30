@@ -14,6 +14,6 @@ D0_J.DAT_002E40	render	000DFF		２Ｄ{keep:01}マップに返ります{pause}		2
 D0_J.DAT_002E5D	render	000E34		{number:03}だす{pause}		9
 D0_J.DAT_002ECA	render	001AF1		画像選択エ{keep:01}ラー{pause}		19
 D0_J.DAT_002EE1	render	001BF1		画像選択エ{keep:01}ラー{pause}		19
-D0_J.DAT_002EF8	render	002834		{keep:01}セーブします{keep:01}か？		22
-D0_J.DAT_002F12	render	002868		する		4
-D0_J.DAT_002F1A	render	002878		しない		6
+D0_J.DAT_002EF8	render	002834		{keep:01}セーブします{keep:01}か？	Save your game?	22
+D0_J.DAT_002F12	render	002868		する	Yes	4
+D0_J.DAT_002F1A	render	002878		しない	No	6

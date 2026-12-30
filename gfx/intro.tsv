@@ -1,0 +1,32 @@
+image	jp	en	rects	font	size	fill	line	align	note
+DKGD.BIN/YFONT.TIM	あの全米を震撼させた|「ＤＫＧ」ついに日本上陸！	The sensation that shook all America,|"DKG," lands in Japan at last!	all						-
+DKGD.BIN/Y001.TIM	ゲーム業界屈指のシナリオライター飯島健男が『ブライ』『藤丸地獄変』に続き3年の歳月を費やし書き上げた最高傑作、ここに完成！|60万文字を超える膨大なシナリオ・データでおくる空前のファンタジーロマン。その名は－	Takeo Iijima, a top game scenario writer, spent three years after "Burai" and "Fujimaru Jigokuhen" on his finest work. Now it is complete!|A fantasy saga like no other, with a massive script of over 600,000 Japanese characters. Its name is—	all						wide two-line strip
+DKGD.BIN/Y003.TIM	大国カグランテスの最強部隊|『ドラゴンナイツ』|平和を守り、弱きを助け強きを挫く彼らは、|住民の憧れのまとであり、|希望そのものであった。	The mightiest unit of mighty Kaglantes|"The Dragon Knights"|Keepers of peace, helpers of the weak,|scourge of the strong: the people|looked up to them as hope itself.	all						-
+DKGD.BIN/S000.TIM	-	-	all						keep: character art, no Japanese text
+DKGD.BIN/S001.TIM	-	-	all						keep: street scenery, no Japanese text
+DKGD.BIN/S002.TIM	-	-	all						keep: hall interior scenery, no Japanese text
+DKGD.BIN/S003.TIM	-	-	all						keep: sea and fence scenery, no Japanese text
+DKGD.BIN/S004.TIM	-	-	all						keep: dining room scenery, no Japanese text
+DKGD.BIN/S005.TIM	-	-	all						keep: gate scenery, no Japanese text
+DKGD.BIN/S006.TIM	-	-	all						keep: meadow scenery, no Japanese text
+DKGD.BIN/S007.TIM	-	-	all						keep: castle scenery, no Japanese text
+DKGD.BIN/S008.TIM	-	-	all						keep: cloudy sky, no Japanese text
+DKGD.BIN/S009.TIM	父さん。僕はドラゴンナイツになりたい。|そして本物の男になるんだ！	Dad, I want to be a Dragon Knight.|And I'll become a real man!	all						-
+DKGD.BIN/S010.TIM	ドラゴンナイツを目指し、|首都カグランテスに|集まってくる少年たち。	Aiming to join the Dragon Knights,|boys come flocking to|Kaglantes, the capital.	all						-
+DKGD.BIN/S099.TIM	監獄行きを逃れる理由に、|ドラゴンナイツに|潜り込もうとする|スラムの暴れん坊|チコ・ナバント	A slum hooligan|out to sneak into|the Dragon Knights|to dodge prison|Chico Navant	all						name repainted over the character art
+DKGD.BIN/S100.TIM	すべてが謎に|包まれた美少年|パット・デュケン	A beautiful boy|shrouded entirely|in mystery|Pat Duquesne	all						name repainted over the character art
+DKGD.BIN/S101.TIM	長年の夢を捨て切れず|漁師を止めて|ドラゴンナイツの|難関に挑む|海の男・36歳|ボーボ・ゲンタツ	He couldn't let go|of an old dream, so|he quit fishing to|brave the grueling|Dragon Knights trials:|man of the sea, 36|Bobo Gentatsu	all						name repainted over the character art
+DKGD.BIN/S102.TIM	武闘大会|最年少優勝の|肩書きを引っさげ|ドラゴンナイツの|規律に挑戦する|世界最強少女|リリス・ランバルディ	The youngest ever|to win the fighting|tournament now|challenges the rules|of Dragon Knights:|world's strongest girl|Lilith Lambardi	all						name repainted over the character art
+DKGD.BIN/S103.TIM	空竜隊のエース|マイケルを兄に持つ|名門|シュワンツ家出身の|サラブレッド|ビリー・シュワンツ	A thoroughbred of|the noble House of|Schwantz, whose|big brother Michael|is the ace of the|Sky Dragon Corps|Billy Schwantz	all						name repainted over the character art
+DKGD.BIN/S104.TIM	辺境の村ボーヘイムから、|夢を抱いて|旅立つ少年|ダイク・トンプソン	A boy setting out|from the frontier village|of Boheim|with a dream|Daik Thompson	all						name repainted over the character art
+DKGD.BIN/S105.TIM	-	-	all						keep: art of the fairy in a bubble of light, no text
+DKGD.BIN/S106.TIM	今、少年たちが|合格率0.3パーセントの|狭き門、|ドラゴンナイツに挑む!!	Now boys take on|the Dragon Knights,|a narrow gate where|only 0.3 percent pass!!	all						-
+DKGD.BIN/S107.TIM	私は、プリル。会えるよ。|あんたが本物の男なら…|絶対に会えるから	I'm Prill. You can meet me.|If you're a REAL man…|you'll meet me for sure.	all						REAL in red as the original
+DKGD.BIN/S108.TIM	夢を抱いた少年たちが、未来を変えていく。|そしてドラゴンナイツ誕生の秘密を知ったとき|少年は本当の自分に気づく。	Boys with dreams will change the future.|And on learning the secret of|the Dragon Knights' birth,|a boy will discover his true self.	all						-
+DKGD.BIN/S109.TIM	少年よ、勇気をもって旅にでよ	Young man, take heart and set forth!	all						-
+DKGD.BIN/D011.TIM	ダイク|チコ|パット|ボーボ	Daik|Chico|Pat|Bobo	15,184,46,17;167,184,46,17;15,206,46,17;167,206,50,17						battle screenshot: names in the status window
+DKGD.BIN/F000.TIM	パンドラボックスが|総力を結集して描いたファンタジーロマン	Pandora Box pours|everything it has into|this fantasy saga	all						-
+DKGD.BIN/F001.TIM	自社発売第一弾|堂々登場	Our First Release|Makes Its Entrance!	all						-
+DKGD.BIN/F002.TIM	11月18日発売!!	Out November 18!!	all						-
+DKGD.BIN/F003.TIM	1980yen	1980yen	all						keep: price already in Roman letters (1980yen)
+DKGD.BIN/F004.TIM	1999年11月18日発売|定価1,980yen|制作・著作|㈱パンドラボックス	On sale November 18, 1999|List price 1,980 yen|Produced and copyrighted by|Pandora Box Co., Ltd.	all						-

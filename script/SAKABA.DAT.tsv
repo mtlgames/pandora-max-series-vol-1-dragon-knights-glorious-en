@@ -137,38 +137,38 @@ SAKABA.DAT_007ACA	render	002665		デクス{keep:01}マッ{keep:01}キーナ		22
 SAKABA.DAT_007AE4	render	0026AB		フロ{keep:01}メンスの卵		17
 SAKABA.DAT_007AF9	render	0026F1		マ{keep:01}ナン{keep:01}タン盛り合わせ		26
 SAKABA.DAT_007B17	render	002737		{keep:01}フーカス{keep:01}プーカス		22
-SAKABA.DAT_007B31	render	00277D		{keep:01}ザッパの腸詰め		17
-SAKABA.DAT_007B46	render	0027C3		{keep:01}トーヤの裏ごし		17
-SAKABA.DAT_007B5B	render	002809		ドラ{keep:01}ゴン{keep:02}フィッ{keep:01}シュの角煮		33
-SAKABA.DAT_007B80	render	00284F		{keep:01}ドンパラ焼き		15
-SAKABA.DAT_007B93	render	002895		{keep:01}ラック鳥のクシ焼き		21
-SAKABA.DAT_007BAC	render	0028DB		{keep:01}ロック鳥のボイルド{keep:01}エッグ		30
-SAKABA.DAT_007BCE	render	002921		{keep:01}ピー{keep:01}ラッチのから揚げ		26
-SAKABA.DAT_007BEC	render	002967		キリギリの{keep:01}ポッツ和え		23
-SAKABA.DAT_007C07	render	0029AD		ラムラスの塩{keep:01}スープ		21
-SAKABA.DAT_007C20	render	0029F3		シ{keep:01}テールの煮物		17
-SAKABA.DAT_007C35	render	002A39		カラ{keep:02}ディン{keep:01}スープ		22
-SAKABA.DAT_007C4F	render	002A7F		{keep:01}ルーベ{keep:01}トースト		20
-SAKABA.DAT_007C67	render	002AC5		グ{keep:01}リッパのソ{keep:01}テー		22
-SAKABA.DAT_007C81	render	002B0B		{keep:01}ピュネス焼き		15
-SAKABA.DAT_007C94	render	002B51		{keep:01}チャシルグラ{keep:01}タン		22
-SAKABA.DAT_007CAE	render	002B97		バチナフ{keep:01}ルーツ		17
-SAKABA.DAT_007CC3	render	002BDD		マトレス{keep:01}テーキ		17
-SAKABA.DAT_007CD8	render	002C23		ギ{keep:01}リーブシ{keep:02}チュー		22
-SAKABA.DAT_007CF2	render	002C69		ペ{keep:01}ギッタ{keep:01}サンド		20
-SAKABA.DAT_007D0A	render	002CAF		蒸しクル{keep:01}ルッポ		17
-SAKABA.DAT_007D1F	render	002CF5		オク{keep:01}タン{keep:01}タン		18
-SAKABA.DAT_007D35	render	002D3B		デブ{keep:01}リン耳揚げ		17
+SAKABA.DAT_007B31	render	00277D		{keep:01}ザッパの腸詰め	Zappa Sausage	17
+SAKABA.DAT_007B46	render	0027C3		{keep:01}トーヤの裏ごし	Strained Toya	17
+SAKABA.DAT_007B5B	render	002809		ドラ{keep:01}ゴン{keep:02}フィッ{keep:01}シュの角煮	Braised Dragonfish	33
+SAKABA.DAT_007B80	render	00284F		{keep:01}ドンパラ焼き	Grilled Donpara	15
+SAKABA.DAT_007B93	render	002895		{keep:01}ラック鳥のクシ焼き	Luck Bird Skewers	21
+SAKABA.DAT_007BAC	render	0028DB		{keep:01}ロック鳥のボイルド{keep:01}エッグ	Boiled Roc Egg	30
+SAKABA.DAT_007BCE	render	002921		{keep:01}ピー{keep:01}ラッチのから揚げ	Deep-Fried Pilatch	26
+SAKABA.DAT_007BEC	render	002967		キリギリの{keep:01}ポッツ和え	Kirigiri in Potts Sauce	23
+SAKABA.DAT_007C07	render	0029AD		ラムラスの塩{keep:01}スープ	Salted Ramras Soup	21
+SAKABA.DAT_007C20	render	0029F3		シ{keep:01}テールの煮物	Stewed Sitarl	17
+SAKABA.DAT_007C35	render	002A39		カラ{keep:02}ディン{keep:01}スープ	Karadin Soup	22
+SAKABA.DAT_007C4F	render	002A7F		{keep:01}ルーベ{keep:01}トースト	Roobe Toast	20
+SAKABA.DAT_007C67	render	002AC5		グ{keep:01}リッパのソ{keep:01}テー	Sauteed Grippa	22
+SAKABA.DAT_007C81	render	002B0B		{keep:01}ピュネス焼き	Grilled Punesse	15
+SAKABA.DAT_007C94	render	002B51		{keep:01}チャシルグラ{keep:01}タン	Chasil Gratin	22
+SAKABA.DAT_007CAE	render	002B97		バチナフ{keep:01}ルーツ	Bachina Fruit	17
+SAKABA.DAT_007CC3	render	002BDD		マトレス{keep:01}テーキ	Matre Steak	17
+SAKABA.DAT_007CD8	render	002C23		ギ{keep:01}リーブシ{keep:02}チュー	Gilleeb Stew	22
+SAKABA.DAT_007CF2	render	002C69		ペ{keep:01}ギッタ{keep:01}サンド	Pegitta Sandwich	20
+SAKABA.DAT_007D0A	render	002CAF		蒸しクル{keep:01}ルッポ	Steamed Kururuppo	17
+SAKABA.DAT_007D1F	render	002CF5		オク{keep:01}タン{keep:01}タン	Octantan	18
+SAKABA.DAT_007D35	render	002D3B		デブ{keep:01}リン耳揚げ	Fried Deblin Ears	17
 SAKABA.DAT_007D56	render	003025		{speed:00}{keep:01}ポー{keep:01}チェ：{nl}		21
 SAKABA.DAT_007D6F	render	003037		{speed:00}{keep:01}ティナ：{nl}		16
-SAKABA.DAT_007D83	render	003042		{pair}「{indent}{color:06}{decimal:22}{color:07}番{keep:01}テーブ{keep:01}ル、		33
-SAKABA.DAT_007DAF	render	0030A5		{color:07}おねがいし{keep:01}まー{keep:01}す{speed:7F}」{dedent}		32
-SAKABA.DAT_007DEF	render	003591		{keep:01}ポー{keep:01}チェ：{nl}{pair}「{indent}これ{keep:01}は、{color:06}{decimal:22}{color:07}番{keep:01}テーブル{keep:01}よ。{nl}気をつけて{keep:01}ね」{dedent}{wait}		87
-SAKABA.DAT_007E4A	render	0035B5		{keep:01}ノース：{nl}{pair}「{indent}…お{keep:01}い、それは{color:06}{decimal:22}{color:07}番{keep:01}テーブルだろ{keep:01}う。{nl}{keep:01}そんな簡単な仕事もできないのか{keep:01}ね、{nl}キミ{keep:01}は」{dedent}{wait}		128
-SAKABA.DAT_007ECE	render	004B5C		{keep:01}ポー{keep:01}チェ：{nl}{pair}「{indent}ご苦労さ{keep:01}ま、これで終了{keep:01}よ」{dedent}{wait}		60
-SAKABA.DAT_007F0E	render	004B7C		{keep:01}ノース：{nl}{pair}「{indent}よ{keep:01}し、今日はこれで終わり{keep:01}だ。{nl}ご苦労{keep:02}さん」{dedent}{wait}		74
-SAKABA.DAT_007FBC	render	0058BF		画像選択エ{keep:01}ラー{pause}		19
-SAKABA.DAT_007FD3	render	0059BF		画像選択エ{keep:01}ラー{pause}		19
-SAKABA.DAT_007FEA	render	006602		{keep:01}セーブします{keep:01}か？		22
-SAKABA.DAT_008004	render	006636		する		4
-SAKABA.DAT_00800C	render	006646		しない		6
+SAKABA.DAT_007D83	render	003042		{pair}「{indent}{color:06}{decimal:22}{color:07}番{keep:01}テーブ{keep:01}ル、	Table [dec22][/c],	33
+SAKABA.DAT_007DAF	render	0030A5		{color:07}おねがいし{keep:01}まー{keep:01}す{speed:7F}」{dedent}	pleeease!	32
+SAKABA.DAT_007DEF	render	003591		{keep:01}ポー{keep:01}チェ：{nl}{pair}「{indent}これ{keep:01}は、{color:06}{decimal:22}{color:07}番{keep:01}テーブル{keep:01}よ。{nl}気をつけて{keep:01}ね」{dedent}{wait}	This is for table [c6][dec22][/c]. Please be careful.	87
+SAKABA.DAT_007E4A	render	0035B5		{keep:01}ノース：{nl}{pair}「{indent}…お{keep:01}い、それは{color:06}{decimal:22}{color:07}番{keep:01}テーブルだろ{keep:01}う。{nl}{keep:01}そんな簡単な仕事もできないのか{keep:01}ね、{nl}キミ{keep:01}は」{dedent}{wait}	...Hey, that goes to table [c6][dec22][/c]. Can't you handle even a simple job like that?	128
+SAKABA.DAT_007ECE	render	004B5C		{keep:01}ポー{keep:01}チェ：{nl}{pair}「{indent}ご苦労さ{keep:01}ま、これで終了{keep:01}よ」{dedent}{wait}	Thank you for all your hard work. That's everything.	60
+SAKABA.DAT_007F0E	render	004B7C		{keep:01}ノース：{nl}{pair}「{indent}よ{keep:01}し、今日はこれで終わり{keep:01}だ。{nl}ご苦労{keep:02}さん」{dedent}{wait}	All right, that's it for today. Good work.	74
+SAKABA.DAT_007FBC	render	0058BF		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+SAKABA.DAT_007FD3	render	0059BF		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+SAKABA.DAT_007FEA	render	006602		{keep:01}セーブします{keep:01}か？	Save your game?	22
+SAKABA.DAT_008004	render	006636		する	Yes	4
+SAKABA.DAT_00800C	render	006646		しない	No	6

@@ -90,7 +90,7 @@ def parts(jp):
         m = re.match(r"「(?:\{(?:indent|speed:..|color:..)\})*", s)
         opened, s = m[0], s[m.end():]
     if s.endswith("」") and "「" not in s:
-        m = re.search(r"(?:\{[^}]*\})*」$", s)
+        m = re.search(r"(?:\{(?!string|decimal|number|zero|hex|given|family)[^}]*\})*」$", s)  # a name is text
         closed, s = s[m.start():], s[:m.start()]
     return head, speaker, name_tail, opened, s, closed, tail
 

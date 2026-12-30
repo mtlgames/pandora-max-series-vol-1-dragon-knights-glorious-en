@@ -1,12 +1,12 @@
 id	kind	refs	dup	jp	en	bytes
 MF044.DAT_0037A4	render	00029D		飛び降りる		10
-MF044.DAT_0037B2	render	0002AD		やめる		6
+MF044.DAT_0037B2	render	0002AD		やめる	Never mind	6
 MF044.DAT_0037BC	render	0003BA		飛び降りる		10
-MF044.DAT_0037CA	render	0003CA		やめる		6
+MF044.DAT_0037CA	render	0003CA		やめる	Never mind	6
 MF044.DAT_0037D4	render	0004DC		飛び降りる		10
-MF044.DAT_0037E2	render	0004EC		やめる		6
+MF044.DAT_0037E2	render	0004EC		やめる	Never mind	6
 MF044.DAT_00384C	render	0018BA		画像選択エ{keep:01}ラー{pause}		19
 MF044.DAT_003863	render	0019BA		画像選択エ{keep:01}ラー{pause}		19
-MF044.DAT_00387A	render	0025FD		{keep:01}セーブします{keep:01}か？		22
-MF044.DAT_003894	render	002631		する		4
-MF044.DAT_00389C	render	002641		しない		6
+MF044.DAT_00387A	render	0025FD		{keep:01}セーブします{keep:01}か？	Save your game?	22
+MF044.DAT_003894	render	002631		する	Yes	4
+MF044.DAT_00389C	render	002641		しない	No	6

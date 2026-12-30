@@ -1,7 +1,7 @@
 id	kind	refs	dup	jp	en	bytes
 03_05.DAT_012750	render	000153		ここ{keep:01}は、{speed:04}{tick}{speed:7F}{keep:01}ザー{keep:01}レン住宅街{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}南に{keep:01}は、{speed:04}{tick}{speed:7F}ハルキリアスで唯一の危険地帯と{nl}されるスラム街があ{keep:01}る。{wait}		134
 03_05.DAT_0127DA	render	0001AE		スラム街へ行く		14
-03_05.DAT_0127EC	render	0001BE		他の場所へ行く		14
+03_05.DAT_0127EC	render	0001BE		他の場所へ行く	Go somewhere else	14
 03_05.DAT_0127FE	render	000351		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お前も物好きや{keep:02}なぁ、{speed:04}{tick}{speed:7F}{keep:01}こんなとこにくる{keep:01}て。{speed:04}{tick}{speed:7F}{nl}普通の奴{keep:01}やった{keep:01}ら、{speed:02}{tick}{speed:7F}いやがる{keep:01}で。{page}		138
 03_05.DAT_01288C	render	00036D		{spacing:00}{keep:01}ま、{speed:04}{tick}{speed:7F}そういう俺も実{keep:01}は、{speed:02}{tick}{speed:7F}こういうところは嫌いや{spacing:01}{nl}ない{keep:01}ねんけど{keep:01}な。{speed:05}{tick}{speed:7F}{keep:01}へっ{keep:01}へっ{keep:01}へ。{page}{keep:01}なん{keep:01}か、{speed:04}{tick}{speed:7F}{keep:01}こんなとこにきた{keep:01}ら、{speed:02}{tick}{speed:7F}いろいろと{nl}昔を思い出してまう{keep:01}わ」{dedent}{wait}		224
 03_05.DAT_012970	render	00038D		僕たち{keep:01}は、{speed:04}{tick}{speed:7F}スラム街の一角にある汚れた{nl}階段に腰を下ろし{keep:01}た。{wait}		74
@@ -50,7 +50,7 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_01488B	render	0011A4		{spacing:00}もしあいつらにばらした{keep:01}ら、{speed:02}{tick}{speed:7F}お前を{keep:01}ぶっ殺す{spacing:01}{nl}から{keep:01}の。{speed:05}{tick}{speed:7F}ええ{keep:02}な？」{dedent}{wait}		98
 03_05.DAT_0148F1	render	0011D3		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}あ{keep:01}あ、{speed:03}{tick}{speed:7F}もち{keep:01}ろん{keep:01}だ」{dedent}{wait}		66
 03_05.DAT_014937	render	001204		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}{keep:01}おっ{keep:02}しゃ、{speed:04}{tick}{speed:7F}それでこそ{given:00}{keep:01}や。{spacing:01}{page}…{keep:01}なん{keep:01}か、{speed:03}{tick}{speed:7F}しらけてもた{keep:01}な。{speed:05}{tick}{speed:7F}{nl}{keep:03}パァーッと遊びに行こ{keep:01}か！{speed:03}{tick}{speed:7F}{nl}お前のおごり{keep:01}で」{dedent}{wait}		190
-03_05.DAT_0149F9	render	001247		{color:06}{pair}「{keep:01}{indent}{string}」{dedent}{color:7F}をも{keep:01}らった		34
+03_05.DAT_0149F9	render	001247		{color:06}{pair}「{keep:01}{indent}{string}」{dedent}{color:7F}をも{keep:01}らった	Received [c6]"[str]"[/c].	34
 03_05.DAT_014A25	render	0012AA		{spacing:00}{keep:01}あ、{speed:02}{tick}{speed:7F}{keep:01}あ、{speed:03}{tick}{speed:7F}アニキ…{speed:04}{tick}{speed:7F}どう{keep:01}も、{speed:02}{tick}{speed:7F}{keep:01}すんま{keep:02}せん。{speed:05}{tick}{speed:7F}チコ{keep:01}が、{speed:04}{tick}{speed:7F}{nl}{keep:01}あ、{speed:02}{tick}{speed:7F}いや{speed:03}{tick}{speed:7F}このお方がアニキのお連れだとは{spacing:01}{nl}知りま{keep:01}せんでしたもの{keep:01}で。{page}{keep:01}すんま{keep:02}せん、{speed:04}{tick}{speed:7F}本当に{keep:01}すんま{keep:02}せん。{speed:04}{tick}{speed:7F}{nl}それ{keep:01}じゃ{keep:01}あ、{speed:02}{tick}{speed:7F}失礼し{keep:01}まっ{keep:02}す！」{dedent}{wait}		321
 03_05.DAT_014B6A	render	001334		奴{keep:01}は、{speed:04}{tick}{speed:7F}僕の顔を見るな{keep:01}り、{speed:02}{tick}{speed:7F}一目散に逃げて{nl}{keep:01}いっ{keep:01}た。{wait}		78
 03_05.DAT_014BBC	render	001382		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}アニ{keep:01}キ？　{speed:04}{tick}{speed:7F}何{keep:02}じゃ、{speed:02}{tick}{speed:7F}そ{keep:01}ら。{speed:05}{tick}{speed:7F}お{keep:01}前、{speed:02}{tick}{speed:7F}スラム街に{nl}知り合い{keep:01}なんか{keep:01}おっ{keep:01}たん{keep:01}か。{speed:04}{tick}{speed:7F}{nl}{keep:01}思ったよ{keep:01}り、{speed:02}{tick}{speed:7F}顔が広{keep:01}いん{keep:01}ちゃ{keep:01}うん{keep:02}か？」{dedent}{wait}		222
@@ -70,19 +70,19 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_0157D2	render	0021AC		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}い、{speed:02}{tick}{speed:7F}{given:00}。{speed:05}{tick}{speed:7F}{nl}{keep:01}こっちはやめたほうがいい{keep:01}よ。{speed:05}{tick}{speed:7F}{nl}少し南に行く{keep:01}と、{speed:02}{tick}{speed:7F}スラム街だから{keep:01}な。{page}この辺の住人{keep:01}じゃない{keep:01}と、{speed:02}{tick}{speed:7F}安心して歩け{nl}な{keep:01}いん{keep:01}だって{keep:01}さ。{speed:05}{tick}{speed:7F}{nl}さ{keep:01}あ、{speed:02}{tick}{speed:7F}{keep:01}もっと面白いところへ行こう{keep:01}よ」{dedent}{wait}		299
 03_05.DAT_015901	render	0022D6		ここ{keep:01}は、{speed:04}{tick}{speed:7F}{keep:01}ザー{keep:01}レン住宅街{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}南に{keep:01}は、{speed:04}{tick}{speed:7F}ハルキリアスで唯一の危険地帯と{nl}いわれるスラム街があ{keep:01}る。{wait}		136
 03_05.DAT_01598D	render	002331		スラム街へ行く		14
-03_05.DAT_01599F	render	002341		他の場所へ行く		14
+03_05.DAT_01599F	render	002341		他の場所へ行く	Go somewhere else	14
 03_05.DAT_0159B1	render	002468		この{keep:01}メッ{keep:01}セージが出たら{nl}分岐バグで{keep:01}す。{wait}		49
 03_05.DAT_0159E6	render	002586		僕{keep:01}は、{speed:04}{tick}{speed:7F}初めてスラム街を訪れ{keep:01}た。{speed:05}{tick}{speed:7F}{nl}{spacing:00}なるほ{keep:01}ど、{speed:04}{tick}{speed:7F}確かに危ない雰囲気が{keep:01}漂ってい{keep:01}る。{spacing:01}{wait}		121
 03_05.DAT_015A63	render	0025C6		男の声：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}い」{dedent}{wait}		37
-03_05.DAT_015A8C	render	0027A8		不良Ａ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}みかけねえ顔{keep:01}じゃねえ{keep:01}か」{dedent}{wait}		58
-03_05.DAT_015ACA	render	002810		不良Ｂ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ボク{keep:03}ちゃん、{speed:04}{tick}{speed:7F}ここはどこだ{keep:01}か、{speed:03}{tick}{speed:7F}{keep:01}ちってま{keep:01}ちゅ{nl}{keep:03}かぁ？」{dedent}{wait}		109
-03_05.DAT_015B3B	render	00285C		不良Ｃ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}どう{keep:01}せ、{speed:04}{tick}{speed:7F}ドラ{keep:01}ゴンナイツに入れると{keep:01}思って{speed:02}{tick}{speed:7F}{nl}田舎から{keep:01}やってきた{speed:02}{tick}{speed:7F}勘違い野郎{keep:01}さ」{dedent}{wait}		139
-03_05.DAT_015BCA	render	002928		不良Ａ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}そんな失礼なこと言うな{keep:01}よ、{speed:03}{tick}{speed:7F}当{keep:01}たっち{nl}{keep:01}まってる{keep:01}じゃねえ{keep:01}か。{speed:04}{tick}{speed:7F}{keep:01}ぎゃは{keep:02}は！」{dedent}{wait}		136
+03_05.DAT_015A8C	render	0027A8		不良Ａ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}みかけねえ顔{keep:01}じゃねえ{keep:01}か」{dedent}{wait}	Ain't seen your face around here before.	58
+03_05.DAT_015ACA	render	002810		不良Ｂ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ボク{keep:03}ちゃん、{speed:04}{tick}{speed:7F}ここはどこだ{keep:01}か、{speed:03}{tick}{speed:7F}{keep:01}ちってま{keep:01}ちゅ{nl}{keep:03}かぁ？」{dedent}{wait}	Hey, widdle boy, do you know where you awe?	109
+03_05.DAT_015B3B	render	00285C		不良Ｃ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}どう{keep:01}せ、{speed:04}{tick}{speed:7F}ドラ{keep:01}ゴンナイツに入れると{keep:01}思って{speed:02}{tick}{speed:7F}{nl}田舎から{keep:01}やってきた{speed:02}{tick}{speed:7F}勘違い野郎{keep:01}さ」{dedent}{wait}	He's just another clueless hick who came in from the sticks thinkin' he can get into the Dragon Knights.	139
+03_05.DAT_015BCA	render	002928		不良Ａ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}そんな失礼なこと言うな{keep:01}よ、{speed:03}{tick}{speed:7F}当{keep:01}たっち{nl}{keep:01}まってる{keep:01}じゃねえ{keep:01}か。{speed:04}{tick}{speed:7F}{keep:01}ぎゃは{keep:02}は！」{dedent}{wait}	Hey, don't be so rude. You hit the nail right on the head! Gyahaha!	136
 03_05.DAT_015C56	render	00299E		不良Ｂ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ね{keep:01}え、{speed:03}{tick}{speed:7F}ボク{keep:03}ちゃん。{speed:04}{tick}{speed:7F}ボクた{keep:01}ち、{speed:02}{tick}{speed:7F}キミみたいに{nl}夢がないの{keep:01}よ。{speed:05}{tick}{speed:7F}生きてくだけで大変な{keep:01}の。{speed:05}{tick}{speed:7F}{nl}かわいそうだと思うで{keep:02}しょ。{pause}だか{keep:01}ら、{speed:04}{tick}{speed:7F}{nl}有り金おい{keep:01}てって{keep:01}ね」{dedent}{wait}		243
 03_05.DAT_015D4D	render	0029BE		こいつ{keep:01}ら、{speed:04}{tick}{speed:7F}突然現れ{keep:01}て、{speed:03}{tick}{speed:7F}いきなり何を{nl}言い出{keep:01}すん{keep:01}だ？　{speed:05}{tick}{speed:7F}こいつらに金など払う{nl}つもりはな{keep:01}い。{wait}		129
 03_05.DAT_015DD2	render	0029FE		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}いやだ{keep:01}ね」{dedent}{wait}		44
-03_05.DAT_015E02	render	002AA2		不良Ｂ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}はぁ？　{speed:04}{tick}{speed:7F}よく聞こえな{keep:01}かったけれ{keep:01}ど、{speed:04}{tick}{speed:7F}{nl}もしかしてボク{keep:03}ちゃん、{speed:04}{tick}{speed:7F}うちらに逆{keep:01}らっ{nl}{keep:01}ちゃうわ{keep:02}け？」{dedent}{wait}		161
-03_05.DAT_015EA7	render	002B22		不良Ａ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}前、{speed:04}{tick}{speed:7F}弱肉強{keep:01}食って言葉を{speed:02}{tick}{speed:7F}知らねえ{nl}らしい{keep:01}な。{speed:05}{tick}{speed:7F}今か{keep:01}ら、{speed:02}{tick}{speed:7F}その身体に教えてやる{nl}から{keep:01}よ。{speed:05}{tick}{speed:7F}{keep:02}よーっく{keep:01}刻んでお{keep:01}くんだ{keep:01}な」{dedent}{wait}		203
+03_05.DAT_015E02	render	002AA2		不良Ｂ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}はぁ？　{speed:04}{tick}{speed:7F}よく聞こえな{keep:01}かったけれ{keep:01}ど、{speed:04}{tick}{speed:7F}{nl}もしかしてボク{keep:03}ちゃん、{speed:04}{tick}{speed:7F}うちらに逆{keep:01}らっ{nl}{keep:01}ちゃうわ{keep:02}け？」{dedent}{wait}	Huh? I didn't quite catch that, but you ain't by any chance defyin' us, are you, little boy?	161
+03_05.DAT_015EA7	render	002B22		不良Ａ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}前、{speed:04}{tick}{speed:7F}弱肉強{keep:01}食って言葉を{speed:02}{tick}{speed:7F}知らねえ{nl}らしい{keep:01}な。{speed:05}{tick}{speed:7F}今か{keep:01}ら、{speed:02}{tick}{speed:7F}その身体に教えてやる{nl}から{keep:01}よ。{speed:05}{tick}{speed:7F}{keep:02}よーっく{keep:01}刻んでお{keep:01}くんだ{keep:01}な」{dedent}{wait}	Looks like ya never heard of the law of the jungle. Well, I'm gonna beat it into ya right now. Better make sure it sinks in niiice and deep!	203
 03_05.DAT_015F76	render	002B78		不良Ｃ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}行く{keep:03}ぜっ！」{dedent}{wait}		43
 03_05.DAT_015FA5	render	002C50		あま{keep:01}り、{speed:04}{tick}{speed:7F}スラム街にいい思い出はな{keep:01}い。{speed:04}{tick}{speed:7F}{nl}{keep:01}行っても仕方ないだろ{keep:01}う。{speed:05}{tick}{speed:7F}{nl}僕{keep:01}は、{speed:03}{tick}{speed:7F}他の場所に行くことにし{keep:01}た。{wait}		148
 03_05.DAT_01603D	render	002CA8		僕{keep:01}は、{speed:04}{tick}{speed:7F}ハルキリアスに{keep:01}ケンカをしにきたわけ{nl}{spacing:00}{keep:01}じゃな{keep:01}い。{speed:05}{tick}{speed:7F}ここに{keep:01}行って{keep:01}も、{speed:02}{tick}{speed:7F}争いにしか興味の{spacing:01}{nl}ない連中ばかり{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}他へ行くほうが{keep:01}よっぽど楽し{keep:01}い。{wait}		203
@@ -110,18 +110,18 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_016F73	render	004160		{keep:01}こんな連中{keep:01}に、{speed:03}{tick}{speed:7F}か{keep:01}まっていられな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}スラム街{keep:01}なん{keep:01}て、{speed:02}{tick}{speed:7F}{keep:01}やっぱりくる{keep:01}もん{keep:01}じゃ{nl}な{keep:01}かっ{keep:01}た。{wait}		143
 03_05.DAT_017006	render	0041C6		も{keep:01}う、{speed:04}{tick}{speed:7F}スラムはこりごり{keep:01}だ。{page}どこか他へ行くとしよ{keep:01}う。{wait}		71
 03_05.DAT_017051	render	0042F0		ここ{keep:01}は、{speed:04}{tick}{speed:7F}{keep:01}デュ{keep:01}ポン大公園{keep:01}だ。{wait}		48
-03_05.DAT_017085	render	004349		{leading:05}彫刻の森		11
-03_05.DAT_017094	render	004359		巨大迷路		8
-03_05.DAT_0170A0	render	004369		恋人との散歩道		14
-03_05.DAT_0170B2	render	004379		ビルト{keep:02}レーン湖		17
+03_05.DAT_017085	render	004349		{leading:05}彫刻の森	Sculpture Forest	11
+03_05.DAT_017094	render	004359		巨大迷路	Giant Maze	8
+03_05.DAT_0170A0	render	004369		恋人との散歩道	Lovers' Lane	14
+03_05.DAT_0170B2	render	004379		ビルト{keep:02}レーン湖	Lake Biltrane	17
 03_05.DAT_0170C7	render	004389		他へ行く		8
-03_05.DAT_0170D3	render	00456E		{leading:05}彫刻の森		11
-03_05.DAT_0170E2	render	00457E		巨大迷路		8
-03_05.DAT_0170EE	render	00458E		恋人との散歩道		14
-03_05.DAT_017100	render	00459E		ビルト{keep:02}レーン湖		17
+03_05.DAT_0170D3	render	00456E		{leading:05}彫刻の森	Sculpture Forest	11
+03_05.DAT_0170E2	render	00457E		巨大迷路	Giant Maze	8
+03_05.DAT_0170EE	render	00458E		恋人との散歩道	Lovers' Lane	14
+03_05.DAT_017100	render	00459E		ビルト{keep:02}レーン湖	Lake Biltrane	17
 03_05.DAT_017115	render	0045AE		他へ行く		8
 03_05.DAT_017121	render	004737		受付：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ようこ{keep:01}そ、{speed:02}{tick}{speed:7F}い{keep:01}らっ{keep:01}しゃ{keep:01}い。{speed:04}{tick}{speed:7F}{nl}改装{keep:01}オー{keep:01}プンした巨大迷路だ{keep:01}よ。{page}お代は１人２０{keep:01}ゴール{keep:01}ド。{speed:04}{tick}{speed:7F}{nl}どうだ{keep:01}ね、{speed:03}{tick}{speed:7F}{keep:01}遊んでいくか{keep:02}い？」{dedent}		204
-03_05.DAT_0171F1	render	0047A1		遊ぶ		4
+03_05.DAT_0171F1	render	0047A1		遊ぶ	Play	4
 03_05.DAT_0171F9	render	0047B1		{keep:01}ルールを聞く		15
 03_05.DAT_01720C	render	0047C1		他へ行く		8
 03_05.DAT_017218	render	00497D		{keep:01}ボーボ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}いや{keep:01}あ、{speed:04}{tick}{speed:7F}こういうのは私は苦手{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}訓練で頭を{keep:01}使っ{keep:01}て、{speed:02}{tick}{speed:7F}{keep:01}せっかくの休日も頭を{nl}{spacing:00}使うの{keep:01}は、{speed:04}{tick}{speed:7F}{keep:02}ちょっと勘弁してほしい{keep:01}な、{speed:04}{tick}{speed:7F}{keep:02}うん。{spacing:01}{page}遊{keep:01}ぶんな{keep:01}ら、{speed:04}{tick}{speed:7F}君１人で遊ぶといい{keep:01}ぞ。{speed:05}{tick}{speed:7F}{nl}私{keep:01}は、{speed:02}{tick}{speed:7F}ここで{keep:01}待っているか{keep:01}ら」{dedent}{wait}		328
@@ -152,12 +152,12 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_017E0D	render	0059C8		１人で遊ぶ		10
 03_05.DAT_017E1B	render	0059D8		他へ行く		8
 03_05.DAT_017E27	render	005A39		受付：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}{keep:01}ルールを説明する{keep:01}よ。{page}{spacing:00}{pair}『{indent}{color:06}タイム・トライア{keep:01}ル{color:07}』{dedent}という{speed:02}{tick}{speed:7F}出口にたどり着く{spacing:01}{nl}時間を制限時間内で競うの{keep:01}と、{page}{spacing:00}{pair}『{indent}{color:06}メダル集{keep:01}め{color:07}』{dedent}という{speed:02}{tick}{speed:7F}制限時間内にどれだけ{spacing:01}{nl}迷路の中に落ちている２０枚のメダルを{nl}集められるかという{speed:03}{tick}{speed:7F}２種類の遊び方が{nl}ある{keep:01}よ。{page}どちら{keep:01}も、{speed:04}{tick}{speed:7F}参加料は１人２０{keep:01}ゴールド{keep:01}だ。{page}{nl}{keep:01}どっち{keep:01}も、{speed:03}{tick}{speed:7F}{keep:01}とってもおもしろい{keep:01}よ。{page}いい成績を出せ{keep:01}ば、{speed:04}{tick}{speed:7F}その辺{keep:01}じゃあ{keep:02}ちょっと{nl}{keep:01}売っていない代物を{speed:02}{tick}{speed:7F}プレ{keep:01}ゼントさせてもら{nl}う{keep:01}し。{pause}わからな{keep:01}かった{keep:01}ら、{speed:04}{tick}{speed:7F}{color:05}□{color:7F}ボ{keep:01}タンを押して{nl}みて{keep:01}ね。{speed:05}{tick}{speed:7F}{nl}{spacing:00}遊び方がわかるように{keep:01}なっているから{keep:01}ね。{spacing:01}{page}ど{keep:01}う？　{speed:04}{tick}{speed:7F}ぜひ１{keep:01}度、{speed:03}{tick}{speed:7F}お試しあ{keep:01}れ」{dedent}		774
-03_05.DAT_018131	render	005AA3		遊ぶ		4
+03_05.DAT_018131	render	005AA3		遊ぶ	Play	4
 03_05.DAT_018139	render	005AB3		{keep:01}ルールを聞く		15
 03_05.DAT_01814C	render	005AC3		他へ行く		8
 03_05.DAT_018158	render	005B87		受付：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}残念だけれ{keep:01}ど、お金を{keep:01}もっと{keep:01}持ってきて{keep:01}ね。{spacing:01}{page}２０{keep:01}ゴールドだか{keep:01}ら、{speed:04}{tick}{speed:7F}よろし{keep:01}く」{dedent}{wait}		133
 03_05.DAT_0181E1	render	005BBB		受付：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}それ{keep:01}じゃ{keep:01}あ、{speed:04}{tick}{speed:7F}２０{keep:01}ゴールドで{keep:01}す。{page}{keep:01}はぁ～{keep:01}い、{speed:04}{tick}{speed:7F}お１人{keep:01}様、{speed:04}{tick}{speed:7F}ご案内――{keep:01}―！{nl}{keep:01}で、{speed:04}{tick}{speed:7F}{keep:01}どっちを遊ぶのか{keep:02}な？」{dedent}		183
-03_05.DAT_01829C	render	005C12		{color:06}{pair}「{indent}２０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った		43
+03_05.DAT_01829C	render	005C12		{color:06}{pair}「{indent}２０{keep:01}ゴール{keep:01}ド」{dedent}{color:7F}{keep:01}払った	Paid [c6]"20 gold"[/c].	43
 03_05.DAT_0182D1	render	005C6E		タイム・トライアル		18
 03_05.DAT_0182E7	render	005C7E		メダル集め		10
 03_05.DAT_0182F5	render	005CB6		受付：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}タイム・トライアルだ{keep:01}ね？{page}それ{keep:01}じゃ{keep:01}あ、難易度はどうす{keep:01}る？{nl}難易度が高い{keep:01}と、賞品は豪華になるけ{keep:01}ど、{nl}難しくなる{keep:01}よ」{dedent}		157
@@ -258,8 +258,8 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_01B3D5	render	007792		{keep:01}ボーボ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}うー{keep:01}む、{speed:04}{tick}{speed:7F}本当にここ{keep:01}は、{speed:02}{tick}{speed:7F}何度きても素晴ら{nl}しい{keep:01}な。{pause}いやは{keep:01}や、{speed:03}{tick}{speed:7F}{keep:01}まったく飽きな{keep:01}い、{speed:02}{tick}{speed:7F}{keep:02}うん。{speed:05}{tick}{speed:7F}{nl}凄い{keep:01}ぞ、{speed:04}{tick}{speed:7F}{keep:02}うん」{dedent}{wait}		209
 03_05.DAT_01B4AA	render	00788B		リリス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}あ{keep:03}あーん、{speed:04}{tick}{speed:7F}あれが{keep:01}みんな本物の動物{keep:01}だった{spacing:01}{nl}らいいの{keep:02}にぃ。{page}{keep:01}みん{keep:01}な、{speed:04}{tick}{speed:7F}かわいくておいしそ{keep:01}う。{page}{keep:03}うーん、{speed:04}{tick}{speed:7F}あれが木だ{keep:01}なん{keep:01}て、{keep:01}すっごく残念{nl}{spacing:00}だ{keep:01}わ。{speed:05}{tick}{speed:7F}あ{keep:01}ら、{keep:01}そんなこと考えていたらお腹が{spacing:01}{nl}すいてき{keep:02}ちゃった{keep:01}わ。{page}ね{keep:01}え、{speed:04}{tick}{speed:7F}{given:00}{keep:03}ちゃん。{page}{spacing:00}何かおいしいものを食べに行きま{keep:01}しょう{keep:01}よ」{dedent}{spacing:01}{wait}		397
 03_05.DAT_01B63B	render	007997		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}{keep:03}ふーん、{speed:04}{tick}{speed:7F}{given:00}はこういうもの{spacing:01}{nl}に興味があるの{keep:02}か？」{dedent}		96
-03_05.DAT_01B69F	render	007A01		ある		4
-03_05.DAT_01B6A7	render	007A11		ない		4
+03_05.DAT_01B69F	render	007A01		ある	I do	4
+03_05.DAT_01B6A7	render	007A11		ない	I don't	4
 03_05.DAT_01B6AF	render	007A6F		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}だろうと{keep:01}思っ{keep:01}た。{speed:05}{tick}{speed:7F}{keep:01}だった{keep:01}ら、{speed:02}{tick}{speed:7F}どうしてき{keep:01}た{nl}んだ{keep:01}よ。{speed:05}{tick}{speed:7F}他へ行こう{keep:01}ぜ」{dedent}{wait}		138
 03_05.DAT_01B73D	render	007ABB		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}そい{keep:02}つぁ、{speed:02}{tick}{speed:7F}意外だ{keep:01}な。{speed:05}{tick}{speed:7F}{nl}お前{keep:01}は、{speed:02}{tick}{speed:7F}こういうものには興味がないと{nl}{keep:01}思っていた{keep:01}ぜ。{page}		142
 03_05.DAT_01B7CF	render	007ADF		{spacing:00}こうして見ている{keep:01}と、{speed:03}{tick}{speed:7F}{keep:01}なんか落ちつくよ{keep:01}な。{speed:05}{tick}{speed:7F}{nl}毎日の研修のつらさを一瞬でも忘れさせて{spacing:01}{nl}くれ{keep:01}る。{page}一通り見てか{keep:01}ら、{speed:03}{tick}{speed:7F}他へ行こう{keep:01}ぜ」{dedent}{wait}		174
@@ -303,10 +303,10 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_01D77D	render	008DE1		リリス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}も{keep:01}う、{speed:02}{tick}{speed:7F}{given:00}{keep:02}ちゃんた{keep:01}ら、{speed:04}{tick}{speed:7F}好き{nl}ね{keep:01}え、{speed:02}{tick}{speed:7F}こういうところ{keep:01}が。{page}あのね{keep:01}え、{speed:04}{tick}{speed:7F}私たちはもう立派に有名人{nl}{keep:01}なんだか{keep:01}ら、{speed:04}{tick}{speed:7F}{keep:01}あんまり人前で一緒にいる{nl}ところを見られる{keep:01}と、{speed:04}{tick}{speed:7F}大変なことに{keep:01}なっ{nl}{keep:01}ちゃうわ{keep:01}よ。{page}{spacing:00}私を見せびらかしたいのはわかるけれ{keep:01}ど、{speed:04}{tick}{speed:7F}{spacing:01}{nl}ほどほどにしな{keep:01}きゃダメダメ{keep:01}よ」{dedent}{wait}		387
 03_05.DAT_01D904	render	008EED		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}い、{speed:04}{tick}{speed:7F}{given:00}。{speed:04}{tick}{speed:7F}{nl}{spacing:00}お{keep:01}前、{speed:04}{tick}{speed:7F}ここがどこだか{keep:01}知っていてきたの{keep:01}か？{page}ここ{keep:01}は、{speed:04}{tick}{speed:7F}男同士でくるところ{keep:01}じゃな{keep:01}いんだ{keep:01}ぜ。{speed:05}{tick}{speed:7F}{spacing:01}{nl}さ{keep:01}あ、{speed:04}{tick}{speed:7F}早く他へ行こう{keep:01}ぜ」{dedent}{wait}		238
 03_05.DAT_01D9F6	render	008F2F		別にかまわないさ		16
-03_05.DAT_01DA0A	render	008F3F		そうだな		8
+03_05.DAT_01DA0A	render	008F3F		そうだな	Good idea	8
 03_05.DAT_01DA16	render	008F86		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}い、{speed:04}{tick}{speed:7F}お{keep:01}前、{speed:02}{tick}{speed:7F}どういうつもり{keep:01}だ？{speed:05}{tick}{speed:7F}{nl}{keep:01}みん{keep:01}な、{speed:04}{tick}{speed:7F}クスクス笑いなが{keep:01}ら、{speed:02}{tick}{speed:7F}{keep:01}こっちをみて{nl}いる{keep:01}じゃない{keep:01}か。{page}{spacing:00}お{keep:01}前、{speed:04}{tick}{speed:7F}変な趣味があ{keep:01}るん{keep:01}じゃないだろう{keep:01}な。{speed:05}{tick}{speed:7F}{spacing:01}{nl}さ{keep:01}あ、{speed:03}{tick}{speed:7F}もう行く{keep:01}ぜ。{speed:05}{tick}{speed:7F}もういいだ{keep:01}ろ」{dedent}{wait}		323
 03_05.DAT_01DB5D	render	008FC8		まだいい{keep:01}じゃないか		21
-03_05.DAT_01DB76	render	008FD8		そうだな		8
+03_05.DAT_01DB76	render	008FD8		そうだな	Good idea	8
 03_05.DAT_01DB82	render	009030		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}い、{speed:04}{tick}{speed:7F}いい加減にし{keep:01}ろ！{speed:05}{tick}{speed:7F}　もう行く{keep:02}ぜ！」{dedent}{wait}		94
 03_05.DAT_01DBE4	render	0090FD		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}い、{speed:04}{tick}{speed:7F}俺たちは男同士だ{keep:01}ろ。{speed:05}{tick}{speed:7F}{nl}それ{keep:01}だった{keep:01}ら、{speed:03}{tick}{speed:7F}{keep:01}こんなところはやめ{keep:01}て、{speed:04}{tick}{speed:7F}{nl}他へ行こう{keep:01}ぜ」{dedent}{wait}		164
 03_05.DAT_01DC8C	render	009209		パトリシア：{speed:04}{tick}{speed:7F}{nl}{pair}「{keep:01}{indent}{spacing:00}{given:00}、{speed:04}{tick}{speed:7F}まさ{keep:01}か、{speed:02}{tick}{speed:7F}この格好で{nl}{given:00}とこうして{keep:01}こんなとこを{spacing:01}{nl}歩ける{keep:01}なん{keep:01}て、{speed:04}{tick}{speed:7F}夢にも思わな{keep:01}かった{keep:01}な。{page}{keep:02}ちょっ{keep:01}と、{speed:03}{tick}{speed:7F}ドキドキする{keep:01}な。{speed:05}{tick}{speed:7F}{nl}		222
@@ -362,7 +362,7 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_02032A	render	00A385		{spacing:00}マリ{keep:01}アンが僕の渡してくれたの{keep:01}は、{speed:04}{tick}{speed:7F}色とりどり{spacing:01}{nl}の貝殻で作られた{speed:02}{tick}{speed:7F}手のひらサイズの小さな{nl}船{keep:01}だっ{keep:01}た。{wait}		130
 03_05.DAT_0203B0	render	00A3BE		{color:06}{given:00}：{speed:04}{tick}{speed:7F}{color:07}{nl}{pair}「{indent}ありがと{keep:01}う。{speed:05}{tick}{speed:7F}絶{keep:01}対、{speed:04}{tick}{speed:7F}大事にする{keep:01}よ」{dedent}{wait}		88
 03_05.DAT_02040C	render	00A3F0		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}さ{keep:01}あ、{speed:04}{tick}{speed:7F}行こう{keep:01}ぜ。{speed:05}{tick}{speed:7F}{nl}{keep:01}もっと{keep:01}もっと楽しまなく{keep:01}ちゃ{keep:02}な！」{dedent}{wait}		117
-03_05.DAT_020485	render	00A433		{color:06}{pair}「{keep:01}{indent}{string}」{dedent}{color:7F}をも{keep:01}らった		34
+03_05.DAT_020485	render	00A433		{color:06}{pair}「{keep:01}{indent}{string}」{dedent}{color:7F}をも{keep:01}らった	Received [c6]"[str]"[/c].	34
 03_05.DAT_0204B1	render	00A519		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}{keep:01}なん{keep:01}か、{speed:02}{tick}{speed:7F}恥ずかしい{keep:01}よ、{speed:04}{tick}{speed:7F}ここにくる{keep:01}のっ{keep:01}て。{page}で{keep:01}も、{speed:04}{tick}{speed:7F}ここは{given:00}と初めて{spacing:01}{nl}出合えた思い出の場所だ{keep:01}もん{keep:01}な。{speed:05}{tick}{speed:7F}{nl}今までで１番の思い出の場所だ{keep:01}よ。{page}{spacing:00}だか{keep:01}ら、{speed:02}{tick}{speed:7F}恥ずかしいのか{keep:01}も。{speed:05}{tick}{speed:7F}えへへ{keep:01}…」{dedent}{spacing:01}{wait}		298
 03_05.DAT_0205DF	render	00A699		ここ{keep:01}は、{speed:04}{tick}{speed:7F}ビルト{keep:02}レーン湖{keep:01}だ。{speed:05}{tick}{speed:7F}{nl}{keep:01}カップルが{keep:01}ボートに{keep:01}乗ってい{keep:01}る。{page}１人できても面白くな{keep:01}い。{speed:05}{tick}{speed:7F}{nl}他へ行こ{keep:01}う。{wait}		151
 03_05.DAT_02067A	render	00A76D		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お{keep:01}い、{speed:04}{tick}{speed:7F}{keep:01}なんでお前はこういうとこにきた{nl}がる{keep:02}ねん。{pause}{keep:01}こんなと{keep:01}こ、{speed:04}{tick}{speed:7F}男２人でき{keep:01}たって{nl}{keep:01}いっこもおもろない{keep:01}やん{keep:01}け！{speed:04}{tick}{speed:7F}{nl}さ{keep:01}あ、{speed:04}{tick}{speed:7F}{keep:01}さっさと他へ行く{keep:03}ぞっ！」{dedent}{wait}		232
@@ -388,32 +388,32 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_0214BC	render	00BA68		パトリシア：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}ね{keep:01}え、{speed:04}{tick}{speed:7F}今度は{keep:01}引っくり返さない{keep:01}で。{speed:05}{tick}{speed:7F}{nl}も{keep:01}う、{speed:02}{tick}{speed:7F}ずぶぬれはご{keep:01}めんだも{keep:01}の。{page}		136
 03_05.DAT_021548	render	00BA8C		{keep:01}やっぱ{keep:01}り、{speed:04}{tick}{speed:7F}{keep:01}ボートはこうでな{keep:01}くっ{keep:01}ちゃ{keep:01}ね。{speed:05}{tick}{speed:7F}{nl}楽し{keep:01}かった{keep:01}わ。{speed:05}{tick}{speed:7F}また乗りにきま{keep:01}しょう{keep:01}ね」{dedent}{wait}		136
 03_05.DAT_0215D4	render	00BC1F		今日{keep:01}は、{speed:04}{tick}{speed:7F}もう帰ろう{keep:01}か？{wait}		38
-03_05.DAT_0215FE	render	00BC79		帰る		4
+03_05.DAT_0215FE	render	00BC79		帰る	Leave	4
 03_05.DAT_021606	render	00BC89		まだ帰らない		12
 03_05.DAT_021616	render	00BCB8		僕は部屋に帰{keep:01}り、{speed:04}{tick}{speed:7F}残りの時間は{keep:01}ゆっくりと{nl}休養を取ることにし{keep:01}た。{wait}		81
 03_05.DAT_02166B	render	00BE1A		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}何{keep:01}や、{speed:04}{tick}{speed:7F}もう{keep:01}帰ってま{keep:01}うん{keep:02}か？」{dedent}		72
-03_05.DAT_0216B7	render	00BE84		もう帰ろう		10
+03_05.DAT_0216B7	render	00BE84		もう帰ろう	Let's go home	10
 03_05.DAT_0216C5	render	00BE94		{keep:01}もっと遊ぼう		15
 03_05.DAT_0216D8	render	00BEDD		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}何{keep:01}や、{speed:04}{tick}{speed:7F}{keep:01}びっくりさ{keep:01}せんな{keep:01}よ。{speed:05}{tick}{speed:7F}{nl}宿舎{keep:01}なんか{keep:01}寄っとう暇{keep:01}あった{keep:01}ら、{speed:03}{tick}{speed:7F}{keep:01}ちゃうとこ{nl}へ行こ{keep:02}や！」{dedent}{wait}		162
 03_05.DAT_02177E	render	00BF4B		チコ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}けっ、{speed:04}{tick}{speed:7F}{keep:01}しゃ～ない{keep:02}のぅ。{speed:05}{tick}{speed:7F}ほ{keep:01}な、{speed:02}{tick}{speed:7F}帰ろ{keep:01}か。{page}{spacing:00}あ～{keep:01}あ、{speed:02}{tick}{speed:7F}また明{keep:01}日っか{keep:01}ら、{speed:02}{tick}{speed:7F}地獄の訓練が始ま{spacing:01}{nl}{keep:01}るんか思た{keep:01}ら、{speed:03}{tick}{speed:7F}気が滅入る{keep:01}わ。{page}		219
 03_05.DAT_02185D	render	00BF6F		明日も弱音吐くな{keep:01}よ、{speed:04}{tick}{speed:7F}ボ{keep:03}ケッ！」{dedent}{wait}		48
 03_05.DAT_021891	render	00C0FD		{keep:01}ボーボ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}せっかくの休日なの{keep:01}に、{speed:03}{tick}{speed:7F}もう{keep:01}帰ってしまう{nl}の{keep:02}か？」{dedent}		97
-03_05.DAT_0218F6	render	00C167		もう帰ろう		10
+03_05.DAT_0218F6	render	00C167		もう帰ろう	Let's go home	10
 03_05.DAT_021904	render	00C177		{keep:01}もっと遊ぼう		15
 03_05.DAT_021917	render	00C1D2		{keep:01}ボーボ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}いや{keep:01}あ、{speed:02}{tick}{speed:7F}{keep:01}びっくりしてし{keep:01}まった{keep:01}よ。{speed:05}{tick}{speed:7F}{nl}{spacing:00}{given:00}{keep:01}君、{speed:03}{tick}{speed:7F}脅か{keep:01}しっこは無し{spacing:01}{nl}だから{keep:01}ね。{page}さ{keep:01}あ、{speed:04}{tick}{speed:7F}{keep:01}バン{keep:01}バン遊ぶ{keep:01}よ。{speed:05}{tick}{speed:7F}{keep:01}バン{keep:03}バン！」{dedent}{wait}		221
 03_05.DAT_0219F8	render	00C240		{keep:01}ボーボ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}う{keep:02}～ん、{speed:04}{tick}{speed:7F}君がそう言うな{keep:01}ら、{speed:02}{tick}{speed:7F}仕方あるま{keep:01}い。{spacing:01}{page}私{keep:01}は、{speed:02}{tick}{speed:7F}まだまだ元気なのだ{keep:01}が、{speed:04}{tick}{speed:7F}確かに明日{nl}からの訓練を考える{keep:01}と、{speed:04}{tick}{speed:7F}{keep:01}遊んで疲れてし{nl}{keep:01}まっては仕方ない{keep:01}な、{speed:04}{tick}{speed:7F}{keep:02}うん。{page}わ{keep:01}かった{keep:01}よ、{speed:04}{tick}{speed:7F}{keep:02}うん。{speed:05}{tick}{speed:7F}{nl}おとなし{keep:01}く、{speed:02}{tick}{speed:7F}帰ることにする{keep:01}よ」{dedent}{wait}		352
 03_05.DAT_021B5C	render	00C3CE		リリス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}そんな{keep:01}あ、{speed:04}{tick}{speed:7F}もう{keep:01}帰ってしまう{keep:02}の？」{dedent}		78
-03_05.DAT_021BAE	render	00C438		もう帰ろう		10
+03_05.DAT_021BAE	render	00C438		もう帰ろう	Let's go home	10
 03_05.DAT_021BBC	render	00C448		{keep:01}もっと遊ぼう		15
 03_05.DAT_021BCF	render	00C491		リリス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}{keep:01}もー{keep:01}う、{speed:04}{tick}{speed:7F}{given:00}{keep:02}ちゃんた{keep:01}ら、{speed:04}{tick}{speed:7F}{spacing:01}{nl}{keep:01}びっくりさせないで{keep:01}よ！{page}{spacing:00}そうよね{keep:01}え、{speed:04}{tick}{speed:7F}{keep:01}せっかくの日曜日{keep:01}なんだか{keep:01}ら、{speed:04}{tick}{speed:7F}{spacing:01}{nl}{keep:01}もっと遊ばな{keep:01}くっ{keep:02}ちゃ」{dedent}{wait}		224
 03_05.DAT_021CB3	render	00C510		リリス：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}ぶ～～～{keep:02}～っ。{speed:05}{tick}{speed:7F}{keep:01}せっかくの日曜{keep:01}日、{speed:03}{tick}{speed:7F}もう終{keep:01}わ{spacing:01}{nl}ってしまう{keep:01}の？{pause}　{keep:01}もっ{keep:01}と、{speed:04}{tick}{speed:7F}あ{keep:01}～んなこと{keep:01}や、{speed:04}{tick}{speed:7F}{nl}こ{keep:01}～んなこと{keep:01}も、{speed:04}{tick}{speed:7F}{keep:02}たーっく{keep:02}さん、{speed:04}{tick}{speed:7F}した{keep:01}かった{nl}の{keep:02}にぃ。{page}リリス{keep:03}ちゃん、{speed:04}{tick}{speed:7F}かわいそ{keep:01}う」{dedent}{wait}		305
 03_05.DAT_021DE8	render	00C69E		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}もう帰るの{keep:01}か？　{speed:05}{tick}{speed:7F}ま{keep:01}あ、{speed:03}{tick}{speed:7F}明日からのことを{nl}{spacing:00}考える{keep:01}と、{speed:04}{tick}{speed:7F}そろそろ{keep:01}帰ったほうがいいかも{keep:01}な」{dedent}{spacing:01}		156
-03_05.DAT_021E88	render	00C708		もう帰ろう		10
+03_05.DAT_021E88	render	00C708		もう帰ろう	Let's go home	10
 03_05.DAT_021E96	render	00C718		{keep:01}もっと遊ぼう		15
 03_05.DAT_021EA9	render	00C750		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}まだ遊{keep:01}ぶん{keep:01}だった{keep:01}ら、{speed:03}{tick}{speed:7F}わざわざ宿舎{keep:01}なんかに{spacing:01}{nl}立ち寄る{keep:01}な。{speed:04}{tick}{speed:7F}時間の無駄だ{keep:01}ぜ」{dedent}{wait}		141
 03_05.DAT_021F3A	render	00C7BE		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}賢い選択だ{keep:01}な。{speed:05}{tick}{speed:7F}何事もほどほどが{keep:01}ちょうどいい{keep:01}もん{keep:01}さ。{speed:05}{tick}{speed:7F}{nl}{spacing:00}残りの時間{keep:01}は、{speed:04}{tick}{speed:7F}{keep:01}ゆっくりと身体を休める{keep:01}か」{dedent}{spacing:01}{wait}		174
 03_05.DAT_021FEC	render	00C94C		パトリシア：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:03}えーっ、{speed:04}{tick}{speed:7F}もう{keep:01}帰ってしまう{keep:02}の？」{dedent}		77
-03_05.DAT_02203D	render	00C9B6		もう帰ろう		10
+03_05.DAT_02203D	render	00C9B6		もう帰ろう	Let's go home	10
 03_05.DAT_02204B	render	00C9C6		{keep:01}もっと遊ぼう		15
 03_05.DAT_02205E	render	00CA21		パトリシア：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}意地悪だな{keep:01}あ。{speed:05}{tick}{speed:7F}もう帰る{keep:01}なんて{keep:01}もったい{nl}ない{keep:01}わ。{speed:05}{tick}{speed:7F}今日{keep:01}は、{speed:03}{tick}{speed:7F}とこ{keep:01}とん遊{keep:01}ぶんだか{keep:01}ら。{speed:05}{tick}{speed:7F}{nl}さ{keep:01}あ、{speed:03}{tick}{speed:7F}早く{keep:01}こんなところ離れよう{keep:01}よ」{dedent}{wait}		217
 03_05.DAT_02213B	render	00CA8F		パトリシア：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}残念だな{keep:01}あ、{speed:04}{tick}{speed:7F}まだ時間は{keep:01}たっぷりあるの{keep:01}に。{spacing:01}{nl}		93
@@ -424,19 +424,19 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_022342	render	00CCDB		{keep:01}パット：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}よ{keep:01}お、{speed:04}{tick}{speed:7F}{given:00}。{speed:05}{tick}{speed:7F}{nl}今日はどう{keep:01}だっ{keep:01}た？　{speed:05}{tick}{speed:7F}楽し{keep:01}かった{keep:02}か？」{dedent}{wait}		119
 03_05.DAT_0223BD	render	00CD33		{spacing:00}{keep:01}パット{keep:01}は、{speed:03}{tick}{speed:7F}さ{keep:01}らっとそう流す{keep:01}と、{speed:04}{tick}{speed:7F}そのまま自分の{spacing:01}{nl}{keep:01}ベッドに転{keep:01}がって{speed:02}{tick}{speed:7F}寝てし{keep:01}まっ{keep:01}た。{wait}		132
 03_05.DAT_022445	render	00CEC1		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}{keep:01}あ、{speed:04}{tick}{speed:7F}{given:00}{keep:02}さん、{speed:04}{tick}{speed:7F}もう帰られて{spacing:01}{nl}しまうのです{keep:02}か？」{dedent}		110
-03_05.DAT_0224B7	render	00CF2B		もう帰ろう		10
+03_05.DAT_0224B7	render	00CF2B		もう帰ろう	Let's go home	10
 03_05.DAT_0224C5	render	00CF3B		{keep:01}もっと遊ぼう		15
 03_05.DAT_0224D8	render	00CFAB		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:02}あー、{speed:04}{tick}{speed:7F}安心しまし{keep:01}た。{page}{spacing:00}もう{keep:01}帰ってしまわれるのかと{keep:01}思っ{keep:01}て、{speed:04}{tick}{speed:7F}{keep:01}びっくり{spacing:01}{nl}し{keep:01}ちゃいまし{keep:01}た。{page}よ{keep:01}かったで{keep:01}す、{speed:04}{tick}{speed:7F}まだ一緒にいられ{keep:01}て」{dedent}{wait}		217
 03_05.DAT_0225B5	render	00D009		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}そうですよ{keep:01}ね、{speed:04}{tick}{speed:7F}{given:00}{keep:01}さん{keep:01}は、{speed:04}{tick}{speed:7F}{spacing:01}{nl}明日か{keep:01}ら、{speed:02}{tick}{speed:7F}また大変な訓練が始ま{keep:01}るん{nl}ですよ{keep:01}ね」{dedent}{wait}		157
 03_05.DAT_022656	render	00D033		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}今日{keep:01}は、{speed:04}{tick}{speed:7F}ありがとうございまし{keep:01}た。{speed:05}{tick}{speed:7F}{nl}{keep:01}とっても楽し{keep:01}かったで{keep:01}す。{speed:05}{tick}{speed:7F}それで{keep:01}は、{speed:02}{tick}{speed:7F}私は{nl}帰りますか{keep:01}ら。{speed:05}{tick}{speed:7F}さような{keep:01}ら」{dedent}{wait}		200
 03_05.DAT_022722	render	00D186		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{spacing:00}{pair}「{indent}{keep:01}あ、{speed:04}{tick}{speed:7F}{given:00}、{speed:03}{tick}{speed:7F}もう{keep:01}帰っ{keep:01}ちゃうの{keep:02}か？」{dedent}{spacing:01}		96
-03_05.DAT_022786	render	00D1F0		もう帰ろう		10
+03_05.DAT_022786	render	00D1F0		もう帰ろう	Let's go home	10
 03_05.DAT_022794	render	00D200		{keep:01}もっと遊ぼう		15
 03_05.DAT_0227A7	render	00D249		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}なん{keep:01}だ、{speed:04}{tick}{speed:7F}驚かすな{keep:01}よ。{speed:05}{tick}{speed:7F}{nl}{keep:01}だったら{keep:01}さ、{speed:03}{tick}{speed:7F}早く遊びに行こう{keep:01}よ。{speed:05}{tick}{speed:7F}{nl}まだ時間は{keep:01}たっぷりあ{keep:01}るん{keep:01}だ」{dedent}{wait}		176
 03_05.DAT_02285B	render	00D2D8		マリ{keep:01}アン：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}そうだよ{keep:01}な、{speed:04}{tick}{speed:7F}{given:00}{keep:01}は、{speed:02}{tick}{speed:7F}毎日大変{spacing:01}{nl}{keep:01}なんだ{keep:01}もん{keep:01}な。{speed:05}{tick}{speed:7F}無理{keep:01}言ってご{keep:01}めん{keep:01}よ。{speed:05}{tick}{speed:7F}{nl}{keep:02}じゃ、{speed:04}{tick}{speed:7F}私はここで帰る{keep:01}よ。{page}		196
 03_05.DAT_022923	render	00D2F4		また{keep:01}な、{speed:04}{tick}{speed:7F}脱落{keep:01}すんな{keep:02}よ！」{dedent}{wait}		45
 03_05.DAT_022954	render	00D447		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{spacing:00}{keep:02}ちょっ{keep:01}と、{speed:02}{tick}{speed:7F}{given:00}、{speed:04}{tick}{speed:7F}私のことを{spacing:01}{nl}{keep:01}誘っておい{keep:01}て、{speed:04}{tick}{speed:7F}勝手に帰る気かし{keep:02}ら!?」{dedent}		137
-03_05.DAT_0229E1	render	00D4B1		もう帰ろう		10
+03_05.DAT_0229E1	render	00D4B1		もう帰ろう	Let's go home	10
 03_05.DAT_0229EF	render	00D4C1		{keep:01}もっと遊ぼう		15
 03_05.DAT_022A02	render	00D4F9		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}勘弁してほしいです{keep:01}わ、{speed:02}{tick}{speed:7F}{keep:01}まった{keep:01}く。{page}{spacing:00}{keep:02}ちゃんと{keep:01}デート・{keep:01}コースぐらい決めておいて{spacing:01}{nl}ほしいです{keep:01}わ。{speed:04}{tick}{speed:7F}{nl}も{keep:01}う、{speed:04}{tick}{speed:7F}信じられま{keep:01}せん{keep:02}わ！」{dedent}{wait}		209
 03_05.DAT_022AD7	render	00D588		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}あっそ{keep:01}う！　{speed:04}{tick}{speed:7F}あなた最低ですわ{keep:01}ね。{page}		78
@@ -449,6 +449,6 @@ id	kind	refs	dup	jp	en	bytes
 03_05.DAT_022E37	render	00DA95		{keep:01}しょうがな{keep:01}い、また今度来てみよ{keep:01}う。{wait}		45
 03_05.DAT_022EC8	render	00E81D		画像選択エ{keep:01}ラー{pause}		19
 03_05.DAT_022EDF	render	00E91D		画像選択エ{keep:01}ラー{pause}		19
-03_05.DAT_022EF6	render	00F560		{keep:01}セーブします{keep:01}か？		22
-03_05.DAT_022F10	render	00F594		する		4
-03_05.DAT_022F18	render	00F5A4		しない		6
+03_05.DAT_022EF6	render	00F560		{keep:01}セーブします{keep:01}か？	Save your game?	22
+03_05.DAT_022F10	render	00F594		する	Yes	4
+03_05.DAT_022F18	render	00F5A4		しない	No	6

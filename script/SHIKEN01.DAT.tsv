@@ -1,146 +1,146 @@
 id	kind	refs	dup	jp	en	bytes
-SHIKEN01.DAT_0032F4	render	000208		第{zero:01}問		7
-SHIKEN01.DAT_0032FF	render	00021A		第１０問		8
-SHIKEN01.DAT_00330B	render	000225		　グ{keep:01}リッ{keep:01}ケンは武器を{nl}どのように携帯してい{keep:01}る？{nl}		57
-SHIKEN01.DAT_003348	render	000242		背中に十文字に		14
-SHIKEN01.DAT_00335A	render	000252		懐の中に		8
-SHIKEN01.DAT_003366	render	000262		両腰に一刀づつ		14
-SHIKEN01.DAT_003378	render	000272		御付の部下に持たせている		24
-SHIKEN01.DAT_003394	render	000314		第{zero:01}問		7
-SHIKEN01.DAT_00339F	render	000326		第１０問		8
-SHIKEN01.DAT_0033AB	render	000331		　ガイアが唯一乗せる{nl}人間は{keep:01}誰？{nl}		37
-SHIKEN01.DAT_0033D4	render	00034E		ホルス・サラ{keep:01}シュ{keep:01}タン		26
-SHIKEN01.DAT_0033F2	render	00035E		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア		38
-SHIKEN01.DAT_00341C	render	00036E		シグナス・ブライ{keep:01}トン		23
-SHIKEN01.DAT_003437	render	00037E		ギル{keep:01}ティ・{keep:01}ジャド		22
-SHIKEN01.DAT_003451	render	000420		第{zero:01}問		7
-SHIKEN01.DAT_00345C	render	000432		第１０問		8
-SHIKEN01.DAT_003468	render	00043D		　海竜隊の隊員は現在何{keep:01}名？{nl}		31
-SHIKEN01.DAT_00348B	render	00045A		６名		4
-SHIKEN01.DAT_003493	render	00046A		１０名		6
-SHIKEN01.DAT_00349D	render	00047A		１７名		6
-SHIKEN01.DAT_0034A7	render	00048A		２５名		6
-SHIKEN01.DAT_0034B1	render	00052C		第{zero:01}問		7
-SHIKEN01.DAT_0034BC	render	00053E		第１０問		8
-SHIKEN01.DAT_0034C8	render	000549		　若干２３歳で海竜隊の{nl}隊長の座についた天才児は{keep:01}誰？{nl}		57
-SHIKEN01.DAT_003505	render	000566		マイケル・{keep:01}シュ{keep:01}ワンツ		26
-SHIKEN01.DAT_003523	render	000576		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ		40
-SHIKEN01.DAT_00354F	render	000586		ギル{keep:01}ティ・{keep:01}ジャド		22
-SHIKEN01.DAT_003569	render	000596		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア		38
-SHIKEN01.DAT_003593	render	000638		第{zero:01}問		7
-SHIKEN01.DAT_00359E	render	00064A		第１０問		8
-SHIKEN01.DAT_0035AA	render	000655		　ギル{keep:01}ティの{keep:01}ニック{keep:01}ネーム{keep:01}は？{nl}		42
-SHIKEN01.DAT_0035D8	render	000672		{keep:01}ギール		9
-SHIKEN01.DAT_0035E5	render	000682		{keep:01}ゴッド・{keep:01}ボーイ		20
-SHIKEN01.DAT_0035FD	render	000692		ギギ様		6
-SHIKEN01.DAT_003607	render	0006A2		{keep:01}ラッ{keep:01}キー・{keep:01}ボーイ		25
-SHIKEN01.DAT_003624	render	000744		第{zero:01}問		7
-SHIKEN01.DAT_00362F	render	000756		第１０問		8
-SHIKEN01.DAT_00363B	render	000761		　ドラ{keep:01}ゴンナイツの隊長で{nl}他国出身の者は{keep:01}誰？{nl}		52
-SHIKEN01.DAT_003673	render	00077E		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア		38
-SHIKEN01.DAT_00369D	render	00078E		ホルス・サラ{keep:01}シュ{keep:01}タン		26
-SHIKEN01.DAT_0036BB	render	00079E		ギル{keep:01}ティ・{keep:01}ジャド		22
-SHIKEN01.DAT_0036D5	render	0007AE		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ		40
-SHIKEN01.DAT_003701	render	000850		第{zero:01}問		7
-SHIKEN01.DAT_00370C	render	000862		第１０問		8
-SHIKEN01.DAT_003718	render	00086D		　この中で{pair}『{indent}暁の三竜{keep:01}士』{dedent}{nl}でないの{keep:01}は？{nl}		52
-SHIKEN01.DAT_003750	render	00088A		ギル{keep:01}ティ・{keep:01}ジャド		22
-SHIKEN01.DAT_00376A	render	00089A		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ		40
-SHIKEN01.DAT_003796	render	0008AA		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア		38
-SHIKEN01.DAT_0037C0	render	0008BA		ホルス・サラ{keep:01}シュ{keep:01}タン		26
-SHIKEN01.DAT_0037DE	render	00095C		第{zero:01}問		7
-SHIKEN01.DAT_0037E9	render	00096E		第１０問		8
-SHIKEN01.DAT_0037F5	render	000979		　マイケル・{keep:01}シュ{keep:01}ワンツは{nl}どこの部隊の{keep:01}エー{keep:01}ス？{nl}		60
-SHIKEN01.DAT_003835	render	000996		空竜隊		6
-SHIKEN01.DAT_00383F	render	0009A6		陸竜隊		6
-SHIKEN01.DAT_003849	render	0009B6		海竜隊		6
-SHIKEN01.DAT_003853	render	0009C6		地竜隊		6
-SHIKEN01.DAT_00385D	render	000A68		第{zero:01}問		7
-SHIKEN01.DAT_003868	render	000A7A		第１０問		8
-SHIKEN01.DAT_003874	render	000A85		　地竜隊の隊員で{nl}とにかく酒好きで浴びるように{nl}{keep:01}飲んでいるの{keep:01}は？{nl}		72
-SHIKEN01.DAT_0038C0	render	000AA2		{keep:01}バー{keep:01}ナード・{keep:01}カー{keep:01}ニー		32
-SHIKEN01.DAT_0038E4	render	000AB2		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア		38
-SHIKEN01.DAT_00390E	render	000AC2		シグナス・ブライ{keep:01}トン		23
-SHIKEN01.DAT_003929	render	000AD2		マ{keep:01}ディ{keep:01}カン・クロウ		24
-SHIKEN01.DAT_003945	render	000B74		第{zero:01}問		7
-SHIKEN01.DAT_003950	render	000B86		第１０問		8
-SHIKEN01.DAT_00395C	render	000B91		　カイ{keep:01}ザードラ{keep:01}ゴンは{nl}何体い{keep:01}る？{nl}		43
-SHIKEN01.DAT_00398B	render	000BAE		１体のみ		8
-SHIKEN01.DAT_003997	render	000BBE		３体		4
-SHIKEN01.DAT_00399F	render	000BCE		８体		4
-SHIKEN01.DAT_0039A7	render	000BDE		数えられない		12
-SHIKEN01.DAT_0039B7	render	000C80		第{zero:01}問		7
-SHIKEN01.DAT_0039C2	render	000C92		第１０問		8
-SHIKEN01.DAT_0039CE	render	000C9D		　外出{keep:01}時、制服の着用を{nl}義務づけられているの{keep:01}は？{nl}		56
-SHIKEN01.DAT_003A0A	render	000CBA		ドラ{keep:01}ゴンナイツの隊員全員		27
-SHIKEN01.DAT_003A29	render	000CCA		隊長以外の全員		14
-SHIKEN01.DAT_003A3B	render	000CDA		研修生全員		10
-SHIKEN01.DAT_003A49	render	000CEA		隊長のみ		8
-SHIKEN01.DAT_003A55	render	000D8C		第{zero:01}問		7
-SHIKEN01.DAT_003A60	render	000D9E		第１０問		8
-SHIKEN01.DAT_003A6C	render	000DA9		　ドラ{keep:01}ゴンナイツを目指す者の{nl}半数以上はどの部隊に憧れて{keep:01}やってく{keep:01}る？{nl}		79
-SHIKEN01.DAT_003ABF	render	000DC6		風竜隊		6
-SHIKEN01.DAT_003AC9	render	000DD6		海竜隊		6
-SHIKEN01.DAT_003AD3	render	000DE6		地竜隊		6
-SHIKEN01.DAT_003ADD	render	000DF6		空竜隊		6
-SHIKEN01.DAT_003AE7	render	000E98		第{zero:01}問		7
-SHIKEN01.DAT_003AF2	render	000EAA		第１０問		8
-SHIKEN01.DAT_003AFE	render	000EB5		　グ{keep:01}リッ{keep:01}ケンが駆る{nl}ドラ{keep:01}ゴンの種類{keep:01}は？{nl}		52
-SHIKEN01.DAT_003B36	render	000ED2		ドラ{keep:01}ゴンサウルス		19
-SHIKEN01.DAT_003B4D	render	000EE2		マ{keep:01}ウントドラ{keep:01}ゴン		22
-SHIKEN01.DAT_003B67	render	000EF2		グ{keep:01}レートタスクドラ{keep:01}ゴン		28
-SHIKEN01.DAT_003B87	render	000F02		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー		27
-SHIKEN01.DAT_003BA6	render	000FA4		第{zero:01}問		7
-SHIKEN01.DAT_003BB1	render	000FB6		第１０問		8
-SHIKEN01.DAT_003BBD	render	000FC1		　前足の代わりに{nl}巨大な羽を蓄{keep:01}え、後ろ足で二足歩行が{nl}できるドラ{keep:01}ゴンの名前{keep:01}は？{nl}		89
-SHIKEN01.DAT_003C1A	render	000FDE		ガイア		6
-SHIKEN01.DAT_003C24	render	000FEE		プロメテウス		12
-SHIKEN01.DAT_003C34	render	000FFE		バムル		6
-SHIKEN01.DAT_003C3E	render	00100E		{keep:01}ギャ{keep:01}モン		14
-SHIKEN01.DAT_003C50	render	0010B0		第{zero:01}問		7
-SHIKEN01.DAT_003C5B	render	0010C2		第１０問		8
-SHIKEN01.DAT_003C67	render	0010CD		　{pair}『{indent}太陽の大虐{keep:01}殺』{dedent}という{nl}事件で何人の教官が犠牲に{keep:01}なっ{keep:01}た？{nl}		75
-SHIKEN01.DAT_003CB6	render	0010EA		１人も犠牲に{keep:01}なっていない		27
-SHIKEN01.DAT_003CD5	render	0010FA		２人		4
-SHIKEN01.DAT_003CDD	render	00110A		７人		4
-SHIKEN01.DAT_003CE5	render	00111A		１０人		6
-SHIKEN01.DAT_003CEF	render	0011BC		第{zero:01}問		7
-SHIKEN01.DAT_003CFA	render	0011CE		第１０問		8
-SHIKEN01.DAT_003D06	render	0011D9		　昨年の合格者の数{keep:01}は？{nl}		27
-SHIKEN01.DAT_003D25	render	0011F6		３名		4
-SHIKEN01.DAT_003D2D	render	001206		８名		4
-SHIKEN01.DAT_003D35	render	001216		１１名		6
-SHIKEN01.DAT_003D3F	render	001226		２２名		6
-SHIKEN01.DAT_003D49	render	0012C8		第{zero:01}問		7
-SHIKEN01.DAT_003D54	render	0012DA		第１０問		8
-SHIKEN01.DAT_003D60	render	0012E5		　ドラ{keep:01}ゴンナイツの{nl}隊員の間で絶対的な規則に{keep:01}よって{nl}守られているもの{keep:01}は？{nl}		83
-SHIKEN01.DAT_003DB7	render	001302		ドラ{keep:01}ゴンと正しく付き合うこと		31
-SHIKEN01.DAT_003DDA	render	001312		連帯感		6
-SHIKEN01.DAT_003DE4	render	001322		誇りと威厳を{keep:01}持った行動		25
-SHIKEN01.DAT_003E01	render	001332		使命を第一に考えること		22
-SHIKEN01.DAT_003E1B	render	0013D4		第{zero:01}問		7
-SHIKEN01.DAT_003E26	render	0013E6		第１０問		8
-SHIKEN01.DAT_003E32	render	0013F1		　ドラ{keep:01}ゴンナイツの研修は{nl}月～土曜日まで毎日何時間行われ{keep:01}る？{nl}		68
-SHIKEN01.DAT_003E7A	render	00140E		３時間		6
-SHIKEN01.DAT_003E84	render	00141E		８時間		6
-SHIKEN01.DAT_003E8E	render	00142E		１１時間		8
-SHIKEN01.DAT_003E9A	render	00143E		１４時間		8
-SHIKEN01.DAT_003EA6	render	0014E0		第{zero:01}問		7
-SHIKEN01.DAT_003EB1	render	0014F2		第１０問		8
-SHIKEN01.DAT_003EBD	render	0014FD		　研修は学科と何に{nl}大きく分けられ{keep:01}る？{nl}		43
-SHIKEN01.DAT_003EEC	render	00151A		訓練		4
-SHIKEN01.DAT_003EF4	render	00152A		魔法		4
-SHIKEN01.DAT_003EFC	render	00153A		ドラ{keep:01}ゴンの世話		17
-SHIKEN01.DAT_003F11	render	00154A		実技		4
-SHIKEN01.DAT_003F19	render	0015EC		第{zero:01}問		7
-SHIKEN01.DAT_003F24	render	0015FE		第１０問		8
-SHIKEN01.DAT_003F30	render	001609		　研修生の最終試験は{nl}{keep:01}カーベクス山のどこで行われ{keep:01}る？{nl}		60
-SHIKEN01.DAT_003F70	render	001626		頂上		4
-SHIKEN01.DAT_003F78	render	001636		ふもとの洞窟の中		16
-SHIKEN01.DAT_003F8C	render	001646		聖地		4
-SHIKEN01.DAT_003F94	render	001656		地底湖のほとり		14
-SHIKEN01.DAT_004006	render	00237B		画像選択エ{keep:01}ラー{pause}		19
-SHIKEN01.DAT_00401D	render	00247B		画像選択エ{keep:01}ラー{pause}		19
-SHIKEN01.DAT_004034	render	0030BE		{keep:01}セーブします{keep:01}か？		22
-SHIKEN01.DAT_00404E	render	0030F2		する		4
-SHIKEN01.DAT_004056	render	003102		しない		6
+SHIKEN01.DAT_0032F4	render	000208		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_0032FF	render	00021A		第１０問	Question 10	8
+SHIKEN01.DAT_00330B	render	000225		　グ{keep:01}リッ{keep:01}ケンは武器を{nl}どのように携帯してい{keep:01}る？{nl}	How does Glicken carry his weapons?	57
+SHIKEN01.DAT_003348	render	000242		背中に十文字に	Crossed on his back	14
+SHIKEN01.DAT_00335A	render	000252		懐の中に	Tucked inside his shirt	8
+SHIKEN01.DAT_003366	render	000262		両腰に一刀づつ	One at each hip	14
+SHIKEN01.DAT_003378	render	000272		御付の部下に持たせている	He has an attendant carry them	24
+SHIKEN01.DAT_003394	render	000314		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_00339F	render	000326		第１０問	Question 10	8
+SHIKEN01.DAT_0033AB	render	000331		　ガイアが唯一乗せる{nl}人間は{keep:01}誰？{nl}	Who is the only human Gaia will let on its back?	37
+SHIKEN01.DAT_0033D4	render	00034E		ホルス・サラ{keep:01}シュ{keep:01}タン	Horus Sarashtan	26
+SHIKEN01.DAT_0033F2	render	00035E		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア	Glicken Backfire	38
+SHIKEN01.DAT_00341C	render	00036E		シグナス・ブライ{keep:01}トン	Cygnus Brighton	23
+SHIKEN01.DAT_003437	render	00037E		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
+SHIKEN01.DAT_003451	render	000420		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_00345C	render	000432		第１０問	Question 10	8
+SHIKEN01.DAT_003468	render	00043D		　海竜隊の隊員は現在何{keep:01}名？{nl}	How many members does the Sea Dragon Corps currently have?	31
+SHIKEN01.DAT_00348B	render	00045A		６名	6 members	4
+SHIKEN01.DAT_003493	render	00046A		１０名	10 members	6
+SHIKEN01.DAT_00349D	render	00047A		１７名	17 members	6
+SHIKEN01.DAT_0034A7	render	00048A		２５名	25 members	6
+SHIKEN01.DAT_0034B1	render	00052C		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_0034BC	render	00053E		第１０問	Question 10	8
+SHIKEN01.DAT_0034C8	render	000549		　若干２３歳で海竜隊の{nl}隊長の座についた天才児は{keep:01}誰？{nl}	Who is the prodigy who became captain of the Sea Dragon Corps at only 23?	57
+SHIKEN01.DAT_003505	render	000566		マイケル・{keep:01}シュ{keep:01}ワンツ	Michael Schwantz	26
+SHIKEN01.DAT_003523	render	000576		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ	Rubengartz Hathaway	40
+SHIKEN01.DAT_00354F	render	000586		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
+SHIKEN01.DAT_003569	render	000596		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア	Glicken Backfire	38
+SHIKEN01.DAT_003593	render	000638		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_00359E	render	00064A		第１０問	Question 10	8
+SHIKEN01.DAT_0035AA	render	000655		　ギル{keep:01}ティの{keep:01}ニック{keep:01}ネーム{keep:01}は？{nl}	What is Guilty's nickname?	42
+SHIKEN01.DAT_0035D8	render	000672		{keep:01}ギール	Gil	9
+SHIKEN01.DAT_0035E5	render	000682		{keep:01}ゴッド・{keep:01}ボーイ	God Boy	20
+SHIKEN01.DAT_0035FD	render	000692		ギギ様	Gigi-sama	6
+SHIKEN01.DAT_003607	render	0006A2		{keep:01}ラッ{keep:01}キー・{keep:01}ボーイ	Lucky Boy	25
+SHIKEN01.DAT_003624	render	000744		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_00362F	render	000756		第１０問	Question 10	8
+SHIKEN01.DAT_00363B	render	000761		　ドラ{keep:01}ゴンナイツの隊長で{nl}他国出身の者は{keep:01}誰？{nl}	Which captain of the Dragon Knights is from another nation?	52
+SHIKEN01.DAT_003673	render	00077E		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア	Glicken Backfire	38
+SHIKEN01.DAT_00369D	render	00078E		ホルス・サラ{keep:01}シュ{keep:01}タン	Horus Sarashtan	26
+SHIKEN01.DAT_0036BB	render	00079E		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
+SHIKEN01.DAT_0036D5	render	0007AE		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ	Rubengartz Hathaway	40
+SHIKEN01.DAT_003701	render	000850		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_00370C	render	000862		第１０問	Question 10	8
+SHIKEN01.DAT_003718	render	00086D		　この中で{pair}『{indent}暁の三竜{keep:01}士』{dedent}{nl}でないの{keep:01}は？{nl}	Which of these is not one of the 'Three Dragoons of Dawn'?	52
+SHIKEN01.DAT_003750	render	00088A		ギル{keep:01}ティ・{keep:01}ジャド	Guilty Jad	22
+SHIKEN01.DAT_00376A	render	00089A		{keep:01}ルー{keep:01}ベンガルツ・{keep:01}ハッサ{keep:01}ウェイ	Rubengartz Hathaway	40
+SHIKEN01.DAT_003796	render	0008AA		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア	Glicken Backfire	38
+SHIKEN01.DAT_0037C0	render	0008BA		ホルス・サラ{keep:01}シュ{keep:01}タン	Horus Sarashtan	26
+SHIKEN01.DAT_0037DE	render	00095C		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_0037E9	render	00096E		第１０問	Question 10	8
+SHIKEN01.DAT_0037F5	render	000979		　マイケル・{keep:01}シュ{keep:01}ワンツは{nl}どこの部隊の{keep:01}エー{keep:01}ス？{nl}	Michael Schwantz is the ace of which corps?	60
+SHIKEN01.DAT_003835	render	000996		空竜隊	Sky Dragon Corps	6
+SHIKEN01.DAT_00383F	render	0009A6		陸竜隊	Land Dragon Corps	6
+SHIKEN01.DAT_003849	render	0009B6		海竜隊	Sea Dragon Corps	6
+SHIKEN01.DAT_003853	render	0009C6		地竜隊	Earth Dragon Corps	6
+SHIKEN01.DAT_00385D	render	000A68		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003868	render	000A7A		第１０問	Question 10	8
+SHIKEN01.DAT_003874	render	000A85		　地竜隊の隊員で{nl}とにかく酒好きで浴びるように{nl}{keep:01}飲んでいるの{keep:01}は？{nl}	Which member of the Earth Dragon Corps simply loves liquor and drinks like a fish?	72
+SHIKEN01.DAT_0038C0	render	000AA2		{keep:01}バー{keep:01}ナード・{keep:01}カー{keep:01}ニー	Bernard Carney	32
+SHIKEN01.DAT_0038E4	render	000AB2		グ{keep:01}リッ{keep:01}ケン・{keep:01}バック{keep:01}ファイア	Glicken Backfire	38
+SHIKEN01.DAT_00390E	render	000AC2		シグナス・ブライ{keep:01}トン	Cygnus Brighton	23
+SHIKEN01.DAT_003929	render	000AD2		マ{keep:01}ディ{keep:01}カン・クロウ	Madigan Crow	24
+SHIKEN01.DAT_003945	render	000B74		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003950	render	000B86		第１０問	Question 10	8
+SHIKEN01.DAT_00395C	render	000B91		　カイ{keep:01}ザードラ{keep:01}ゴンは{nl}何体い{keep:01}る？{nl}	How many Kaiser Dragons are there?	43
+SHIKEN01.DAT_00398B	render	000BAE		１体のみ	Only 1	8
+SHIKEN01.DAT_003997	render	000BBE		３体	3	4
+SHIKEN01.DAT_00399F	render	000BCE		８体	8	4
+SHIKEN01.DAT_0039A7	render	000BDE		数えられない	Too many to count	12
+SHIKEN01.DAT_0039B7	render	000C80		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_0039C2	render	000C92		第１０問	Question 10	8
+SHIKEN01.DAT_0039CE	render	000C9D		　外出{keep:01}時、制服の着用を{nl}義務づけられているの{keep:01}は？{nl}	Who must wear a uniform when out?	56
+SHIKEN01.DAT_003A0A	render	000CBA		ドラ{keep:01}ゴンナイツの隊員全員	Every member of the Dragon Knights	27
+SHIKEN01.DAT_003A29	render	000CCA		隊長以外の全員	Everyone but the captains	14
+SHIKEN01.DAT_003A3B	render	000CDA		研修生全員	Every trainee	10
+SHIKEN01.DAT_003A49	render	000CEA		隊長のみ	Only the captains	8
+SHIKEN01.DAT_003A55	render	000D8C		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003A60	render	000D9E		第１０問	Question 10	8
+SHIKEN01.DAT_003A6C	render	000DA9		　ドラ{keep:01}ゴンナイツを目指す者の{nl}半数以上はどの部隊に憧れて{keep:01}やってく{keep:01}る？{nl}	More than half of those who aim for the Dragon Knights come because they admire which corps?	79
+SHIKEN01.DAT_003ABF	render	000DC6		風竜隊	Wind Dragon Corps	6
+SHIKEN01.DAT_003AC9	render	000DD6		海竜隊	Sea Dragon Corps	6
+SHIKEN01.DAT_003AD3	render	000DE6		地竜隊	Earth Dragon Corps	6
+SHIKEN01.DAT_003ADD	render	000DF6		空竜隊	Sky Dragon Corps	6
+SHIKEN01.DAT_003AE7	render	000E98		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003AF2	render	000EAA		第１０問	Question 10	8
+SHIKEN01.DAT_003AFE	render	000EB5		　グ{keep:01}リッ{keep:01}ケンが駆る{nl}ドラ{keep:01}ゴンの種類{keep:01}は？{nl}	What kind of dragon does Glicken ride?	52
+SHIKEN01.DAT_003B36	render	000ED2		ドラ{keep:01}ゴンサウルス	Dragonsaurus	19
+SHIKEN01.DAT_003B4D	render	000EE2		マ{keep:01}ウントドラ{keep:01}ゴン	Mount Dragon	22
+SHIKEN01.DAT_003B67	render	000EF2		グ{keep:01}レートタスクドラ{keep:01}ゴン	Great Tusk Dragon	28
+SHIKEN01.DAT_003B87	render	000F02		ドラ{keep:01}ゴン{keep:01}フェア{keep:01}リー	Dragon Fairy	27
+SHIKEN01.DAT_003BA6	render	000FA4		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003BB1	render	000FB6		第１０問	Question 10	8
+SHIKEN01.DAT_003BBD	render	000FC1		　前足の代わりに{nl}巨大な羽を蓄{keep:01}え、後ろ足で二足歩行が{nl}できるドラ{keep:01}ゴンの名前{keep:01}は？{nl}	What is the name of the dragon that has huge wings in place of its forelegs and can walk upright on its hind legs?	89
+SHIKEN01.DAT_003C1A	render	000FDE		ガイア	Gaia	6
+SHIKEN01.DAT_003C24	render	000FEE		プロメテウス	Prometheus	12
+SHIKEN01.DAT_003C34	render	000FFE		バムル	Bamul	6
+SHIKEN01.DAT_003C3E	render	00100E		{keep:01}ギャ{keep:01}モン	Gammon	14
+SHIKEN01.DAT_003C50	render	0010B0		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003C5B	render	0010C2		第１０問	Question 10	8
+SHIKEN01.DAT_003C67	render	0010CD		　{pair}『{indent}太陽の大虐{keep:01}殺』{dedent}という{nl}事件で何人の教官が犠牲に{keep:01}なっ{keep:01}た？{nl}	How many instructors fell victim to the incident called the 'Massacre of the Sun'?	75
+SHIKEN01.DAT_003CB6	render	0010EA		１人も犠牲に{keep:01}なっていない	Not a single one	27
+SHIKEN01.DAT_003CD5	render	0010FA		２人	2 instructors	4
+SHIKEN01.DAT_003CDD	render	00110A		７人	7 instructors	4
+SHIKEN01.DAT_003CE5	render	00111A		１０人	10 instructors	6
+SHIKEN01.DAT_003CEF	render	0011BC		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003CFA	render	0011CE		第１０問	Question 10	8
+SHIKEN01.DAT_003D06	render	0011D9		　昨年の合格者の数{keep:01}は？{nl}	How many people passed last year?	27
+SHIKEN01.DAT_003D25	render	0011F6		３名	3 people	4
+SHIKEN01.DAT_003D2D	render	001206		８名	8 people	4
+SHIKEN01.DAT_003D35	render	001216		１１名	11 people	6
+SHIKEN01.DAT_003D3F	render	001226		２２名	22 people	6
+SHIKEN01.DAT_003D49	render	0012C8		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003D54	render	0012DA		第１０問	Question 10	8
+SHIKEN01.DAT_003D60	render	0012E5		　ドラ{keep:01}ゴンナイツの{nl}隊員の間で絶対的な規則に{keep:01}よって{nl}守られているもの{keep:01}は？{nl}	Among the members of the Dragon Knights, what is protected by absolute rules?	83
+SHIKEN01.DAT_003DB7	render	001302		ドラ{keep:01}ゴンと正しく付き合うこと	Getting along with dragons properly	31
+SHIKEN01.DAT_003DDA	render	001312		連帯感	Solidarity	6
+SHIKEN01.DAT_003DE4	render	001322		誇りと威厳を{keep:01}持った行動	Acting with pride and dignity	25
+SHIKEN01.DAT_003E01	render	001332		使命を第一に考えること	Putting the mission first	22
+SHIKEN01.DAT_003E1B	render	0013D4		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003E26	render	0013E6		第１０問	Question 10	8
+SHIKEN01.DAT_003E32	render	0013F1		　ドラ{keep:01}ゴンナイツの研修は{nl}月～土曜日まで毎日何時間行われ{keep:01}る？{nl}	How many hours a day does Dragon Knights training run, every day from Monday to Saturday?	68
+SHIKEN01.DAT_003E7A	render	00140E		３時間	3 hours	6
+SHIKEN01.DAT_003E84	render	00141E		８時間	8 hours	6
+SHIKEN01.DAT_003E8E	render	00142E		１１時間	11 hours	8
+SHIKEN01.DAT_003E9A	render	00143E		１４時間	14 hours	8
+SHIKEN01.DAT_003EA6	render	0014E0		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003EB1	render	0014F2		第１０問	Question 10	8
+SHIKEN01.DAT_003EBD	render	0014FD		　研修は学科と何に{nl}大きく分けられ{keep:01}る？{nl}	Training is broadly divided into academics and what?	43
+SHIKEN01.DAT_003EEC	render	00151A		訓練	Drills	4
+SHIKEN01.DAT_003EF4	render	00152A		魔法	Magic	4
+SHIKEN01.DAT_003EFC	render	00153A		ドラ{keep:01}ゴンの世話	Dragon care	17
+SHIKEN01.DAT_003F11	render	00154A		実技	Practical skills	4
+SHIKEN01.DAT_003F19	render	0015EC		第{zero:01}問	Question [zer01]	7
+SHIKEN01.DAT_003F24	render	0015FE		第１０問	Question 10	8
+SHIKEN01.DAT_003F30	render	001609		　研修生の最終試験は{nl}{keep:01}カーベクス山のどこで行われ{keep:01}る？{nl}	Where on Mount Carbex is the final exam for trainees held?	60
+SHIKEN01.DAT_003F70	render	001626		頂上	The summit	4
+SHIKEN01.DAT_003F78	render	001636		ふもとの洞窟の中	In a cave at the foot	16
+SHIKEN01.DAT_003F8C	render	001646		聖地	The sanctuary	4
+SHIKEN01.DAT_003F94	render	001656		地底湖のほとり	The shore of the cave lake	14
+SHIKEN01.DAT_004006	render	00237B		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+SHIKEN01.DAT_00401D	render	00247B		画像選択エ{keep:01}ラー{pause}	Image selection error	19
+SHIKEN01.DAT_004034	render	0030BE		{keep:01}セーブします{keep:01}か？	Save your game?	22
+SHIKEN01.DAT_00404E	render	0030F2		する	Yes	4
+SHIKEN01.DAT_004056	render	003102		しない	No	6

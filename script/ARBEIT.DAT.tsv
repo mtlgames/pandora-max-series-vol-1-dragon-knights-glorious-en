@@ -63,6 +63,6 @@ ARBEIT.DAT_004588	render	002326		{speed:00}Ｅ		5
 ARBEIT.DAT_004591	render	002338		{speed:00}Ｆ		5
 ARBEIT.DAT_0045FA	render	002F84		画像選択エ{keep:01}ラー{pause}		19
 ARBEIT.DAT_004611	render	003084		画像選択エ{keep:01}ラー{pause}		19
-ARBEIT.DAT_004628	render	003CC7		{keep:01}セーブします{keep:01}か？		22
-ARBEIT.DAT_004642	render	003CFB		する		4
-ARBEIT.DAT_00464A	render	003D0B		しない		6
+ARBEIT.DAT_004628	render	003CC7		{keep:01}セーブします{keep:01}か？	Save your game?	22
+ARBEIT.DAT_004642	render	003CFB		する	Yes	4
+ARBEIT.DAT_00464A	render	003D0B		しない	No	6

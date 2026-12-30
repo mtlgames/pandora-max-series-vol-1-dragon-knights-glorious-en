@@ -66,6 +66,18 @@ If the glossary check is wrong for a line (a term used in another sense), reword
   if it still can't, keep the meaning and report `LONG: id`.
 - ・・・ and … are `...`, ！？ is `!?`, 〜 and long dashes become stretched letters or `--`.
 
+## Mistakes reviewers found in earlier batches
+- A counter that can be 1: "[dec22] orders" reads "1 orders". Phrase it so any number works ("Orders right: [dec22]").
+- Clipped or headline English in titles and labels ("Monster King Is Here"). Write what an English game would print.
+- Calques that name the action literally ("closes the eyes", "lazy air", "sweeps the feet"). Say what happens.
+- Jokes and made-up exclamations left in romaji. Give them an English joke.
+- Dropping a detail to fit. Rephrase the whole line first.
+
+## Recurring phrases already set
+- Notices: `Set down "X".`, `Gave "X".`, `Received "X".`, `Got "X"!`
+- Lilith: 少年 to the hero = "kid"; her ファイト！ = "Go, go, go!"; 例の物 = "the usual items". Tartos: 腰抜け = "gutless wonders".
+- 食堂 at the Dragon Knights = "mess hall".
+
 ## Consistency
 Never edit `glossary.md` or `tools/`. For a recurring name or term not in it, pick a form, use it consistently, and
 report it.
