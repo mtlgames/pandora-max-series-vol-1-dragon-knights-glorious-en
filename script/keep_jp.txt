@@ -1,0 +1,13 @@
+# id reason: rows no translator writes
+MINI3D.BIN_00047C digits only
+MINI3D.BIN_000494 digits only
+SLPS_023.91_069BE0 HP/TP template in the tiny numeric font
+NAME.BIN_000DC3 underscore ruler and name substitution
+NAME.BIN_000DFA underscore ruler and name substitution
+NAME.BIN_000C80 name grid, written by the build (tools/marker.py GRID)
+NAME.BIN_000CB2 name grid, written by the build
+NAME.BIN_000CE4 name grid, written by the build
+NAME.BIN_000D16 name grid, written by the build
+NAME.BIN_000D48 name grid, written by the build
+NAME.BIN_000D7A name grid, written by the build
+SLPS_023.91_05C99C BIOS card title, 46-byte fullwidth CP932, written by the build

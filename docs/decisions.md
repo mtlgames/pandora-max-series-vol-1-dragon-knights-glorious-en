@@ -16,3 +16,5 @@ D1-D8 are the owner's standing answers, given in the run prompt before work star
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through checkpoints |
 | D7 | 2026-12-31 | Review agent | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
 | D8 | 2026-12-31 | Existing saves | use the user's, none | None provided; build the debug tool |
+| D9 | 2026-12-31 | Names with no official or fan English (agent default under D2 and D6; the user may change any) | bare Hepburn (Daiku, Ririsu), Western spellings of the katakana | Western spellings: Daik Thompson (not "Dyke", a slur in English), Lilith, Bamul, Glicken. Chill follows the disc's own `CHILLFNT.BIN` |
+| D10 | 2026-12-31 | Item notices (「X」を手に入れた) | "GET!", plain sentence | `Got "X"!`, `Received "X".`, `Bought "X".`, `Paid "30 gold".` |
