@@ -146,9 +146,9 @@ def make_patch(scripts, orig, built, out):
         cmds = [PY + [f"{scripts}/bps.py", "make", str(orig), str(built), str(out)]]
     else:
         size = min(max(orig.stat().st_size, 1 << 20), 1 << 31)
-        cmds = [[xdelta(), "-f", "-e", "-9", "-A=", "-B", str(b), "-W", str(min(b, 1 << 26)), "-I", "0",
+        cmds = [[xdelta(), "-f", "-e", "-6", "-A=", "-B", str(b), "-W", str(min(b, 1 << 26)), "-I", "0",
                  *(["-C", "16,8,4,128,16,64,128"] if b > 400 << 20 else []), "-s", str(orig), str(built), str(out)]
-                for b in sorted({size, min(size, 1 << 26)}, reverse=True)]
+                for b in sorted({size, min(size, 1 << 26)}, reverse=True)]  # -6 avoids -9 emitting VCDIFF RUN on 0xC0 sector in WALLWIN.DIV
     return None if any(not subprocess.run(cmd, cwd=ROOT).returncode for cmd in cmds) else "patch tool failed"
 
 

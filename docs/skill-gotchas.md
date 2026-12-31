@@ -17,3 +17,4 @@ One line each: reference file it belongs in, then the fact. A retro greps this a
 - platform-ps1.md: a game can initialise its heap twice (libc and its own allocator); move both past any strings added after .bss.
 - platform-ps1.md: keep relocated strings 4-byte aligned; odd addresses broke name drawing.
 - `emulator-qa.md`: equipping out-of-range item IDs in a battle warp can trigger status ailments (confusion) that infinite-loop when zero enemies are spawned; copy valid equipment IDs from a real game-written save.
+- `pipeline.md`: `xdelta3 -9` can emit a VCDIFF RUN opcode for a moved sector dominated by one non-zero fill byte (`1,780/2,048` bytes of `0xC0`, just under `patchaudit.py`'s 7/8 `filler()` threshold), causing `patchaudit.py` to flag that single sector as carried verbatim; `-6` copies it from the source cleanly with almost identical patch size.

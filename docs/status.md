@@ -2,7 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release. Not started. Phase 8 passed on 2026-12-31 on English disc SHA-1 `3283e9a358eedebf84827be3b8bf847092000719`.
+- **Phase:** 9. Release. Complete on 2026-12-31 on English disc SHA-1 `7cb8c8b1e60221cad4732307cc9160bb98526b4c`.
+  Release zip built and verified at `release/DragonKnightsGlorious_EN_v1.0.zip` (3,189,693 bytes, SHA-1
+  `4c1e63a77ae0d273bc0cc4b29c179b82a4958f05`; patch `DragonKnightsGlorious_EN_v1.0.xdelta` 3,185,563 bytes, SHA-1
+  `ebc8df3795c824b22c1f3c5b72e8689b389cbe59`). Not published (publishing is the owner's call).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build
     already byte-identical (`tools/build.py --identity`, `tests/test_build.py`).
@@ -61,17 +64,34 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Width gate (`boxes.py`): 0 problems across 11,980 placements / 49 groups.
     - Text coverage (`textcover.py`): `11,430/11,561` strings shown, `131` waived (`docs/text_unshown.tsv`), 0 failing.
     - Smoke boot (`emu.py --smoke`) and full `tools/check.py` (all unit tests, romdiff, lint, `gfx.py check`) pass.
-- **Next (phase 9):**
-  1. Add `tools/release.py` (from `$SKILL/assets/release.py`), run `jp_left.py`, verify `qa_gate.py scope` is clean,
-     capture 4 project-page screenshots into `docs/screenshots/`, and run agent playtesters across every chapter on the
-     release candidate (recording rulings/fixes in `docs/bugs.md`).
-  2. Fill in base ROM hashes in `README.md`, turn off any debug-only patches, run `python -X utf8 tools/release.py --version 1.0`,
-     and stop at the verified release zip (never run `gh release create`).
-- **Open bugs:** none known. Before release: old Japanese custom names in existing saves (the 9 px font dropped kanji);
-  the sampled tour does not reach every branch, image or legacy EVENT.
-- **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works); Redump hash check
-  (.bin: 196349664 bytes, CRC-32 75871740, MD5 3fca8d945da7e1455f55699a2704026c).
-- **Waiting on the user:** nothing blocking. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check
-  the keyboard moves the menus; before release confirm preference on `RISUTORA.STR` (default plan: runtime subtitle
-  overlay so patch stays well under 16 MB). Also before release, look over the shortened titles and credits: D12 and D13
-  in [decisions.md](decisions.md) ("Cute Food Thief", "Off with Porche", FREDERIC CHOPIN, ERIK SATIE).
+  - phase 9: `python -X utf8 tools/release.py --version 1.0 --force` exited 0 on 2026-12-31 on final English disc
+    `build/dkg_en.bin` (196,733,040 bytes, CRC32 `2486B5C4`, SHA-1 `7cb8c8b1e60221cad4732307cc9160bb98526b4c`):
+    - Playtesting: 6 agent playtest sessions (`ch1`, `ch2`, `ch3`, `ch4`, `dungeon`, `bonus`) exported 24 issues into
+      `docs/bugs.md`; all 24 resolved and ticked (20 fixed with systemic sweeps, 4 verified non-bugs waived with proof).
+      Key fixes: widened 1-line world-map location windows across all 5 `.WDT`/`.PCK` maps (`tools/insert.py`),
+      tightened 24 weapon/armor/shield descriptions so Shop Buy/Sell stats fit on line 2, converted trailing `{pause}`
+      on `FLOW` strings to `{page}` and preserved mid-string `{leading:..}` (`tools/tlform.py`), swept 71 missing
+      closing-quote periods and concatenated fragments, tightened chapter title card inner margins (`gfx/cards.tsv`),
+      aligned Camp Formation header & full words `HP` / `Attack` / `Defense` with 9 px right margin (`tools/asm/english.asm`),
+      widened `BATTLE.BIN` command highlight (`0x9614`), shifted `DKGT_O.BIN` Extras book icon (`0x3050`), and indented
+      post-load Continue/Return choices.
+    - Story pass (`work/qa/story/manifest.tsv`, `claude:claude-sonnet-5-6`): **16/16 chapters ok**, 0 missing, 0 not ok,
+      0 stale; `docs/polish.md` and `docs/bugs.md` 100% ticked.
+    - Visual QA (`work/qa/manifest.tsv`, `vqa.py claude:claude-sonnet-5-6 --passes 2`): full 80-scene cold-boot tour on
+      `7cb8c8b1`, **95/95 sheets ok**, 0 changed, 0 stale; `qa_gate.py scope`: 0 scenes to re-tour.
+    - Leftover Japanese (`tools/jp_check.py`, waivers in `docs/jp_kept.txt`): **0 leftover Japanese runs** across EXE,
+      all 14 overlays, titles/events, and 128 scripts (10,565 live pointers).
+    - Coverage & widths: `textcover.py` **11,430/11,561 shown, 131 waived, 0 failing**; `boxes.py` **0 problems**;
+      `tools/check.py` (all tests, romdiff, lint, `gfx.py check`) and `emu.py --smoke` pass.
+    - Release packaging: 4 project-page screenshots committed in `docs/screenshots/01-title.png`..`04-menu.png`;
+      `README.md` and `docs/release/README.md` filled with base/patched hashes, status table, cold-boot note, known
+      issues, and AI disclosure; `DragonKnightsGlorious_EN_v1.0.xdelta` (3.0 MB) generated, re-applied to clean dump
+      with byte-identical match, audited clean by `patchaudit.py` (`4.5 MB` carried, `0.0 MB` original verbatim), and
+      packaged into `release/DragonKnightsGlorious_EN_v1.0.zip`.
+- **Next:** publish when the owner is ready (`gh release create` — never run unattended).
+- **Open bugs:** none known. Accepted limitations documented in `README.md` and `docs/release/README.md`: pre-existing
+  Japanese saves with custom kanji names cannot render kanji in the English 9 px font (start a new game or rename);
+  sampled tour does not reach every branch or unused legacy `EVENT`.
+- **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
+- **Waiting on the user:** publish decision when ready; optional review of D12/D13 shortened titles/credits in
+  [decisions.md](decisions.md) ("Cute Food Thief", "Off with Porche", FREDERIC CHOPIN, ERIK SATIE).
