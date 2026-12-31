@@ -16,8 +16,8 @@ import sys
 from skill import SKILL
 
 ROOT = Path(__file__).resolve().parents[1]
-AGENT = "codex"
-AT_ONCE = 8
+AGENT = "claude:claude-sonnet-5-6"
+AT_ONCE = 4
 PY = [sys.executable, "-X", "utf8"]
 REVIEW, STORY = ROOT / "work/review", ROOT / "work/qa/story"
 

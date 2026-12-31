@@ -1,0 +1,23 @@
+# Verified non-text / internal-key runs skipped by tools/jp_check.py (with $SKILL/scripts/jp_left.py).
+# Format: <file> <hex_offset> <reason>
+# Never whitelist a region or a translated block; only individual verified non-text constants or jump labels.
+
+SLPS_023.91 0x000028 internal script jump label literal (宝箱処理お助け) for TAKARA.DAT
+SLPS_023.91 0x0000B4 internal script jump label literal (宝箱先頭) for TAKARA.DAT
+SLPS_023.91 0x0000F4 internal script jump label literal (予告先頭) for MAIN.DAT
+SLPS_023.91 0x06641F 4bpp bitmap/dither data table (55cccccc99393393...), not text
+SLPS_023.91 0x072243 16-bit LE monotonic lookup table (+0x0F step), not text
+SLPS_023.91 0x072257 16-bit LE monotonic lookup table (+0x0F step), not text
+SLPS_023.91 0x072613 16-bit LE monotonic lookup table (+0x0F step), not text
+SLPS_023.91 0x072627 16-bit LE monotonic lookup table (+0x0F step), not text
+
+BATTLE.BIN 0x00CB2C binary graphics/code bytes (え馨血牽), not text
+BATTLE.BIN 0x00EB36 binary graphics/code bytes (誘垓ホ柎), not text
+SNDTEST.BIN 0x00902D binary sound/code bytes (怏武く焔), not text
+
+2DENEMY.DAT 0x000006 unexecuted 12-byte script header padding (compiler comment fragment before opcode 0x10)
+03_04.DAT 0x000007 unexecuted 12-byte script header padding (compiler comment fragment before opcode 0x10)
+D0_C.DAT 0x000005 unexecuted 12-byte script header padding (compiler comment fragment before opcode 0x10)
+D0_D.DAT 0x000005 unexecuted 12-byte script header padding (compiler comment fragment before opcode 0x10)
+D0_E.DAT 0x000004 unexecuted 12-byte script header padding (compiler comment fragment before opcode 0x10)
+D0_H.DAT 0x000004 unexecuted 12-byte script header padding (compiler comment fragment before opcode 0x10)

@@ -10,7 +10,7 @@ SLPS_023.91_000274	party			パット	Pat	6
 SLPS_023.91_000294	party			ボーボ	Bobo	6
 SLPS_023.91_0002B4	party			リリス	Lilith	6
 SLPS_023.91_0002FC	party			隊列	Party	4
-SLPS_023.91_000304	party			ＨＰ{xy:4000}攻{xy:7000}守	HP{xy:4000}ATK{xy:7000}DEF	16
+SLPS_023.91_000304	party			ＨＰ{xy:4000}攻{xy:7000}守	HP{xy:4000}Attack{xy:7000}Defense	16
 SLPS_023.91_00034C	party			越前	Echizen	4
 SLPS_023.91_000360	party			プリル	Prill	6
 SLPS_023.91_000374	party			チコ	Chico	4
@@ -89,31 +89,31 @@ SLPS_023.91_000F90	item	06916C		ムチ。たまに相手を麻痺させる。	A 
 SLPS_023.91_000FB0	item	069168		ウィンドウィップ	Wind Whip	16
 SLPS_023.91_000FC4	item	069164		大地の神が宿る鋼鉄のハンマー。	A steel hammer that houses the earth god.	30
 SLPS_023.91_000FE4	item	069160		グランドハンマー	Ground Hammer	16
-SLPS_023.91_000FF8	item	06915C		水神が宿る氷の槍。回復効果あり。	An ice spear that houses the water god.[n]Has a healing effect.	32
+SLPS_023.91_000FF8	item	06915C		水神が宿る氷の槍。回復効果あり。	An ice spear housing the water god. Heals you.	32
 SLPS_023.91_00101C	item	069158		アイススピア	Ice Spear	12
 SLPS_023.91_00102C	item	069154		火の神が宿る火炎の剣。	A blazing sword that houses the fire god.	22
 SLPS_023.91_001044	item	069150		フレイムソード	Flame Sword	14
-SLPS_023.91_001054	item	06914C		持つ者が敵味方の見境を失う凶刃。	A cursed blade whose wielder can no longer[n]tell friend from foe.	32
+SLPS_023.91_001054	item	06914C		持つ者が敵味方の見境を失う凶刃。	A cursed blade that blurs friend from foe.	32
 SLPS_023.91_001078	item	069148		狂気の剣	Sword of Madness	8
 SLPS_023.91_001084	item	069144		格闘用グローブ。長所は突き。	Fighting gloves. Their strong point is thrusts.	28
 SLPS_023.91_0010A4	item	069140		セスタス	Cestus	8
-SLPS_023.91_0010B0	item	06913C		隕鉄刀。突き以外は高性能。	A meteoric iron blade.[n]Superb at everything but thrusts.	26
+SLPS_023.91_0010B0	item	06913C		隕鉄刀。突き以外は高性能。	Meteoric iron blade. Great except for thrusts.	26
 SLPS_023.91_0010CC	item	069138		スターソード	Star Sword	12
 SLPS_023.91_0010DC	item	069134		横薙ぎに突出した性能を持つナイフ。	A knife with outstanding horizontal slashes.	34
 SLPS_023.91_001100	item	069130		ビーストキラー	Beast Killer	14
 SLPS_023.91_001110	item	06912C		見た目だけは豪華な剣。	A gorgeous sword. That's about it.	22
 SLPS_023.91_001128	item	069128		ゴウジャスソード	Gorgeous Sword	16
-SLPS_023.91_00113C	item	069124		装備すると身のこなしが切れる槍。	A spear that makes you more agile[n]when equipped.	32
+SLPS_023.91_00113C	item	069124		装備すると身のこなしが切れる槍。	A spear that boosts agility when equipped.	32
 SLPS_023.91_001160	item	069120		ドラゴンファギー	Dragon Fauchard	16
-SLPS_023.91_001174	item	06911C		竜を刀身に彫り込んだ万能剣。	An all-purpose sword with a dragon[n]engraved on the blade.	28
+SLPS_023.91_001174	item	06911C		竜を刀身に彫り込んだ万能剣。	An all-purpose sword engraved with a dragon.	28
 SLPS_023.91_001194	item	069118		ドラゴンソード	Dragon Sword	14
 SLPS_023.91_0011A4	item	069114		大型の戦斧。強力な斬撃が特徴。	A large war axe. Known for powerful slashes.	30
 SLPS_023.91_0011C4	item	069110		バトルアックス	Battle Axe	14
 SLPS_023.91_0011D4	item	06910C		オールマイティな性能の戦闘用槌。	A battle hammer with all-around performance.	32
 SLPS_023.91_0011F8	item	069108		ウォーハンマー	War Hammer	14
-SLPS_023.91_001208	item	069104		鎖付きの金属球。突き以外に有効。	A metal ball on a chain.[n]Good for everything but thrusts.	32
+SLPS_023.91_001208	item	069104		鎖付きの金属球。突き以外に有効。	Iron ball on a chain. Good except for thrusts.	32
 SLPS_023.91_00122C	item	069100		モーニングスター	Morning Star	16
-SLPS_023.91_001240	item	0690FC		二節棍。突きにくい他は平均的。	A two-part staff. Hard to thrust with,[n]but otherwise average.	30
+SLPS_023.91_001240	item	0690FC		二節棍。突きにくい他は平均的。	Two-part staff. Hard to thrust; average stats.	30
 SLPS_023.91_001260	item	0690F8		フレイル	Flail	8
 SLPS_023.91_00126C	item	0690F4		金属製棍棒。振り下ろしに突出。	A metal club. Outstanding downswings.	30
 SLPS_023.91_00128C	item	0690F0		ウォーメイス	War Mace	12
@@ -123,20 +123,20 @@ SLPS_023.91_0012E4	item	0690DC		二又の槍。突きに突出した性能。	A 
 SLPS_023.91_001304	item	0690D8		フォーク	Fork	8
 SLPS_023.91_001310	item	0690D4		三又の槍。突きに突出した性能。	A three-pronged spear. Outstanding thrusts.	30
 SLPS_023.91_001330	item	0690D0		トライデント	Trident	12
-SLPS_023.91_001340	item	0690CC		突きにくい分振り下ろしやすい刀。	A blade that is hard to thrust with,[n]but easy to swing down.	32
-SLPS_023.91_001364	item	0690C4		刀身が波形の短剣。水平攻撃向き。	A dagger with a wavy blade.[n]Suits horizontal attacks.	32
-SLPS_023.91_001388	item	0690BC		片刃の曲刀。水平攻撃向き。	A single-edged curved sword.[n]Suits horizontal attacks.	26
+SLPS_023.91_001340	item	0690CC		突きにくい分振り下ろしやすい刀。	Hard to thrust with, but easy to swing down.	32
+SLPS_023.91_001364	item	0690C4		刀身が波形の短剣。水平攻撃向き。	Wavy-bladed dagger. Suits horizontal attacks.	32
+SLPS_023.91_001388	item	0690BC		片刃の曲刀。水平攻撃向き。	Single-edged curved sword. Great for slashes.	26
 SLPS_023.91_0013A4	item	0690B8		サーベル	Saber	8
 SLPS_023.91_0013B0	item	0690B4		比較的無難な性能の剣。	A reasonably reliable sword.	22
 SLPS_023.91_0013C8	item	0690B0		グラディウス	Gladius	12
 SLPS_023.91_0013D8	item	0690AC		突きに突出した性能を示す小剣。	A small sword with outstanding thrusts.	30
 SLPS_023.91_0013F8	item	0690A8		スモールソード	Small Sword	14
-SLPS_023.91_001408	item	0690A4		突きに向かない分斬りやすい曲剣。	A curved sword. Not suited to thrusts,[n]but that makes it easy to slash with.	32
+SLPS_023.91_001408	item	0690A4		突きに向かない分斬りやすい曲剣。	Curved sword. Weak thrusts, great for slashes.	32
 SLPS_023.91_00142C	item	0690A0		シミター	Scimitar	8
 SLPS_023.91_001438	item	06909C		突き攻撃に突出した性能を持つ剣。	A sword with outstanding thrust attacks.	32
-SLPS_023.91_00145C	item	069094		斬るより突くのに向いた、小型剣。	A small sword, better suited to thrusting[n]than slashing.	32
+SLPS_023.91_00145C	item	069094		斬るより突くのに向いた、小型剣。	A small sword better at thrusts than slashes.	32
 SLPS_023.91_001480	item	069090		レイピア	Rapier	8
-SLPS_023.91_00148C	item	06908C		横斬りに向いた剣。片手両手両用。	A sword suited to horizontal slashes.[n]Can be used with one hand or two.	32
+SLPS_023.91_00148C	item	06908C		横斬りに向いた剣。片手両手両用。	Great for horizontal slashes. 1- or 2-handed.	32
 SLPS_023.91_0014B0	item	069088		バスタードソード	Bastard Sword	16
 SLPS_023.91_0014C4	item	069084		横斬りに向いた広刃剣。	A broadsword suited to horizontal slashes.	22
 SLPS_023.91_0014DC	item	069080		ブロードソード	Broadsword	14
@@ -146,45 +146,45 @@ SLPS_023.91_001514	item	069074		横斬りに向いた短めの剣。	A shorter s
 SLPS_023.91_001530	item	069070		ショートソード	Short Sword	14
 SLPS_023.91_001540	item	069204		お父さんにもらった鎧。	The armor I got from my father.	22
 SLPS_023.91_001558	item	069200		父さんの鎧	Father's Armor	10
-SLPS_023.91_001564	item	0691FC		装備すると次第にケガが直る謎の鎧。	Mysterious armor that gradually heals your[n]wounds while you wear it.	34
+SLPS_023.91_001564	item	0691FC		装備すると次第にケガが直る謎の鎧。	Strange armor that slowly heals your wounds.	34
 SLPS_023.91_001588	item	0691F8		太古の鎧	Ancient Armor	8
 SLPS_023.91_001594	item	0691F4		たまに相手の攻撃を見切れる。	Sometimes lets you anticipate enemy attacks.	28
 SLPS_023.91_0015B4	item	0691F0		英雄のマント	Hero's Cloak	12
-SLPS_023.91_0015C4	item	0691EC		天使のように軽やかに動ける軽量鎧。	Lightweight armor that lets you move[n]as nimbly as an angel.	34
+SLPS_023.91_0015C4	item	0691EC		天使のように軽やかに動ける軽量鎧。	Light armor that lets you move like an angel.	34
 SLPS_023.91_0015E8	item	0691E8		天使の鎧	Angel Armor	8
-SLPS_023.91_0015F4	item	0691E4		防御力重視の鎧。重過ぎて動作が…。	Armor that puts defense first.[n]It's so heavy that moving in it is...	34
+SLPS_023.91_0015F4	item	0691E4		防御力重視の鎧。重過ぎて動作が…。	Defense-first armor. So heavy it slows you...	34
 SLPS_023.91_001618	item	0691E0		ヘビーアーマー	Heavy Armor	14
 SLPS_023.91_001628	item	0691DC		貴族が金を元に作った黄金の鎧。	Armor a noble had crafted from solid gold.	30
 SLPS_023.91_001648	item	0691D8		ゴールドメイル	Gold Mail	14
 SLPS_023.91_001658	item	0691D4		毒とひきかえに、特殊効果に耐性。	Resists special effects but poisons the wearer.	32
 SLPS_023.91_00167C	item	0691D0		デーモンメイル	Demon Mail	14
-SLPS_023.91_00168C	item	0691CC		獣骨製鎧。横斬りに強く突きに弱い。	Armor made of beast bone. Strong against[n]horizontal slashes, weak against thrusts.	34
+SLPS_023.91_00168C	item	0691CC		獣骨製鎧。横斬りに強く突きに弱い。	Bone armor. Blocks slashes, weak to thrusts.	34
 SLPS_023.91_0016B0	item	0691C8		ボーンアーマー	Bone Armor	14
-SLPS_023.91_0016C0	item	0691C4		特殊攻撃に耐性を持つ竜燐模様の鎧。	Armor with a dragon-scale pattern.[n]Resists special attacks.	34
+SLPS_023.91_0016C0	item	0691C4		特殊攻撃に耐性を持つ竜燐模様の鎧。	Dragon-scale armor. Resists special attacks.	34
 SLPS_023.91_0016E4	item	0691C0		ドラゴンアーマー	Dragon Armor	16
 SLPS_023.91_0016F8	item	0691BC		魔法反射の効果を持つ、木製の鎧。	Wooden armor with the power to reflect magic.	32
 SLPS_023.91_00171C	item	0691B8		大樹の鎧	Great Tree Armor	8
-SLPS_023.91_001728	item	0691B4		縦攻撃に強く突きに弱い、鱗状の鎧。	Scaly armor. Strong against vertical slashes,[n]weak against thrusts.	34
+SLPS_023.91_001728	item	0691B4		縦攻撃に強く突きに弱い、鱗状の鎧。	Scale armor. Blocks verticals, weak to thrusts.	34
 SLPS_023.91_00174C	item	0691B0		スケイルアーマー	Scale Armor	16
-SLPS_023.91_001760	item	0691AC		板鎧。弱点はないが多少動きにくい。	Armor made of plates. No weak points,[n]but a little hard to move in.	34
+SLPS_023.91_001760	item	0691AC		板鎧。弱点はないが多少動きにくい。	Plate armor. No weak spots, stiff to move in.	34
 SLPS_023.91_001784	item	0691A8		プレートアーマー	Plate Armor	16
 SLPS_023.91_001798	item	0691A4		使いやすい鎖の鎧。突きが弱点。	Easy-to-use chain armor. Weak against thrusts.	30
 SLPS_023.91_0017B8	item	0691A0		チェインメイル	Chain Mail	14
-SLPS_023.91_0017C8	item	06919C		ないよりマシな皮鎧。突きには弱い。	Leather armor that's better than nothing.[n]Weak against thrusts.	34
+SLPS_023.91_0017C8	item	06919C		ないよりマシな皮鎧。突きには弱い。	Better-than-nothing leather. Weak to thrusts.	34
 SLPS_023.91_0017EC	item	069198		レザーアーマー	Leather Armor	14
 SLPS_023.91_0017FC	item	06923C		たまに相手の攻撃を見切る。	Sometimes lets you anticipate enemy attacks.	26
 SLPS_023.91_001818	item	069238		紋章の盾	Crest Shield	8
 SLPS_023.91_001824	item	069234		騎士が愛用した小型の盾。	A small shield favored by knights.	24
 SLPS_023.91_001840	item	069230		ヒーターシールド	Heater Shield	16
-SLPS_023.91_001854	item	06922C		全身を隠せるほど大きな、長方形の盾。	A rectangular shield big enough to hide[n]your whole body.	36
+SLPS_023.91_001854	item	06922C		全身を隠せるほど大きな、長方形の盾。	A big rectangular shield that hides your body.	36
 SLPS_023.91_00187C	item	069228		タワーシールド	Tower Shield	14
-SLPS_023.91_00188C	item	069224		凧のような形をした逆三角形の盾。	An upside-down triangular shield[n]shaped like a kite.	32
+SLPS_023.91_00188C	item	069224		凧のような形をした逆三角形の盾。	An inverted triangular shield like a kite.	32
 SLPS_023.91_0018B0	item	069220		カイトシールド	Kite Shield	14
 SLPS_023.91_0018C0	item	06921C		小型、円形の盾。	A small, round shield.	16
 SLPS_023.91_0018D4	item	069218		ラウンドシールド	Round Shield	16
 SLPS_023.91_0018E8	item	069214		直径３０ｃｍほどの、木製の盾。	A wooden shield about 30 cm across.	30
 SLPS_023.91_001908	item	069210		バックラー	Buckler	10
-SLPS_023.91_001914	item	06920C		片手で使えるとても軽く小さな盾。	A tiny, very light shield you can use[n]with one hand.	32
+SLPS_023.91_001914	item	06920C		片手で使えるとても軽く小さな盾。	A tiny, light shield usable with one hand.	32
 SLPS_023.91_001938	item	069208		スモールシールド	Small Shield	16
 SLPS_023.91_00194C	item	06926C		どんな病気も治すといわれる伝説の秘薬。すべての状態異常を回復。	A legendary elixir said to cure any illness.[n]Heals all status ailments.	62
 SLPS_023.91_00198C	item	069268		千年草の秘薬	Millennium Herb	12

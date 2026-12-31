@@ -101,14 +101,14 @@ def translations():
                     en = ("{xy:1000}" + en.replace("{xy:141C}", "{xy:121C}").replace("{xy:1438}", "{xy:0638}")
                           .replace("{xy:0854}", "{xy:1454}").replace("{xy:1470}", "{xy:1470}"))
                 elif sid == "SLPS_023.91_000304":
-                    en = en.replace("{xy:4000}", "{xy:3A00}").replace("{xy:7000}", "{xy:7E00}")
+                    en = en.replace("{xy:4000}", "{xy:3200}").replace("{xy:7000}", "{xy:7B00}")
                 elif sid == "SLPS_023.91_000C38":
                     en = en.replace("{xy:0E20}", "{xy:0020}")
                 elif sid == "SLPS_023.91_000CF0":
                     en = ("{xy:0C00}" + en.replace("{xy:0018}", "{xy:1318}").replace("{xy:0030}", "{xy:1630}")
                           .replace("{xy:0848}", "{xy:0948}").replace("{xy:0060}", "{xy:0A60}"))
                 elif sid == "SLPS_023.91_06AB24":
-                    en = en.replace("  Continue", "    Continue").replace("  Return", "    Return")
+                    en = en.replace("  Continue", "      Continue").replace("  Return", "      Return")
                 elif sid == "DKGT_O.BIN_001124":
                     en = en.replace("{xy:0014}", "{xy:0014}{spacing:00}", 1)
                 elif sid.startswith("MINI3D.BIN_"):
@@ -149,6 +149,32 @@ def widen(data, name, rows, done):
         require(pos >= 0 and width <= batches.WIDENED["framed_choice"], f"{name}: cannot widen {e['id']} ({width}px)")
         need[pos + len(prefix)] = max(need.get(pos + len(prefix), 0), width + 32)
     out = bytearray(data)
+    # World map location banners (HARUKI_2/3.WDT, D_HOLY*.WDT): widen 1-line `12 00` windows (`N * 20` px)
+    # and shift their `x = center - half` offset so English names fit on one line inside the 320px screen.
+    loc_hdr = bytes.fromhex("1200080807ffe12100090908000009")
+    for row in rows:
+        entry = done.get(f"{name}_{row.offset:06X}")
+        if row.kind != "render" or not entry or entry[1]["box"] != "location":
+            continue
+        px = tlform.measure(entry[1]["_row"]["en"])
+        want_n = (px + 12 + 19) // 20
+        for ref in row.refs:
+            p = data.rfind(loc_hdr, max(0, ref - 90), ref)
+            if p < 0:
+                continue
+            seg = data[p:ref]
+            mw = re.search(rb"\x08\x00(.)\x0c\x00\x14\x09", seg, re.S)
+            if not mw or mw.group(1)[0] >= want_n:
+                continue
+            out[p + mw.start(1)] = want_n
+            # If X is `base - half` (`08 (00 xx | 01 xx xx) 0b 00 hh 09`), re-center and clamp right edge <= 316.
+            mx = re.match(rb"\x08(\x00.|\x01..)\x0b\x00(.)\x09", seg[len(loc_hdr):], re.S)
+            if mx:
+                cx = int.from_bytes(mx.group(1)[1:], "little")
+                new_w = want_n * 20
+                new_x = max(4, min(316 - new_w, cx - new_w // 2))
+                new_half = max(0, min(255, cx - new_x))
+                out[p + len(loc_hdr) + mx.start(2)] = new_half
     for pos, width in need.items():
         m = re.compile(rb"(\x01..|\x00.)(?:([\x0a\x0b])(\x01..|\x00.))?\x09", re.S).match(data, pos)
         require(m, f"{name}: width expression at {pos:#x}")
@@ -462,13 +488,23 @@ def mmg(body, art):
 
 
 def patch_battle(data):
-    """Raise the battle command bar text window by 2px (0x9c -> 0x9a) so English baselines clear the party border."""
+    """Raise the battle command bar text window by 2px (0x9c -> 0x9a) and widen the selection highlight (48 -> 58px)."""
     out = bytearray(data)
     require(u32(out, 0x51dc) == 0x3408009c, "BATTLE.BIN command bar init Y")
     require((u32(out, 0x5290), u32(out, 0x5294), u32(out, 0x5298)) == (0x3c01801e, 0xa428e8f2, 0x2508fffe),
             "BATTLE.BIN command bar slide Y")
+    require(unpack_from("<H", out, 0x9614)[0] == 0x30, "BATTLE.BIN command highlight width")
     out[0x51dc:0x51e0] = pack("<I", 0x3408009a)
     out[0x5290:0x529c] = pack("<III", 0x2508fffe, 0x3c01801e, 0xa428e8f2)
+    out[0x9614:0x9616] = pack("<H", 0x3a)
+    return bytes(out)
+
+
+def patch_dkgt(data):
+    """Shift Extras > Information page 1 blinking book icon X (0x58 -> 0xb0) past the English last line."""
+    out = bytearray(data)
+    require(u32(out, 0x3050) == 0x24020058, "DKGT_O.BIN info book icon X")
+    out[0x3050:0x3054] = pack("<I", 0x240200b0)
     return bytes(out)
 
 
@@ -511,6 +547,8 @@ def files(locs=None):
                     data = marker.patch_maze(data)
                 elif key == "BATTLE.BIN":
                     data = patch_battle(data)
+                elif key == "DKGT_O.BIN":
+                    data = patch_dkgt(data)
                 return image(data, key, OVL_BASE, rows, done, arena, locs=locs)
             return script(data, key, rows, done, locs=locs)
         new = pictures_in(key, data, art)

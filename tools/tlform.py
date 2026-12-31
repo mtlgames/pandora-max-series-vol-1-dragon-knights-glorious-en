@@ -200,6 +200,8 @@ def compose(row, en, group, limit):
         if len(lines) > max(LEAD.get(group, 1), row["jp"].count("{nl}")+1):
             problems.append(f"{len(lines)} lines in a one-line field")
         quoted = ('"' if opened else "") + body + ('"' if closed else "")
+        if "{nl}" in quoted and "{leading:" not in head and (lm := re.search(r"\{leading:..\}", row["jp"])):
+            quoted = quoted.replace("{nl}", lm[0] + "{nl}", 1)
         if re.search("[　]{2,}", row["jp"]) and group in ("notice", "notice_double", "banner") and len(lines) == 1:
             pad = max(0, (limit-measure(body))//2) // (width(" ")+1)
             quoted = " "*pad + quoted
@@ -247,7 +249,12 @@ def compose(row, en, group, limit):
     pages.append(used)
     out += closed.replace("」", "")
     out = beats(out) if BEAT.search(row["jp"]) else out
-    return out + tail.replace("　", ""), pages, problems
+    # A trailing {pause} leaves the cursor mid-line for the next script string (no space, wrong wrap).
+    # Switch it to {page} so the continuation starts cleanly on a new line, except when followed by bare 」.
+    tail_ = tail.replace("　", "")
+    if tail_.endswith("{pause}") and not closed and row.get("id") != "01_02.DAT_016512" and body.rstrip().endswith((".", "!", "?", '"')):
+        tail_ = tail_[:-7] + "{page}"
+    return out + tail_, pages, problems
 
 
 def name_mark(jp):

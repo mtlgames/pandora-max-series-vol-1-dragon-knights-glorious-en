@@ -61,9 +61,9 @@ MAIN.DAT_0049C9	render	001B30		キカでバイト	Job at Kika	12
 MAIN.DAT_0049D9	render	001B40		キカ２でバイト	Job at Kika 2	14
 MAIN.DAT_0049EB	render	001B50		シレナでバイト	Job at Sirena	14
 MAIN.DAT_0049FD	render	001B60		戻る	Back	4
-MAIN.DAT_004A05	render	001FEC		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お疲れ様でし{keep:01}た、{speed:04}{tick}{speed:7F}{nl}{speed:05}{tick}{speed:7F}{keep:01}えー{keep:01}と、{speed:04}{tick}{speed:7F}注文を{nl}正しく取れたの{keep:01}が、{decimal:22}{keep:01}回、{speed:04}{tick}{speed:7F}{nl}	Thank you for all your hard work. Let me see... Of the orders you took, you got [dec22] right,	140
+MAIN.DAT_004A05	render	001FEC		{keep:01}ポー{keep:01}チェ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}お疲れ様でし{keep:01}た、{speed:04}{tick}{speed:7F}{nl}{speed:05}{tick}{speed:7F}{keep:01}えー{keep:01}と、{speed:04}{tick}{speed:7F}注文を{nl}正しく取れたの{keep:01}が、{decimal:22}{keep:01}回、{speed:04}{tick}{speed:7F}{nl}	Thank you for all your hard work. Let me see... Of the orders you took, you got [dec22] right, 	140
 MAIN.DAT_004A95	render	00200B		間違えたのが{decimal:22}回でし{keep:01}た」{dedent}{wait}	and you got [dec22] wrong.	32
-MAIN.DAT_004AB9	render	002118		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}えー{keep:01}と、{speed:02}{tick}{speed:7F}注文を正しく取れたの{keep:01}が、{speed:03}{tick}{speed:7F}{nl}{decimal:22}{keep:01}回、{speed:03}{tick}{speed:7F}	Well, let's see how you fared... Of the orders you took, you got [dec22] right,	104
+MAIN.DAT_004AB9	render	002118		{keep:01}ティナ：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{keep:01}えー{keep:01}と、{speed:02}{tick}{speed:7F}注文を正しく取れたの{keep:01}が、{speed:03}{tick}{speed:7F}{nl}{decimal:22}{keep:01}回、{speed:03}{tick}{speed:7F}	Well, let's see how you fared... Of the orders you took, you got [dec22] right, 	104
 MAIN.DAT_004B25	render	002137		間違えたのが{decimal:22}回{keep:01}よ」{dedent}{wait}	and [dec22] wrong, I see.	28
 MAIN.DAT_004BA5	render	002E14		画像選択エ{keep:01}ラー{pause}	Image selection error	19
 MAIN.DAT_004BBC	render	002F14		画像選択エ{keep:01}ラー{pause}	Image selection error	19

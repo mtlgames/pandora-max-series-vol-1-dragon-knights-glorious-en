@@ -24,6 +24,12 @@ Ascii:
 j 0x80024348
 ori a1, t0, 0x8000
 
+PartyX:
+addiu t0, zero, 0x08
+sw t0, 0x10(sp)
+j 0x8001a4c4
+sw v0, 0x14(sp)
+
 ; Camp main menu: bypass the 47-byte stack copy of SLPS_023.91_000598 so full
 ; centred English labels ("Equipment", "Formation") are never truncated.
 .org 0x8001b3fc
@@ -40,13 +46,20 @@ addiu v1, zero, 0x80
 .org 0x8001b7a4
 addiu v1, zero, 0x20
 
-; Camp formation stat numbers: shift HP left and ATK/DEF right so 3-digit values never touch labels.
+; Camp formation: shift "Party" header X only (0x10 -> 0x08) while keeping Y=0x10 level with cursor.
+.org 0x8001a4bc
+j PartyX
+nop
+
+; Camp formation stat row base X (0x80 -> 0x74) and stat numbers for spacious HP / Attack / Defense with 9px right margin.
+.org 0x8001a5b4
+addiu t1, zero, 0x74
 .org 0x8001a5f0
-addiu a1, zero, 0xa6
+addiu a1, zero, 0x96
 .org 0x8001a614
-addiu a1, zero, 0xea
+addiu a1, zero, 0xdf
 .org 0x8001a638
-addiu a1, zero, 0x12a
+addiu a1, zero, 0x130
 
 ; Camp items category box: align left edge (0x3c -> 0x2c) to the 78px red highlight bar for centring.
 .org 0x8001fe0c

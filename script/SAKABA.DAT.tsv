@@ -161,7 +161,7 @@ SAKABA.DAT_007D1F	render	002CF5		オク{keep:01}タン{keep:01}タン	Octantan	1
 SAKABA.DAT_007D35	render	002D3B		デブ{keep:01}リン耳揚げ	Fried Deblin Ears	17
 SAKABA.DAT_007D56	render	003025		{speed:00}{keep:01}ポー{keep:01}チェ：{nl}		21
 SAKABA.DAT_007D6F	render	003037		{speed:00}{keep:01}ティナ：{nl}		16
-SAKABA.DAT_007D83	render	003042		{pair}「{indent}{color:06}{decimal:22}{color:07}番{keep:01}テーブ{keep:01}ル、	Table [dec22][/c],	33
+SAKABA.DAT_007D83	render	003042		{pair}「{indent}{color:06}{decimal:22}{color:07}番{keep:01}テーブ{keep:01}ル、	Table [dec22][/c], 	33
 SAKABA.DAT_007DAF	render	0030A5		{color:07}おねがいし{keep:01}まー{keep:01}す{speed:7F}」{dedent}	pleeease!	32
 SAKABA.DAT_007DEF	render	003591		{keep:01}ポー{keep:01}チェ：{nl}{pair}「{indent}これ{keep:01}は、{color:06}{decimal:22}{color:07}番{keep:01}テーブル{keep:01}よ。{nl}気をつけて{keep:01}ね」{dedent}{wait}	This is for table [c6][dec22][/c]. Please be careful.	87
 SAKABA.DAT_007E4A	render	0035B5		{keep:01}ノース：{nl}{pair}「{indent}…お{keep:01}い、それは{color:06}{decimal:22}{color:07}番{keep:01}テーブルだろ{keep:01}う。{nl}{keep:01}そんな簡単な仕事もできないのか{keep:01}ね、{nl}キミ{keep:01}は」{dedent}{wait}	...Hey, that goes to table [c6][dec22][/c]. Can't you handle even a simple job like that?	128
