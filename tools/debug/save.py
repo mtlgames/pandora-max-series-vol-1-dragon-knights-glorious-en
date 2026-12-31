@@ -155,6 +155,9 @@ def main(argv=None) -> int:
     ap.add_argument("--affection", type=int, help="set all 12 affection values (-99..99)")
     ap.add_argument("--dyke-name", help="set Dyke custom name (CP932, max 35 bytes)")
     ap.add_argument("--prill-name", help="set Prill custom name (CP932, max 35 bytes)")
+    ap.add_argument("--en-names", action="store_true", help="encode --dyke-name/--prill-name as 2-byte 0x80+ASCII pairs")
+    ap.add_argument("--equip", help="comma-separated weapon,armor,shield item IDs equipped on every party member")
+    ap.add_argument("--items", help="comma-separated ID:QTY entries placed at the front of the inventory")
     a = ap.parse_args(argv)
 
     raw = Path(a.src).read_bytes()
@@ -206,6 +209,17 @@ def main(argv=None) -> int:
                 struct.pack_into("<HB", mcd, p, slot_i + 1, qty)
             else:
                 mcd[p:p + 3] = b"\x00\x00\x00"
+    if a.items is not None:
+        entries = [part.split(":") for part in a.items.split(",") if part.strip()]
+        for slot_i, (iid, qty) in enumerate(entries):
+            p = data_off + OFF_ITEMS + slot_i * 3
+            struct.pack_into("<HB", mcd, p, int(iid), max(0, min(99, int(qty))))
+    if a.equip is not None:
+        eq = [int(x) for x in a.equip.split(",")]
+        if len(eq) != 3:
+            sys.exit("--equip requires 3 comma-separated item IDs (weapon,armor,shield)")
+        for cb in CHAR_BASES.values():
+            struct.pack_into("<3H", mcd, data_off + cb + 0x19, *eq)
     if a.unlock_omake:
         for b in range(0x29C, 0x2A8):
             set_bit(mcd, data_off, b, 1)
@@ -219,7 +233,10 @@ def main(argv=None) -> int:
     for attr, key in (("dyke_name", "dyke"), ("prill_name", "prill")):
         val = getattr(a, attr)
         if val is not None:
-            enc = val.encode("cp932")
+            if a.en_names:
+                enc = b"".join(bytes([0x80, ord(c)]) if c != " " else "　".encode("cp932") for c in val)
+            else:
+                enc = val.encode("cp932")
             if len(enc) > 35:
                 sys.exit(f"--{key}-name too long ({len(enc)} > 35 bytes)")
             noff = data_off + NAME_OFFSETS[key]

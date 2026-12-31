@@ -42,8 +42,9 @@ def patch_exe(data, body):
         build.run(ROOT/"tools/armips/armips.exe", ROOT/"tools/asm/english.asm", "-erroronwarning", cwd=tmp)
         patched = path.read_bytes()
     changes = {i & ~3 for i, (x, y) in enumerate(zip(body, patched)) if x != y}
-    require(len(patched) == len(body) and changes == {*range(0x9a0, 0x9b8, 4), 0x13f38, 0x14340,
-                                                      0x14344, 0x1437c}, "unexpected ASM footprint")
+    require(len(patched) == len(body) and changes == {*range(0x9a0, 0x9b8, 4), 0xb3fc, 0xb400, 0xb404,
+                                                      0xb788, 0xb7a4, 0xc37c, 0x13f38, 0x14340, 0x14344, 0x1437c},
+            "unexpected ASM footprint")
     raw = decompress(data[0x800:0x37cd8])[:8]+patched
     stream = compress(raw)
     require(len(stream) <= 0x374d8 and decompress(stream) == raw, f"EXE repack failed: {len(stream)} bytes")

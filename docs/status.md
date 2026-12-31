@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator. Not started. The English disc builds (`tools/build.py`); phase 7 passed on 2026-12-31.
+- **Phase:** 9. Release. Not started. Phase 8 passed on 2026-12-31 on English disc SHA-1 `3283e9a358eedebf84827be3b8bf847092000719`.
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build
     already byte-identical (`tools/build.py --identity`, `tests/test_build.py`).
@@ -48,13 +48,25 @@ Updated at the end of every session. Keep it to what the next session needs; his
     subtitle overlay on the disc ([insert notes](re/insert.md)). `tests/test_insert.py` is the romdiff: writes only in
     allowed ranges, every script pointer resolves to its English. All 59 scene warps and saves load on the English build;
     the subtitle overlay was watched playing from the Omake menu.
-- **Next (phase 8):**
-  1. QA tour with contact sheets and `qa_gate.py` verdicts (review agent: codex). Set the phase 8 check to a real path
-     (`tools/skill.py qa_gate.py ...`); the placeholder `$SKILL` form will not run.
-  2. Look at what the phase 7 pass did not: choice frames widened past 208 px, the bag list (spacing 0 on over-wide
-     entries, scene not in `scenes.tsv`), equipment with real item names in the x188 column, moved strings in shop
-     detail, battle log, level-up, credits, trailers, the name entry after editing a name, saving and loading.
-  3. Cold boot every time: savestates carry the old EXE.
+  - phase 8: full 80-scene cold-boot QA tour (`tools/tour.py`) + 2x dialogue box crops (`pause_wrap` included) + JP
+    reference twins (`work/qa/tour_jp`) + 3 stress saves (`stress_wide.mcd`, `stress_min.mcd`, `stress_ch4.mcd`),
+    all on final build `3283e9a358eedebf84827be3b8bf847092000719`:
+    - Visual QA gate (`qa_gate.py check` via `vqa.py claude:claude-sonnet-5-6 --passes 2`): **95/95 sheets ok**, 0
+      issues, 0 changed, 0 stale, 0 polish unticked; `qa_gate.py scope`: 0 scenes to re-tour.
+    - Fixed during QA: camp main menu stack truncation & centring (`SLPS_023.91_000598`), camp item category box
+      alignment (`0x8001fe0c`), camp formation stat columns, status full-name separator, camp/battle party bar
+      proportional name font (`0x80079bea`), `BATTLE.BIN` command bar 2px vertical clearance (`0x801cf094`/`0x801cf148`),
+      equipment `Shield` indent (`SLPS_023.91_000C38`), *Gocha Chiru* title cards, and `warp.lua` battle equipment IDs.
+    - Centred boxes (`inkbox.py --tol 2`): `camp_main` (5/5 rows within 1px) and `camp_items` (5/5 rows within 2px) pass.
+    - Width gate (`boxes.py`): 0 problems across 11,980 placements / 49 groups.
+    - Text coverage (`textcover.py`): `11,430/11,561` strings shown, `131` waived (`docs/text_unshown.tsv`), 0 failing.
+    - Smoke boot (`emu.py --smoke`) and full `tools/check.py` (all unit tests, romdiff, lint, `gfx.py check`) pass.
+- **Next (phase 9):**
+  1. Add `tools/release.py` (from `$SKILL/assets/release.py`), run `jp_left.py`, verify `qa_gate.py scope` is clean,
+     capture 4 project-page screenshots into `docs/screenshots/`, and run agent playtesters across every chapter on the
+     release candidate (recording rulings/fixes in `docs/bugs.md`).
+  2. Fill in base ROM hashes in `README.md`, turn off any debug-only patches, run `python -X utf8 tools/release.py --version 1.0`,
+     and stop at the verified release zip (never run `gh release create`).
 - **Open bugs:** none known. Before release: old Japanese custom names in existing saves (the 9 px font dropped kanji);
   the sampled tour does not reach every branch, image or legacy EVENT.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works); Redump hash check

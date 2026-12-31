@@ -5,22 +5,22 @@ MINI3D.BIN_000214	labyrinth			{color:02}左移動{color:07}{xy:8600}右移動	{c
 MINI3D.BIN_00022C	labyrinth			{color:02}前進{color:07}{xy:0042}後進	{color:02}Forward{color:07}{xy:0042}Back	18
 MINI3D.BIN_000240	labyrinth			左回転{xy:4700}右回転	Turn left{xy:4700}Turn right	16
 MINI3D.BIN_000254	labyrinth			{color:02}ギブアップ{color:07}{xy:1843}取消	{color:02}Give up{color:07}{xy:1843}Cancel	24
-MINI3D.BIN_000270	labyrinth			ヘルプ{xy:7400}マーク{xy:7412}実行	Help{xy:7400}Place{xy:7412}mark	24
+MINI3D.BIN_000270	labyrinth			ヘルプ{xy:7400}マーク{xy:7412}実行	Help{xy:7400}Mark{xy:7412}OK	24
 MINI3D.BIN_0002A0	labyrinth			{clear}{color:02}左移動{color:07}{xy:8600}右移動	{clear}{color:02}Go left{color:07}{xy:8600}Go right	24
 MINI3D.BIN_0002BC	labyrinth			{clear}左移動{xy:8600}{color:02}右移動{color:07}	{clear}Go left{xy:8600}{color:02}Go right{color:07}	24
 MINI3D.BIN_0002D8	labyrinth			{clear}{color:02}前進{color:07}{xy:0042}後進	{clear}{color:02}Forward{color:07}{xy:0042}Back	20
 MINI3D.BIN_0002F0	labyrinth			{clear}左回転{xy:4700}右回転	{clear}Turn left{xy:4700}Turn right	18
 MINI3D.BIN_000304	labyrinth			{clear}{color:02}ギブアップ{color:07}{xy:1843}取消	{clear}{color:02}Give up{color:07}{xy:1843}Cancel	26
-MINI3D.BIN_000320	labyrinth			{clear}ヘルプ{xy:7400}マーク{xy:7412}実行	{clear}Help{xy:7400}Place{xy:7412}mark	26
+MINI3D.BIN_000320	labyrinth			{clear}ヘルプ{xy:7400}マーク{xy:7412}実行	{clear}Help{xy:7400}Mark{xy:7412}OK	26
 MINI3D.BIN_00033C	labyrinth			{clear}前進{xy:0042}後進	{clear}Forward{xy:0042}Back	14
 MINI3D.BIN_00034C	labyrinth			{clear}{color:02}左回転{color:07}{xy:4700}右回転	{clear}{color:02}Turn left{color:07}{xy:4700}Turn right	24
 MINI3D.BIN_000368	labyrinth			{clear}ギブアップ{xy:1843}取消	{clear}Give up{xy:1843}Cancel	20
-MINI3D.BIN_000380	labyrinth			{clear}{color:02}ヘルプ{color:07}{xy:7400}マーク{xy:7412}実行	{clear}{color:02}Help{color:07}{xy:7400}Place{xy:7412}mark	32
+MINI3D.BIN_000380	labyrinth			{clear}{color:02}ヘルプ{color:07}{xy:7400}マーク{xy:7412}実行	{clear}{color:02}Help{color:07}{xy:7400}Mark{xy:7412}OK	32
 MINI3D.BIN_0003A4	labyrinth			{clear}前進{xy:0042}{color:02}後進{color:07}	{clear}Forward{xy:0042}{color:02}Back{color:07}	20
 MINI3D.BIN_0003BC	labyrinth			{clear}ギブアップ{xy:1843}{color:02}取消{color:07}	{clear}Give up{xy:1843}{color:02}Cancel{color:07}	26
 MINI3D.BIN_0003D8	labyrinth			{clear}左回転{xy:4700}{color:02}右回転{color:07}	{clear}Turn left{xy:4700}{color:02}Turn right{color:07}	24
-MINI3D.BIN_0003F4	labyrinth			{clear}ヘルプ{xy:7400}{color:02}マーク{xy:7412}実行{color:07}	{clear}Help{xy:7400}{color:02}Place{xy:7412}mark{color:07}	32
-MINI3D.BIN_000418	labyrinth			ギブアップしますか？	Do you want to give up?	20
+MINI3D.BIN_0003F4	labyrinth			{clear}ヘルプ{xy:7400}{color:02}マーク{xy:7412}実行{color:07}	{clear}Help{xy:7400}{color:02}Mark{xy:7412}OK{color:07}	32
+MINI3D.BIN_000418	labyrinth			ギブアップしますか？	Give up?	20
 MINI3D.BIN_000430	labyrinth			はい	Yes	4
 MINI3D.BIN_000438	labyrinth			{color:06}いいえ{color:07}	{color:06}No{color:07}	12
 MINI3D.BIN_000448	labyrinth			{clear}{color:06}はい{color:07}	{clear}{color:06}Yes{color:07}	12

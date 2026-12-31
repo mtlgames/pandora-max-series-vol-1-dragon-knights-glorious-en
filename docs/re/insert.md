@@ -16,7 +16,17 @@
 * Choice frames: the width immediate before the `DSP_TSW3/5/7` call is raised to text + 32 (max 272).
 * Exam questions share their first line with "Question N"; three lines at most.
 * The bag list canvas is fixed: an over-wide entry is drawn with character spacing 0.
-* Equipment item names drawn at x188, not 176 (`EQUIP_X`).
+* Equipment item names drawn at x188, not 176 (`EQUIP_X`). Equipment slot labels (`SLPS_023.91_000C38`) drop the
+  Japanese 14px indent before `Shield` (`{xy:0E20}` -> `{xy:0020}`) so all four slot labels left-align.
+* Camp & battle UI polish (`tools/asm/english.asm`, `tools/insert.py`):
+  - Camp main menu bypasses the 47-byte stack copy (`0x8001b3fc`/`0x8001c37c`) and centres all 5 labels within 1px
+    (`SLPS_023.91_000598`); camp item categories align to the 78px highlight bar (`0x8001fe0c`, `SLPS_023.91_000CF0`).
+  - Status screen name separator changes `・` (`0x8145`) to ASCII space (`0x8020` at `0x8001b788`/`0x8001b7a4`).
+  - Camp formation stat columns shift (`0x8001a5f0`/`0x8001a614`/`0x8001a638`) so 3-digit HP/ATK/DEF never touch labels.
+  - Party target/battle status bar (`0x80079bea`) uses proportional font 0 instead of 9px fixed font (`-1`), keeping
+    names crisp (`Daik` instead of `D a i k`).
+  - `BATTLE.BIN` command bar text window moves up 2px (`0x801cf094`: `0x9c` -> `0x9a`; `0x801cf148..0x801cf154`
+    reordered) so English baselines clear the party frame border.
 * Pictures: keyed by original bytes, so every copy on disc changes (`.GRP`, `.PCK`, `.FUS`, MMG tables);
   `ROTENTRY.BIN` gets the new archive headers.
 * `RISUTORA.STR` subtitles: `tools/subs.py` + `tools/asm/subs.asm`. Cue bitmaps live in the empty

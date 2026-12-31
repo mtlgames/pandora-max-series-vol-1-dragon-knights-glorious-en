@@ -16,3 +16,4 @@ One line each: reference file it belongs in, then the fact. A retro greps this a
 - `graphics.md`: compare the redrawn PNG with the original outside the rects, not only the encoded image: the palette hid seven changed pixels.
 - platform-ps1.md: a game can initialise its heap twice (libc and its own allocator); move both past any strings added after .bss.
 - platform-ps1.md: keep relocated strings 4-byte aligned; odd addresses broke name drawing.
+- `emulator-qa.md`: equipping out-of-range item IDs in a battle warp can trigger status ailments (confusion) that infinite-loop when zero enemies are spawned; copy valid equipment IDs from a real game-written save.

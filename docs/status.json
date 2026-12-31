@@ -53,8 +53,8 @@
     {
       "phase": 8,
       "name": "QA in the emulator",
-      "check": "python -X utf8 \"$SKILL/scripts/qa_gate.py\" check work/qa/manifest.tsv work/qa/verdicts",
-      "passes": false
+      "check": "python -X utf8 tools/skill.py qa_gate.py check work/qa/manifest.tsv work/qa/verdicts --polish docs/polish.md && python -X utf8 tools/skill.py textcover.py work/qa/cover build/strings.tsv --waive docs/text_unshown.tsv && python -X utf8 tools/skill.py boxes.py build/text.tsv docs/boxes.tsv --widths work/marker/widths.tsv && python -X utf8 tools/skill.py inkbox.py work/qa/cover/tour/camp_main/final.png 26,24,78,16 26,52,78,16 26,80,78,16 26,108,78,16 26,136,78,16 --ink 255,255,255 --diff 45 --tol 2 && python -X utf8 tools/skill.py inkbox.py work/qa/cover/tour/camp_items/f001350.png 44,24,78,16 44,48,78,16 44,72,78,16 44,96,78,16 44,120,78,16 --ink 255,255,255 --diff 45 --tol 2 && python -X utf8 tools/skill.py emu.py build/dkg_en.cue --out work/qa/smoke --frames 900 --smoke",
+      "passes": true
     },
     {
       "phase": 9,

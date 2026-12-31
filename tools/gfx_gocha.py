@@ -11,9 +11,9 @@ from PIL import Image, ImageDraw, ImageFont
 from gfx import OUT, ROOT, original, png, rows
 
 SCALE = 8
-SIZE = 19          # font pixels in the picture
+SIZE = 21          # font pixels in the picture
 LINE = 2.5         # outline width in picture pixels
-BASE = 4           # baseline, pixels above the bottom edge
+BASE = 3           # baseline, pixels above the bottom edge
 
 
 def colours(im):
@@ -41,7 +41,8 @@ def piece(name, text, align):
     # wider than the piece: condense the letters
     big = (max(wide, w * SCALE), h * SCALE)
     slack = big[0] - wide
-    x = {"left": 0, "right": slack, "center": slack // 2}[align] - left
+    # Pull right/left pieces 2px closer to the join so "Chill-chan" has no extra blue-border gap
+    x = {"left": -2 * SCALE, "right": slack + 2 * SCALE, "center": slack // 2}[align] - left
     base = (h - BASE) * SCALE
     fill = mask(text, font, big, x, base, 0).resize((w, h), Image.BOX)
     edge = mask(text, font, big, x, base, stroke).resize((w, h), Image.BOX)

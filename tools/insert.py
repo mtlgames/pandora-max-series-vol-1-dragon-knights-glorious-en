@@ -22,6 +22,9 @@ from pandora import compress, decompress, members, u32
 
 ROOT = Path(__file__).resolve().parents[1]
 EXE, OVL_BASE, EXE_BASE = "SLPS_023.91", 0x801c9eb8, 0x80010000
+OVL_IDS = {"ADVMAIN.BIN": 5, "MOVE2D.BIN": 6, "WLDMAIN.BIN": 7, "BJ.BIN": 8, "POKER.BIN": 9, "SLOT.BIN": 10,
+           "BATTLE.BIN": 11, "MINI3D.BIN": 12, "DACT_O.BIN": 13, "DKGD_O.BIN": 14, "NAME.BIN": 15, "DKGT_O.BIN": 16,
+           "SNDTEST.BIN": 17}
 ARENA = 0x80089eb8  # end of BSS, where the heap started; the heap is moved up past the relocated strings
 FONTS = ("DKGFONT.BIN", "FONT.BIN", "FONT0.BIN", "CHILLFNT.BIN", "ROLLFONT.BIN")
 EQUIP_X = (0x8001e394, 0x8001e490, 0x8001edb0, 0x8001eeac, 0x8001f60c, 0x8001f70c, 0x8001f944, 0x8001fafc)
@@ -93,6 +96,27 @@ def translations():
                 en = re.sub(r"\[[^\]]*\]", lambda m: tlform.restore(m[0]), en)  # [n] and other translator tokens
                 if kind == "legacy":
                     en = en.replace("{nl}", "{caret_m}")  # these two unused demos break lines with a literal ^m
+                # English layout coordinates / tight spacing for fixed UI panels (preserves JP token parity in script/)
+                if sid == "SLPS_023.91_000598":
+                    en = ("{xy:1000}" + en.replace("{xy:141C}", "{xy:121C}").replace("{xy:1438}", "{xy:0638}")
+                          .replace("{xy:0854}", "{xy:1454}").replace("{xy:1470}", "{xy:1470}"))
+                elif sid == "SLPS_023.91_000304":
+                    en = en.replace("{xy:4000}", "{xy:3A00}").replace("{xy:7000}", "{xy:7E00}")
+                elif sid == "SLPS_023.91_000C38":
+                    en = en.replace("{xy:0E20}", "{xy:0020}")
+                elif sid == "SLPS_023.91_000CF0":
+                    en = ("{xy:0C00}" + en.replace("{xy:0018}", "{xy:1318}").replace("{xy:0030}", "{xy:1630}")
+                          .replace("{xy:0848}", "{xy:0948}").replace("{xy:0060}", "{xy:0A60}"))
+                elif sid == "SLPS_023.91_06AB24":
+                    en = en.replace("  Continue", "    Continue").replace("  Return", "    Return")
+                elif sid == "DKGT_O.BIN_001124":
+                    en = en.replace("{xy:0014}", "{xy:0014}{spacing:00}", 1)
+                elif sid.startswith("MINI3D.BIN_"):
+                    en = en.replace("{xy:4700}", "{xy:4A00}").replace("{xy:1843}", "{xy:0A43}")
+                    if sid == "MINI3D.BIN_000418":
+                        en = "{spacing:FF}{xy:3500}" + en
+                    elif int(sid.rsplit("_", 1)[1], 16) in range(0x214, 0x410):
+                        en = ("{clear}{spacing:FE}" + en[7:]) if en.startswith("{clear}") else ("{spacing:FE}" + en)
                 new = encode(en, LEGACY if kind == "legacy" else GAME)
                 if kind == "shop" and len(new) < len(row["jp"].encode("cp932")):
                     new = pairs(en)  # ADVMAIN copies two bytes of x, + and -: a NUL would end the list
@@ -140,34 +164,43 @@ def widen(data, name, rows, done):
     return bytes(out)
 
 
-def script(data, name, rows, done):
+def script(data, name, rows, done, locs=None):
     """A compiled script: strings that fit stay in their slot, longer ones go after the pool, before the labels."""
     end = u32(data, 0)
     out, extra = bytearray(widen(data, name, rows, done)), bytearray()
     for row in rows:
-        entry = done.get(f"{name}_{row.offset:06X}")
+        sid = f"{name}_{row.offset:06X}"
+        entry = done.get(sid)
         if row.kind in NON_TEXT or not entry:
             continue
         new, old = entry[0], row.raw
         require(data[row.offset:row.offset + len(old)] == old, f"{name}: source mismatch at {row.offset:#x}")
         if len(new) <= len(old):
             out[row.offset:row.offset + len(old)] = new.ljust(len(old), b"\0")
+            if locs is not None:
+                locs[sid] = (name, row.offset, new, row.kind)
             continue
+        target = end + len(extra)
         for ref in row.refs:
             require(u32(data, ref) == row.offset, f"{name}: bad pointer at {ref:#x}")
-            out[ref:ref + 4] = pack("<I", end + len(extra))
+            out[ref:ref + 4] = pack("<I", target)
+        if locs is not None:
+            locs[sid] = (name, target, new, row.kind)
         extra += new + bytes(4)
         extra += bytes(-len(extra) % 4)
     out[0:4] = pack("<I", end + len(extra))
     return bytes(out[:end] + extra + out[end:])
 
 
-def event(data, name, rows, done):
+def event(data, name, rows, done, locs=None):
     """Headerless demo events: one string at the end of the file."""
     (row,) = rows
-    entry = done.get(f"{name}_{row.offset:06X}")
+    sid = f"{name}_{row.offset:06X}"
+    entry = done.get(sid)
     if not entry:
         return data
+    if locs is not None:
+        locs[sid] = (name, row.offset, entry[0], row.kind)
     out = data[:row.offset] + entry[0]
     return out + bytes((len(out) + (4 if row.kind == "legacy" else 7)) // 4 * 4 - len(out))
 
@@ -219,14 +252,15 @@ class Arena:
         return self.seen[text]
 
 
-def image(data, name, base, rows, done, arena, out=None, free=None):
+def image(data, name, base, rows, done, arena, out=None, free=None, locs=None):
     """EXE or overlay: in place, in the fixed slot, else moved. Pointer words go to the arena. A lui/addiu pair also
     goes there, except in the EXE (`free`), where a lui can feed several strings: keep the high half and use room
     freed by moved strings."""
     out, sizes = bytearray(data if out is None else out), slot_sizes(name)
     later = []
     for row in rows:
-        entry = done.get(f"{name}_{row.offset:06X}")
+        sid = f"{name}_{row.offset:06X}"
+        entry = done.get(sid)
         if row.kind in NON_TEXT or not entry:
             continue
         new, pos, old = entry[0], row.offset, row.raw
@@ -235,11 +269,15 @@ def image(data, name, base, rows, done, arena, out=None, free=None):
             # English is shorter overall but not string by string: repack the card messages in their own bank
             free.append([pos, pos + len(old) + 1])
             out[pos:pos + len(old)] = bytes(len(old))
-            later.append((new, pos, base + pos))
+            later.append((sid, new, pos, base + pos))
         elif len(new) <= len(old):
             out[pos:pos + len(old)] = new.ljust(len(old), b"\0")
+            if locs is not None:
+                locs[sid] = (name, base + pos, new, row.kind)
         elif len(new) < sizes.get(pos, 0):
             out[pos:pos + sizes[pos]] = new.ljust(sizes[pos], b"\0")
+            if locs is not None:
+                locs[sid] = (name, base + pos, new, row.kind)
         else:
             address = base + pos
             words = [i for i in range(0, len(data) - 3, 4) if u32(data, i) == address]
@@ -247,15 +285,17 @@ def image(data, name, base, rows, done, arena, out=None, free=None):
                 target = arena.add(new)
                 for i in words:
                     out[i:i + 4] = pack("<I", target)
+                if locs is not None:
+                    locs[sid] = (name, target, new, row.kind)
                 # blank the moved Japanese: it pays for the arena in the compressed EXE. Not the $gp-relative names.
                 if free is not None and pos < 0x70000 and not addius(data, address):
                     out[pos:pos + len(old)] = bytes(len(old))
                     free.append([pos, pos + len(old) + 1])
             else:
-                later.append((new, pos, address))
+                later.append((sid, new, pos, address))
     if free is not None:
         out_free = merge(free)
-    for new, pos, address in sorted(later, key=lambda x: -len(x[0])):  # longest first packs best
+    for sid, new, pos, address in sorted(later, key=lambda x: -len(x[1])):  # longest first packs best
         if free is None:
             refs = lui_refs(data, address)
             require(refs, f"{name}: {pos:#x} has no pointer to move it ({new!r})")
@@ -263,6 +303,8 @@ def image(data, name, base, rows, done, arena, out=None, free=None):
             for hi, lo in refs:
                 out[hi:hi + 2] = pack("<H", (target + 0x8000) >> 16)
                 out[lo:lo + 2] = pack("<H", target & 0xffff)
+            if locs is not None:
+                locs[sid] = (name, target, new, "ovl")
             continue
         refs = addius(data, address)
         require(refs, f"{name}: {pos:#x} has no pointer to move it ({new!r})")
@@ -276,6 +318,8 @@ def image(data, name, base, rows, done, arena, out=None, free=None):
         span[0] += len(new) + 1
         for lo in refs:
             out[lo:lo + 2] = pack("<H", target & 0xffff)
+        if locs is not None:
+            locs[sid] = (name, target, new, "exe")
     return bytes(out)
 
 
@@ -417,7 +461,18 @@ def mmg(body, art):
     return pack(f"<{count}I", *table) + b"".join(parts)
 
 
-def files():
+def patch_battle(data):
+    """Raise the battle command bar text window by 2px (0x9c -> 0x9a) so English baselines clear the party border."""
+    out = bytearray(data)
+    require(u32(out, 0x51dc) == 0x3408009c, "BATTLE.BIN command bar init Y")
+    require((u32(out, 0x5290), u32(out, 0x5294), u32(out, 0x5298)) == (0x3c01801e, 0xa428e8f2, 0x2508fffe),
+            "BATTLE.BIN command bar slide Y")
+    out[0x51dc:0x51e0] = pack("<I", 0x3408009a)
+    out[0x5290:0x529c] = pack("<III", 0x2508fffe, 0x3c01801e, 0xa428e8f2)
+    return bytes(out)
+
+
+def files(locs=None):
     """{disc file: new bytes} for the English disc."""
     done = translations()
     catalog = {name: rows for name, rows in sources()}
@@ -441,17 +496,23 @@ def files():
             rows = catalog[key]
             if key == "TITLE.TXT":
                 lines = []
-                for row in rows:
-                    entry = done.get(f"{key}_{row.offset:06X}")
-                    lines.append(entry[0] if entry else row.raw)
+                for i, row in enumerate(rows):
+                    sid = f"{key}_{row.offset:06X}"
+                    entry = done.get(sid)
+                    raw_line = entry[0] if entry else row.raw
+                    if locs is not None and entry:
+                        locs[sid] = (key, i, raw_line, "title")
+                    lines.append(raw_line)
                 return b"".join(line + b"\r\n" for line in [*lines, b"EOF"])
             if key in EVENTS:
-                return event(data, key, rows, done)
+                return event(data, key, rows, done, locs=locs)
             if key.endswith(".BIN"):
                 if key == "MINI3D.BIN":
                     data = marker.patch_maze(data)
-                return image(data, key, OVL_BASE, rows, done, arena)
-            return script(data, key, rows, done)
+                elif key == "BATTLE.BIN":
+                    data = patch_battle(data)
+                return image(data, key, OVL_BASE, rows, done, arena, locs=locs)
+            return script(data, key, rows, done, locs=locs)
         new = pictures_in(key, data, art)
         if new != data:
             painted.add(name)
@@ -470,7 +531,7 @@ def files():
     used_font = len(font.rstrip(b"\0")) + 64  # the last glyph may end in blank rows
     fonted = body[:0x5ab28] + font + body[0x5c09c:]
     room = [[0x5ab28 + used_font, 0x5c09c]] if used_font < len(font) else []
-    body = image(body, EXE, EXE_BASE, catalog[EXE], done, arena, out=fonted, free=room)
+    body = image(body, EXE, EXE_BASE, catalog[EXE], done, arena, out=fonted, free=room, locs=locs)
     body = bytearray(body)
     for at in EQUIP_X:  # equipment item names move right of "Weapon" / "Shield" (li reg,176 -> 188)
         require(u32(body, at - EXE_BASE) & 0xffe0ffff == 0x240000b0, f"equipment column at {at:#x}")

@@ -9,8 +9,8 @@ SLPS_023.91_000254	party			チコ	Chico	4
 SLPS_023.91_000274	party			パット	Pat	6
 SLPS_023.91_000294	party			ボーボ	Bobo	6
 SLPS_023.91_0002B4	party			リリス	Lilith	6
-SLPS_023.91_0002FC	party			隊列	Formation	4
-SLPS_023.91_000304	party			ＨＰ{xy:4000}攻{xy:7000}守	HP{xy:4000}Attack{xy:7000}Defense	16
+SLPS_023.91_0002FC	party			隊列	Party	4
+SLPS_023.91_000304	party			ＨＰ{xy:4000}攻{xy:7000}守	HP{xy:4000}ATK{xy:7000}DEF	16
 SLPS_023.91_00034C	party			越前	Echizen	4
 SLPS_023.91_000360	party			プリル	Prill	6
 SLPS_023.91_000374	party			チコ	Chico	4
@@ -24,7 +24,7 @@ SLPS_023.91_000468	party			パット・デュケン	Pat Duquesne	16
 SLPS_023.91_000498	party			ボーボ・ゲンタツ	Bobo Gentatsu	16
 SLPS_023.91_0004C8	party			リリス・ランバルディ	Lilith Lambardi	20
 SLPS_023.91_00057C	camp			{xy:4A00}レベル{xy:0010}ＨＰ{xy:0020}ＴＰ	{xy:4A00}Level{xy:0010}HP{xy:0020}TP	26
-SLPS_023.91_000598	camp			ステータス{xy:141C}特技{xy:1438}装備{xy:0854}アイテム{xy:1470}隊列	Status{xy:141C}Skills{xy:1438}Equipment{xy:0854}Items{xy:1470}Formation	46
+SLPS_023.91_000598	camp			ステータス{xy:141C}特技{xy:1438}装備{xy:0854}アイテム{xy:1470}隊列	Status{xy:141C}Skills{xy:1438}Equipment{xy:0854}Items{xy:1470}Party	46
 SLPS_023.91_000608	item_help			回復用のアイテムを表示します。	Shows recovery items.	30
 SLPS_023.91_000688	item_help			その他のアイテムを表示します。食料もここに入る。	Shows other items. Food goes here too.	48
 SLPS_023.91_000708	item_help			攻撃用のアイテムを表示します。	Shows attack items.	30
@@ -49,7 +49,7 @@ SLPS_023.91_000AF4	status			次のレベルまであと	Until next level	18
 SLPS_023.91_000C38	equipment			武器：{xy:0010}防具：{xy:0E20}盾：	Weapon{xy:0010}Armor{xy:0E20}Shield	24
 SLPS_023.91_000C54	equipment			装備解除{xy:20A0}{color:02}△{color:07}ボタンで最強装備	Unequip{xy:20A0}{color:02}△{color:07}: equip best gear	36
 SLPS_023.91_000C7C	equipment			なし	None	4
-SLPS_023.91_000C84	equipment			アイテム情報{xy:0066}{color:03}上段：{color:07}選択中の能力{xy:0076}{color:04}下段：{color:07}装備中の能力	Item Info{xy:0066}{color:03}Top:{color:07} selected item{xy:0076}{color:04}Bottom:{color:07} equipped item	68
+SLPS_023.91_000C84	equipment			アイテム情報{xy:0066}{color:03}上段：{color:07}選択中の能力{xy:0076}{color:04}下段：{color:07}装備中の能力	Item Info{xy:0066}{color:03}Top:{color:07} selected{xy:0076}{color:04}Bottom:{color:07} equipped	68
 SLPS_023.91_000CCC	equipment			武器：	Weapon	6
 SLPS_023.91_000CD4	equipment			防具：	Armor	6
 SLPS_023.91_000CDC	equipment			盾：	Shield	4
@@ -342,7 +342,7 @@ SLPS_023.91_002D54	skill	069534		エッジスタッブから連携。バック�
 SLPS_023.91_002D88	skill	069530		フェイクスタッブ	Fake Stab	16
 SLPS_023.91_002D9C	skill	06952C		相手の急所を正確に攻撃する技。防御で力をためた後に発動可能。	Strikes the enemy's vital point precisely.[n]Usable after building up power with Defend.	60
 SLPS_023.91_002DDC	skill	069528		マークザポイント	Mark the Point	16
-SLPS_023.91_002DF0	skill	069524		真空の刃で敵を攻撃する技。横斬りの次のターンで使用可能。風属性。	Attacks with a vacuum blade. Usable the turn[n]after a Horizontal Slash. Wind element.	64
+SLPS_023.91_002DF0	skill	069524		真空の刃で敵を攻撃する技。横斬りの次のターンで使用可能。風属性。	Attacks with a vacuum blade. Usable the turn[n]after a horizontal slash. Wind element.	64
 SLPS_023.91_002E34	skill	069520		エアストライク	Air Strike	14
 SLPS_023.91_002E44	skill	069518		ハイバスター	High Buster	12
 SLPS_023.91_002E54	skill	069514		ダッシュから、敵を突き刺す技。突き攻撃の次のターンで使用可能。	Dashes in and stabs the enemy.[n]Usable the turn after a Thrust.	62
@@ -415,7 +415,7 @@ SLPS_023.91_003818	skill	069674		パープルソーンから連携。敵の攻�
 SLPS_023.91_003848	skill	069670		ペイシャンス	Patience	12
 SLPS_023.91_003858	skill	06966C		敵に２回連続で斬りつける。縦斬りの次のターンに使用可能。	Slashes the enemy twice in a row.[n]Usable the turn after a Vertical Slash.	56
 SLPS_023.91_003894	skill	069668		セカンドスター	Second Star	14
-SLPS_023.91_0038A4	skill	069664		敵の横に滑り込み、斬りつける。横斬りの次のターンに使用可能。	Slides in beside the enemy and slashes.[n]Usable the turn after a Horizontal Slash.	60
+SLPS_023.91_0038A4	skill	069664		敵の横に滑り込み、斬りつける。横斬りの次のターンに使用可能。	Slides in beside the enemy and slashes.[n]Usable the turn after a horizontal slash.	60
 SLPS_023.91_0038E4	skill	069660		パープルソーン	Purple Thorn	14
 SLPS_023.91_0038F4	skill	06965C		パーティの誰かの背後に隠れて物理攻撃を回避。防御から派生。	Hides behind someone in the party to dodge[n]physical attacks. Branches from Defend.	58
 SLPS_023.91_003930	skill	069658		後ろに隠れる	Hide Behind	12

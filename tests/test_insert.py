@@ -18,7 +18,8 @@ EXPECTED = {"SYSD.GRP", "DATA.GRP", "OVERLAY.GRP", "FONT.GRP", "SYSDATA.GRP", "S
 # Offsets in the decompressed EXE body that the build may change.
 EXE_RANGES = [(0x0, 0x5a00),            # .rdata strings, camp/status templates, the ASCII hook at 0x9a0
               (0x759c, 0x7610),         # trailer player call
-              (0x83f4, 0x83fc), (0x13f38, 0x13f3c), (0x14340, 0x14348), (0x1437c, 0x14380),  # heap base, hook
+              (0x83f4, 0x83fc), (0x0a5f0, 0x0a63c), (0x0b3fc, 0x0b408), (0x0b788, 0x0b7a8), (0x0c37c, 0x0c380),
+              (0x0fe0c, 0x0fe10), (0x13f38, 0x13f3c), (0x14340, 0x14348), (0x1437c, 0x14380),  # heap, UI/camp/name, ASCII hooks
               (0x15520, 0x15800),       # movie player calls
               (0x16be8, 0x16bfc),       # second heap init
               *[(at - 0x80010000, at - 0x8000fffc) for at in insert.EQUIP_X],
@@ -121,5 +122,8 @@ def test_overlays_change_only_text_and_its_pointers(built):
                 allowed.update((hi, hi + 1, lo, lo + 1))
         if name == "MINI3D.BIN":
             allowed.update(range(0x5c24, 0x5c2c))  # tools/asm/maze.asm
+        elif name == "BATTLE.BIN":
+            allowed.update(range(0x51dc, 0x51e0))  # battle command bar Y (0x9c -> 0x9a)
+            allowed.update(range(0x5290, 0x529c))  # battle command bar slide Y reorder
         stray = [i for i in range(len(a)) if a[i] != b[i] and i not in allowed]
         assert not stray, f"{name}: {[hex(i) for i in stray[:8]]}"

@@ -49,7 +49,7 @@ if QUEUE and QUEUE ~= "" then
   for line in f:lines() do
     line = line:gsub("\r$", "")
     if line ~= "" and line:sub(1, 1) ~= "#" then
-      local id, hx = line:match("^([^\t]+)\t(%x+)$")
+      local id, hx = line:match("^([^\t]+)\t(%x+)")
       if id and hx then items[#items + 1] = { id = id, data = hex_to_bytes(hx) } end
     end
   end
@@ -74,9 +74,31 @@ local SCRATCH_STR    = 0x801EC000 -- 16 KB string buffer
 local SCRATCH_ARGS   = 0x801F0000 -- varargs buffer (safe dummy numeric/string args)
 local SCRATCH_DUMMY  = 0x801F0200 -- fallback string for %s (01 1F) varargs
 
-local function init_dummy_args()
-  wstr(SCRATCH_DUMMY, "\x81\x48\x81\x48\x81\x48") -- "？？？"
-  for i = 0, 15 do w32(SCRATCH_ARGS + i * 4, SCRATCH_DUMMY) end
+local function init_dummy_args(body)
+  wstr(SCRATCH_DUMMY, "Test")
+  -- Inspect opcodes in body so numeric varargs (02 17/18/22/23) get 12 instead of pointer 0x801F0200 (negative int!)
+  local arg_i = 0
+  local p = 1
+  local n = #body
+  while p <= n and arg_i < 16 do
+    local b = body:byte(p)
+    if b >= 1 and b <= 0x1F then
+      local op = (p < n) and body:byte(p + 1) or 0
+      if op == 0x1F then
+        w32(SCRATCH_ARGS + arg_i * 4, SCRATCH_DUMMY)
+        arg_i = arg_i + 1
+      elseif op == 0x17 or op == 0x18 or op == 0x22 or op == 0x23 or op == 0x1C or op == 0x1E then
+        w32(SCRATCH_ARGS + arg_i * 4, (op == 0x1C or op == 0x1E) and 0 or 5)
+        arg_i = arg_i + 1
+      end
+      p = p + b + 1
+    elseif b >= 0x80 then
+      p = p + 2
+    else
+      p = p + 1
+    end
+  end
+  for i = arg_i, 15 do w32(SCRATCH_ARGS + i * 4, 5) end
 end
 
 local payload_end = 0
@@ -95,11 +117,13 @@ local page = 0
 local settle = 0
 local page_guard = 0
 
--- Optional phase 5 pen trace. Only count glyphs that reached the blitter.
-if PROBE_WIDTHS then
+-- Optional phase 5/8 pen trace or missing-glyph check.
+if PROBE_WIDTHS or NOSHOT then
   L.on_exec(0x800231ec, function()
     L.log(string.format("MISSING %04x", PCSX.getRegisters().GPR.n.a1))
   end)
+end
+if PROBE_WIDTHS then
   L.on_exec(0x80024170, function()
     local r = PCSX.getRegisters().GPR.n
     if r.s0 == win_ptr and idx > 0 and items[idx] then
@@ -118,7 +142,7 @@ local function load_item(i)
     poke(win_ptr + 0x75, math.floor(width / 256))
   end
   write_payload(it.data)
-  init_dummy_args()
+  init_dummy_args(it.data)
   w32(win_ptr + 0x0C, SCRATCH_STR)
   w32(win_ptr + 0x10, SCRATCH_STR)
   w32(win_ptr + 0x14, SCRATCH_ARGS)
@@ -128,7 +152,7 @@ local function load_item(i)
   poke(win_ptr + 0x5B, 0) -- instant draw flag
   poke(win_ptr + 0x54, 0xA1) -- active + instant-draw bit 0x20
   page = 1
-  settle = 4
+  settle = NOSHOT and 1 or 4
   page_guard = 0
   L.log("TEXT " .. it.id)
 end
@@ -159,7 +183,7 @@ L.on_exec(ADDR_TEXT_SET, function()
       idx = 1
       local it = items[1]
       write_payload(it.data)
-      init_dummy_args()
+      init_dummy_args(it.data)
       r.a1 = SCRATCH_STR
       r.a2 = SCRATCH_ARGS
       page = 1
@@ -196,8 +220,10 @@ L.on_frame(function(n)
   end
 
   local it = items[idx]
-  local safe_id = it.id:gsub("[^%w_%-]", "_")
-  L.shot(string.format("sv_%04d_%s_p%d.png", idx, safe_id, page))
+  if not NOSHOT then
+    local safe_id = it.id:gsub("[^%w_%-]", "_")
+    L.shot(string.format("sv_%04d_%s_p%d.png", idx, safe_id, page))
+  end
 
   local cur_ptr = u32(win_ptr + 0x10)
   -- Check if genuine text remains before the trailing 01 06 00 sentinel
@@ -210,7 +236,7 @@ L.on_frame(function(n)
   if (st == 0x83 or st == 0x82 or st == 0x84) and rem_len > 0 and not is_trailing_wait and page_guard < 16 then
     page = page + 1
     page_guard = page_guard + 1
-    if st == 0x84 then
+    if st == 0x83 or st == 0x84 then
       local rem = {}
       for k = 0, rem_len - 1 do rem[#rem + 1] = string.char(peek(cur_ptr + k)) end
       wstr(SCRATCH_STR, "\x01\x08\x02\x0E\x00" .. table.concat(rem) .. "\x00")
@@ -221,7 +247,7 @@ L.on_frame(function(n)
     poke(win_ptr + 0x56, 0)
     poke(win_ptr + 0x5B, 0)
     poke(win_ptr + 0x54, 0xA1)
-    settle = 4
+    settle = NOSHOT and 1 or 4
     return
   end
 

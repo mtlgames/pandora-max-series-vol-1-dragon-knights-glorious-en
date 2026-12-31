@@ -93,12 +93,21 @@ local function setup_party(vb, full_party)
     poke(vb + cb + 0x0F, 35)     -- AGI
     poke(vb + cb + 0x10, 35)     -- INT/MND
     for s = 0, 7 do poke(vb + cb + 0x11 + s, 5) end -- Skill levels
+    w16(vb + cb + 0x1F, 0)       -- Clear status ailments (var 0x1D bit 2 = confused)
+    poke(vb + cb + 0x21, 0)
+    poke(vb + cb + 0x22, 0)
   end
-  -- Stock items 1..140 as 3-byte (u16 item_id, u8 qty) slots inside OFF_ITEMS (256 slots x 3B = 768B)
-  for slot = 0, 139 do
-    local p = vb + OFF_ITEMS + slot * 3
-    w16(p, slot + 1)
-    poke(p + 2, 5)
+  -- Stock all 139 real item IDs from SLPS_023.91 @ 0x800769EC (Weapons 1..37, Armor 100..113, Shields 200..206,
+  -- Recovery 300..305, Battle 400..607, Other 700..802, Key Items 900..939) in OFF_ITEMS (256 slots x 3B).
+  local ranges = { {1,37}, {100,113}, {200,206}, {300,305}, {400,403}, {500,512}, {600,607}, {700,706}, {800,802}, {900,939} }
+  local slot = 0
+  for _, r in ipairs(ranges) do
+    for iid = r[1], r[2] do
+      local p = vb + OFF_ITEMS + slot * 3
+      w16(p, iid)
+      poke(p + 2, 5)
+      slot = slot + 1
+    end
   end
 end
 
@@ -117,8 +126,15 @@ local SCENES = {
                       press = { { 360, "-" }, { 8, "circle" }, { 60, "-" }, { 8, "cross" } } },
   achievement     = { script = MAIN, label = "\x92\x42\x90\xAC\x93\x78", omake = true }, -- 達成度
   demo_opening    = { script = MAIN, label = "\x83\x66\x83\x82\x82\xC1\x82\xB7" }, -- デモっす
+  trailer_menu    = { script = MAIN, label = "\x97\x5C\x8D\x90\x95\xD2", omake = true }, -- 予告編
   trailer_yakata  = { script = MAIN, label = "\x8A\xD9\x97\x5C\x8D\x90" }, -- 館予告
   trailer_rabi    = { script = MAIN, label = "\x83\x89\x83\x72\x97\x5C\x8D\x90" }, -- ラビ予告
+  trailer_sanagi  = { script = MAIN, label = "\x97\x5C\x8D\x90\x95\xD2", omake = true,
+                      press = { { 450, "-" }, { 8, "left" }, { 50, "-" }, { 8, "circle" } } },
+  trailer_risutora = { script = MAIN, label = "\x97\x5C\x8D\x90\x95\xD2", omake = true,
+                       press = { { 450, "-" }, { 8, "right" }, { 50, "-" }, { 8, "right" }, { 50, "-" }, { 8, "circle" } } },
+  trailer_catch   = { script = MAIN, label = "\x97\x5C\x8D\x90\x95\xD2", omake = true,
+                      press = { { 450, "-" }, { 8, "right" }, { 50, "-" }, { 8, "right" }, { 50, "-" }, { 8, "right" }, { 50, "-" }, { 8, "circle" } } },
 
   -- System, Shops & Developer Menus
   dev_menu        = { script = MAIN, label = "\x83\x81\x83\x43\x83\x93\x83\x81\x83\x6A\x83\x85\x81\x5B" }, -- メインメニュー
@@ -137,15 +153,25 @@ local SCENES = {
   ch1_bag         = { script = "\\SYSD.GRP\\01_01.DAT", label = "LABEL0027", party = true },
   ch1_prompt      = { script = "\\SYSD.GRP\\01_01.DAT", label = "SAVEPOINT", party = true },
   ch1_decide      = { script = "\\SYSD.GRP\\01_01.DAT", label = "\x82\xb7\x82\xae\x8f\x6f\x82\xe9\x82\xa9\x82\xe0", party = true },
+  ch1_motto       = { script = "\\SYSD.GRP\\01_01.DAT", label = "\x89\xF1\x91\x7A\x91\x4F", party = true }, -- 回想前 (N810..N812)
+  ch1_end         = { script = "\\SYSD.GRP\\01_02.DAT", label = "END_DK01", party = true }, -- N801
+  choice_wide1    = { script = "\\SYSD.GRP\\01_00.DAT", label = "\x82\x50\x82\x51\x96\xE2\x96\xDA" }, -- １２問目
+  choice_wide2    = { script = "\\SYSD.GRP\\01_00.DAT", label = "\x82\x53\x82\x4F\x96\xE2\x96\xDA" }, -- ４０問目
+  ch2_card        = { script = "\\SYSD.GRP\\02_00.DAT", label = "LABEL0131", party = true }, -- N816
   ch2_start       = { script = "\\SYSD.GRP\\02_00.DAT", label = "LABEL0136", party = true },
+  ch2_end         = { script = "\\SYSD.GRP\\02_03.DAT", label = "LABEL0508", party = true }, -- N802
   ch2_worldmap    = { script = MAIN, label = "\x83\x8F\x81\x5B\x83\x8B\x83\x68\x83\x7D\x83\x62\x83\x76\x82\x51\x8F\xCD", party = true }, -- ワールドマップ２章
   ch3_start       = { script = "\\SYSD.GRP\\03_00.DAT", label = "LABEL0509", party = true },
+  ch3_end         = { script = "\\SYSD.GRP\\03_08.DAT", label = "LABEL0689", party = true }, -- N803
   ch3_worldmap    = { script = MAIN, label = "\x83\x8F\x81\x5B\x83\x8B\x83\x68\x83\x7D\x83\x62\x83\x76\x82\x52\x8F\xCD", party = true }, -- ワールドマップ３章
   ch3_exam        = { script = "\\SYSD.GRP\\SHIKEN00.DAT", label = "\x82\x50\x96\xE2\x96\xDA" }, -- １問目
   ch4_start       = { script = "\\SYSD.GRP\\04_00.DAT", label = "LABEL1098", party = true },
+  ch4_end         = { script = "\\SYSD.GRP\\04_03.DAT", label = "DK04_END", party = true }, -- N804 + N813
   ch4_worldmap    = { script = MAIN, label = "\x82\x76\x83\x68\x83\x89\x83\x53\x83\x93\x82\xCC\x90\xB9\x92\x6E", party = true }, -- Ｗドラゴンの聖地
   gaiden_start    = { script = "\\SYSD.GRP\\05_00.DAT", label = "\x83\x68\x83\x89\x83\x53\x83\x93\x83\x69\x83\x43\x83\x63\x8A\x4F\x93\x60\x82\xCC\x90\xE6\x93\xAA" }, -- ドラゴンナイツ外伝の先頭
+  gaiden_end      = { script = "\\SYSD.GRP\\05_00.DAT", label = "LABEL0003" }, -- N814
   gochachiru      = { script = MAIN, label = "\x82\xB2\x82\xBF\x82\xE1\x82\xBF\x82\xE9" }, -- ごちゃちる
+  gochachiru_fish = { script = MAIN, label = "\x82\xB2\x82\xBF\x82\xE1\x82\xBF\x82\xE9\x92\xDE\x82\xE8" }, -- ごちゃちる釣り
 
   -- 2D Dungeons & Camp Menus (MOVE2D.BIN)
   dungeon_sahagin = { script = MAIN, label = "\x83\x54\x83\x6E\x83\x4D\x83\x93\x82\xCC\x93\xB4\x8C\x41", party = true }, -- サハギンの洞窟
@@ -161,9 +187,12 @@ local SCENES = {
                       press = { { 360, "-" }, { 8, "triangle" }, { 90, "-" }, { 8, "down" }, { 30, "-" }, { 8, "circle" }, { 45, "-" }, { 8, "circle" } } },
   camp_equip      = { script = MAIN, label = "\x83\x54\x83\x6E\x83\x4D\x83\x93\x82\xCC\x93\xB4\x8C\x41", party = true,
                       press = { { 360, "-" }, { 8, "triangle" }, { 90, "-" }, { 8, "down" }, { 30, "-" }, { 8, "down" }, { 30, "-" }, { 8, "circle" }, { 45, "-" }, { 8, "circle" } } },
+  stress_wide_camp = { script = MAIN, label = "\x83\x54\x83\x6E\x83\x4D\x83\x93\x82\xCC\x93\xB4\x8C\x41", stress = "wide" },
+  stress_min_camp  = { script = MAIN, label = "\x83\x54\x83\x6E\x83\x4D\x83\x93\x82\xCC\x93\xB4\x8C\x41", stress = "min" },
 
   -- Battles (BATTLE.BIN) — direct Mode 6 launch using verified (bg, bgm, flags) tuples from scripts
   battle_normal   = { battle = { a0 = 6, a1 = 0, a2 = 0 }, party = true },
+  battle_levelup  = { battle = { a0 = 6, a1 = 0, a2 = 0 }, party = true, levelup = true },
   battle_boss     = { battle = { a0 = 8, a1 = 2, a2 = 1 }, party = true },
   battle_ch4      = { battle = { a0 = 13, a1 = 2, a2 = 1 }, party = true,
                       press = { { 360, "-" }, { 8, "right" }, { 30, "-" }, { 8, "circle" } } },
@@ -218,7 +247,83 @@ if not warped then
     if font0 == 0 or vb == 0 then return end
     warped = true
     if cfg.omake then setup_omake(vb) end
-    if cfg.party then setup_party(vb, true) end
+    if cfg.stress == "wide" then
+      setup_party(vb, true)
+      w32(vb + OFF_GOLD, 9999999)
+      -- Widest names (8 W's in 2-byte 0x80+ASCII pairs) for Daik & Prill, plus 4-byte-aligned RAM name pointers
+      wstr(vb + 0x08E3, "\x80W\x80W\x80W\x80W\x80W\x80W\x80W\x80W")
+      wstr(vb + 0x092A, "\x80W\x80W\x80W\x80W\x80W\x80W\x80W\x80W")
+      wstr(0x801F0100, "\x80W\x80W\x80W\x80W\x80W\x80W\x80W\x80W")
+      wstr(0x801F0120, "\x80W\x80W\x80W\x80W\x80W\x80W\x80W\x80W")
+      w32(0x80078FD8, 0x801F0100)
+      w32(0x80078FE0, 0x801F0120)
+      for _, cb in ipairs(CHAR_BASES) do
+        poke(vb + cb + 0x00, 99)
+        w32(vb + cb + 0x01, 9999999)
+        w16(vb + cb + 0x05, 999)
+        w16(vb + cb + 0x07, 999)
+        w16(vb + cb + 0x09, 999)
+        w16(vb + cb + 0x0B, 999)
+        for k = 0, 3 do poke(vb + cb + 0x0D + k, 99) end
+        for s = 0, 7 do poke(vb + cb + 0x11 + s, 9) end
+        w16(vb + cb + 0x19, 28) -- Sword of Madness
+        w16(vb + cb + 0x1B, 42) -- Great Tree Armor
+        w16(vb + cb + 0x1D, 57) -- Heater Shield
+      end
+      -- Stock all 139 real items at max qty 99 (including widest Recovery, Battle, Other, Equipment, Key Items)
+      local ranges = { {1,37}, {100,113}, {200,206}, {300,305}, {400,403}, {500,512}, {600,607}, {700,706}, {800,802}, {900,939} }
+      local slot = 0
+      for _, r in ipairs(ranges) do
+        for iid = r[1], r[2] do
+          local p = vb + OFF_ITEMS + slot * 3
+          w16(p, iid)
+          poke(p + 2, 99)
+          slot = slot + 1
+        end
+      end
+    elseif cfg.stress == "min" then
+      setup_party(vb, false)
+      w32(vb + OFF_GOLD, 0)
+      wstr(vb + 0x08E3, "\x80A")
+      wstr(vb + 0x092A, "\x80B")
+      wstr(0x801F0100, "\x80A")
+      wstr(0x801F0120, "\x80B")
+      w32(0x80078FD8, 0x801F0100)
+      w32(0x80078FE0, 0x801F0120)
+      for _, cb in ipairs(CHAR_BASES) do
+        poke(vb + cb + 0x00, 1)
+        w32(vb + cb + 0x01, 0)
+        w16(vb + cb + 0x05, 1)
+        w16(vb + cb + 0x07, 10)
+        w16(vb + cb + 0x09, 0)
+        w16(vb + cb + 0x0B, 10)
+        for k = 0, 3 do poke(vb + cb + 0x0D + k, 1) end
+        w16(vb + cb + 0x19, 1)
+        w16(vb + cb + 0x1B, 38)
+        w16(vb + cb + 0x1D, 52)
+      end
+      for slot = 0, 139 do
+        local p = vb + OFF_ITEMS + slot * 3
+        w16(p, 0); poke(p + 2, 0)
+      end
+      w16(vb + OFF_ITEMS, 1); poke(vb + OFF_ITEMS + 2, 1)
+      w16(vb + OFF_ITEMS + 3, 300); poke(vb + OFF_ITEMS + 5, 1)
+    elseif cfg.party then
+      setup_party(vb, true)
+      -- Equip widest weapon (28 Sword of Madness), armor (42 -> 104 Great Tree Armor), shield (57 -> 205 Heater Shield)
+      for _, cb in ipairs(CHAR_BASES) do
+        w16(vb + cb + 0x19, cfg.battle and 1 or 28)
+        w16(vb + cb + 0x1B, cfg.battle and 100 or 42)
+        w16(vb + cb + 0x1D, cfg.battle and 200 or 57)
+      end
+      if cfg.levelup then
+        for _, cb in ipairs(CHAR_BASES) do
+          poke(vb + cb + 0x00, 1)
+          w32(vb + cb + 0x01, 999999)
+          poke(vb + cb + 0x0D, 99)
+        end
+      end
+    end
     if cfg.mode14 then
       w32(ADDR_M14_SUB, cfg.mode14)
       poke(vb + OFF_MODE, 14)
@@ -252,6 +357,28 @@ if not warped then
       end
     end)
   end
+end
+
+if COVER then
+  local seen_cov = {}
+  local function log_ptr(a)
+    if a >= 0x80010000 and a < 0x800A0000 then
+      local k = string.format("%08X", a)
+      if not seen_cov[k] then seen_cov[k] = true; L.log("TEXT " .. k) end
+    elseif a >= 0x801C9EB8 and a < 0x801F0000 then
+      local ovl = peek(0x801C9EB8)
+      local k = string.format("%02X%06X", ovl, a % 0x1000000)
+      if not seen_cov[k] then seen_cov[k] = true; L.log("TEXT " .. k) end
+    end
+  end
+  L.on_exec(0x8002313C, function() log_ptr(PCSX.getRegisters().GPR.n.a1) end)
+  L.on_exec(0x80023984, function() log_ptr(PCSX.getRegisters().GPR.n.s1) end)
+  L.on_exec(0x8002399C, function() log_ptr(PCSX.getRegisters().GPR.n.s1) end)
+  L.on_exec(0x800231EC, function()
+    local r = PCSX.getRegisters().GPR.n
+    local k = string.format("MISS_%04X", r.a1)
+    if not seen_cov[k] then seen_cov[k] = true; L.log(string.format("MISSING %04x font=%08x", r.a1, r.a2)) end
+  end)
 end
 
 if BOX_TRACE then

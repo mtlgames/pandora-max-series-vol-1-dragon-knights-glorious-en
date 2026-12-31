@@ -39,9 +39,14 @@ def unpack():
 
 
 def patched_files():
-    """{disc file name: new bytes} of the English build."""
+    """{disc file name: new bytes} of the English build; also writes build/text.tsv and build/strings.tsv."""
     import insert
-    return insert.files()
+    import qa_export
+    locs = {}
+    out = insert.files(locs=locs)
+    qa_export.export_text()
+    qa_export.export_strings(locs)
+    return out
 
 
 def pack(files, out_bin):

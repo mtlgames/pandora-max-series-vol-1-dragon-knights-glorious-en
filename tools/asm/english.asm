@@ -23,4 +23,37 @@ or a1, a1, t1
 Ascii:
 j 0x80024348
 ori a1, t0, 0x8000
+
+; Camp main menu: bypass the 47-byte stack copy of SLPS_023.91_000598 so full
+; centred English labels ("Equipment", "Formation") are never truncated.
+.org 0x8001b3fc
+sw v1, 0x1078(sp)
+j 0x8001b4d8
+nop
+
+.org 0x8001c37c
+lw a3, 0x1078(sp)
+
+; Status screen full name separator: 0x81 0x45 ('・' -> '-') -> 0x80 0x20 (ASCII space).
+.org 0x8001b788
+addiu v1, zero, 0x80
+.org 0x8001b7a4
+addiu v1, zero, 0x20
+
+; Camp formation stat numbers: shift HP left and ATK/DEF right so 3-digit values never touch labels.
+.org 0x8001a5f0
+addiu a1, zero, 0xa6
+.org 0x8001a614
+addiu a1, zero, 0xea
+.org 0x8001a638
+addiu a1, zero, 0x12a
+
+; Camp items category box: align left edge (0x3c -> 0x2c) to the 78px red highlight bar for centring.
+.org 0x8001fe0c
+addiu v0, zero, 0x2c
+
+; Camp item/skill target-select bar (0x80079be0): use proportional font 0 instead of 9px fixed font (-1)
+; so character names render cleanly ("Daik" instead of "D a i k") while still fitting before x=80 (HP).
+.org 0x80079bea
+.db 0x00
 .close

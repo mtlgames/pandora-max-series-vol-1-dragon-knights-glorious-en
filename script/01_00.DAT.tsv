@@ -48,7 +48,7 @@ id	kind	refs	dup	jp	en	bytes
 01_00.DAT_008A3A	render	0006A9		これでＯＫ	These will do	10
 01_00.DAT_008A48	render	0006B9		待て待{keep:01}て、もう１度考えよう	Wait, wait, let me think again	29
 01_00.DAT_008A69	render	000952		？？？：{speed:04}{tick}{speed:7F}{nl}{pair}「{indent}{speed:04}{keep:01}ね、	Hey,	34
-01_00.DAT_008A8F	render	000963		{spacing:00}{speed:04}……{keep:01}ね、	...ey,	17
+01_00.DAT_008A8F	render	000963		{spacing:00}{speed:04}……{keep:01}ね、	...Hey,	17
 01_00.DAT_008AA4	render	000974		{speed:04}……え{keep:01}お、	...ake,	16
 01_00.DAT_008AB8	render	000985		{speed:04}て…{keep:01}…。	up...	14
 01_00.DAT_008ACA	render	000996		{speed:04}{keep:01}き、	Wa--	10
