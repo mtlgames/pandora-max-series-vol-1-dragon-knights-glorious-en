@@ -39,8 +39,9 @@ def unpack():
 
 
 def patched_files():
-    """{disc file name: new bytes}. Empty until the insertion phase."""
-    return {}
+    """{disc file name: new bytes} of the English build."""
+    import insert
+    return insert.files()
 
 
 def pack(files, out_bin):

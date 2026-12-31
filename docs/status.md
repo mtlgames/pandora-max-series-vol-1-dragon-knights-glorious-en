@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check. Not started. Script and redrawn graphics are finished (phase 6 passed).
+- **Phase:** 8. QA in the emulator. Not started. The English disc builds (`tools/build.py`); phase 7 passed on 2026-12-31.
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build
     already byte-identical (`tools/build.py --identity`, `tests/test_build.py`).
@@ -44,19 +44,19 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `tlform.compose` now carries the pixels already used across a `{pause}`, keeps the space after it and counts the
     closing quote. `tests/test_tlform.py` measures every finished line of the script. Still to see on screen in phase 7:
     a pause that breaks the line (`01_00.DAT_00C9DC`).
-- **Next (phase 7):**
-  1. Write the inserter in `tools/build.py` (`patched_files()` still returns nothing, so the normal build is Japanese).
-     `tools/marker.py` already repacks scripts, EXE, overlays and the font for the marker disc: start from it.
-     Swap its probe text and test alphabet for `script/` and the real font. `tools/tlform.py` says what the
-     `[tokens]` in the `en` column compile to. Leave the five formatting templates in `tools/marker.py` alone and keep the
-     TITLE keys in step. Widths: `tbl/limits.tsv` and `tbl/limits_local.tsv`.
-  2. Put `gfx/out/` back through the build with `tools/gfx.py` (`Picture.encode`), every copy on disc.
-  3. Find out whether the game ever plays `risutora.str`; if so, build the subtitle overlay: outlined lettering, no
-     backing box ([fmv.md](re/fmv.md), D11).
-  4. Add `romdiff.py` with allowed ranges to `tools/check.py` and set the phase 7 check in `status.json`.
-- **Open bugs:** none blocking phase 7. Before release, handle old Japanese custom names with the new FF
-  alphabet, retest growing strings and confirm the original callers of the viewer-tested location,
-  stat and partner fields. The sampled tour does not reach every branch, image or legacy EVENT.
+  - phase 7: `tools/insert.py` puts the whole script, the 238 redrawn pictures, the fonts and the `RISUTORA.STR`
+    subtitle overlay on the disc ([insert notes](re/insert.md)). `tests/test_insert.py` is the romdiff: writes only in
+    allowed ranges, every script pointer resolves to its English. All 59 scene warps and saves load on the English build;
+    the subtitle overlay was watched playing from the Omake menu.
+- **Next (phase 8):**
+  1. QA tour with contact sheets and `qa_gate.py` verdicts (review agent: codex). Set the phase 8 check to a real path
+     (`tools/skill.py qa_gate.py ...`); the placeholder `$SKILL` form will not run.
+  2. Look at what the phase 7 pass did not: choice frames widened past 208 px, the bag list (spacing 0 on over-wide
+     entries, scene not in `scenes.tsv`), equipment with real item names in the x188 column, moved strings in shop
+     detail, battle log, level-up, credits, trailers, the name entry after editing a name, saving and loading.
+  3. Cold boot every time: savestates carry the old EXE.
+- **Open bugs:** none known. Before release: old Japanese custom names in existing saves (the 9 px font dropped kanji);
+  the sampled tour does not reach every branch, image or legacy EVENT.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works); Redump hash check
   (.bin: 196349664 bytes, CRC-32 75871740, MD5 3fca8d945da7e1455f55699a2704026c).
 - **Waiting on the user:** nothing blocking. When convenient: open `tools/pcsx/pcsx-redux.exe`, load the disc and check

@@ -1,5 +1,7 @@
 """Dragon Knights Glorious archive and executable readers (docs/re/archives.md, compression.md)."""
+from pathlib import Path
 from struct import pack, unpack_from
+import hashlib
 
 
 def u32(data, pos):
@@ -68,7 +70,18 @@ def executable(data):
 
 
 def compress(data):
-    """Pandora LZSS. Reserve a word at the first read from each interleaved stream."""
+    """Pandora LZSS, cached by content in work/cache/lz: the parse takes minutes over a whole disc."""
+    path = Path(__file__).resolve().parents[1] / "work/cache/lz" / hashlib.sha1(data).hexdigest()
+    if path.is_file() and decompress(cached := path.read_bytes()) == data:
+        return cached
+    stream = _compress(data)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(stream)
+    return stream
+
+
+def _compress(data):
+    """Reserve a word at the first read from each interleaved stream."""
     words = [len(data)]
 
     def writer(width):
@@ -92,12 +105,13 @@ def compress(data):
         prev.append(heads.get(key, -8193))
         heads[key] = p
 
-    def match(p):
-        length, dist = 1, 0
+    def matches(p):
+        """Longest match within 256 bytes (cheap form) and within 8192, as (length, distance)."""
+        length, dist, near = 1, 0, (1, 0)
         q = prev[p]
-        while p-q <= 8192 and length < len(data)-p:
+        while p-q <= 8192 and p+length < len(data):
             if length == 1 and p-q > 256:
-                length = 2
+                length = 2  # a two-byte match costs too much at this distance
             if p+length >= len(data):
                 break
             if data[p+length] == data[q+length] and data[p:p+length] == data[q:q+length]:
@@ -105,14 +119,41 @@ def compress(data):
                 while p+length < len(data) and data[p+length] == data[q+length]:
                     length += 1
                 dist = p-q
+                if dist <= 256:
+                    near = length, dist
             q = prev[q]
-        return (length, dist) if dist else (1, 0)
+        return near, (length, dist) if dist else (1, 0)
+
+    def cost(length, dist):
+        limit, bits = (5, 12) if dist <= 256 else (10, 18)
+        if length < limit:
+            return bits
+        n = max(1, (length-limit-1).bit_length()) if length > limit else 0
+        return bits + 2*n + 1
+
+    # Optimal parse: find the matches front to back, then choose lengths back to front.
+    found, long = [], None
+    for p in range(len(data)):
+        if long and long[0] > 64:
+            long = long[0]-1, long[1]  # inside a long run: searching again only costs time
+            found.append((long if long[1] <= 256 else (1, 0), long))
+        else:
+            near, long = matches(p)
+            found.append((near, long))
+    best, pick = [0]*(len(data)+1), [(1, 0)]*len(data)
+    for p in range(len(data)-1, -1, -1):
+        low, choice = 9+best[p+1], (1, 0)
+        for top, dist in found[p]:
+            if not dist:
+                continue
+            for length in (*range(2 if dist <= 256 else 3, min(top, 64)+1), *((top,) if top > 64 else ())):
+                if (c := cost(length, dist)+best[p+length]) < low:
+                    low, choice = c, (length, dist)
+        best[p], pick[p] = low, choice
 
     p = 0
     while p < len(data):
-        length, dist = match(p)
-        if dist and p+length < len(data) and match(p+1)[0] > length+1:
-            length, dist = 1, 0
+        length, dist = pick[p]
         if not dist:
             bit(0)
             byte(data[p])
