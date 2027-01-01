@@ -5,7 +5,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 9. Release. Complete on 2026-12-31 on English disc SHA-1 `7cb8c8b1e60221cad4732307cc9160bb98526b4c`.
   Release zip built and verified at `release/DragonKnightsGlorious_EN_v1.0.zip` (3,189,693 bytes, SHA-1
   `4c1e63a77ae0d273bc0cc4b29c179b82a4958f05`; patch `DragonKnightsGlorious_EN_v1.0.xdelta` 3,185,563 bytes, SHA-1
-  `ebc8df3795c824b22c1f3c5b72e8689b389cbe59`). Not published (publishing is the owner's call).
+  `ebc8df3795c824b22c1f3c5b72e8689b389cbe59`). Published on 2027-01-01 at the owner's request: repo public,
+  [release v1.0](https://github.com/mtlgames/pandora-max-series-vol-1-dragon-knights-glorious-en/releases/tag/v1.0).
 - **Done:**
   - phase 0: repo wired (hooks, `rom.sha1`, build, check), tools fetched, emulator selfcheck passes, identity build
     already byte-identical (`tools/build.py --identity`, `tests/test_build.py`).
@@ -88,10 +89,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
       issues, and AI disclosure; `DragonKnightsGlorious_EN_v1.0.xdelta` (3.0 MB) generated, re-applied to clean dump
       with byte-identical match, audited clean by `patchaudit.py` (`4.5 MB` carried, `0.0 MB` original verbatim), and
       packaged into `release/DragonKnightsGlorious_EN_v1.0.zip`.
-- **Next:** publish when the owner is ready (`gh release create` — never run unattended).
+- **Next:** player bug reports (GitHub issues). `build/`, most of `work/` and the emulator tools are deleted after the
+  release (the skill's `clean.py`): run Tools, then Build, from AGENTS.md first.
 - **Open bugs:** none known. Accepted limitations documented in `README.md` and `docs/release/README.md`: pre-existing
   Japanese saves with custom kanji names cannot render kanji in the English 9 px font (start a new game or rename);
   sampled tour does not reach every branch or unused legacy `EVENT`.
 - **Not verified:** keyboard input in the PCSX-Redux window (unattended run; scripted input works).
-- **Waiting on the user:** publish decision when ready; optional review of D12/D13 shortened titles/credits in
+- **Waiting on the user:** optional review of D12/D13 shortened titles/credits in
   [decisions.md](decisions.md) ("Cute Food Thief", "Off with Porche", FREDERIC CHOPIN, ERIK SATIE).
